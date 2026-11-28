@@ -1,0 +1,105 @@
+{
+ "corpusId": "sc-005744",
+ "expected": {
+  "subject": "Mail not delivered!",
+  "from": [
+   {
+    "name": "",
+    "address": "anu.kalmets@varrima.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2016-09-02T20:43:19.000Z",
+  "messageId": "<3474011798.709159.9665429675528@ixarivia.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "5d85665fc2fd8eba03d527bbfa3931ec7d73e09029069fa5c39e4f19a98692ec",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 721,
+    "sha256": "3e8e08fd0d0dd7cba005a43279243f80279bead7638af68fd9bc82c95ac7a1e5"
+   },
+   {
+    "filename": null,
+    "contentType": "message/delivery-status",
+    "size": 564,
+    "sha256": "6cc162c3e53f94e03a45cef209887b5ae379987e1b7dc4695cea715dc1594b88"
+   },
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 12,
+    "sha256": "77f6a817b29c436025ae0e6b15fa041614859c96d0455fc8d5a31b034eb4c33c"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 129,
+    "sha256": "8b2255dd883775492165db097b99710606ab9339d4f00b445ec0d9e5c6c015df",
+    "body": true
+   },
+   {
+    "path": "1.m.0",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 721,
+    "sha256": "3e8e08fd0d0dd7cba005a43279243f80279bead7638af68fd9bc82c95ac7a1e5"
+   },
+   {
+    "path": "1.m.1",
+    "contentType": "message/delivery-status",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 564,
+    "sha256": "6cc162c3e53f94e03a45cef209887b5ae379987e1b7dc4695cea715dc1594b88"
+   },
+   {
+    "path": "1.m.2.m",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 12,
+    "sha256": "77f6a817b29c436025ae0e6b15fa041614859c96d0455fc8d5a31b034eb4c33c"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "mailparser": [
+   "attachmentCount"
+  ],
+  "postalMime": [
+   "attachmentCount",
+   "textSha256"
+  ],
+  "python": [
+   "attachmentCount"
+  ]
+ }
+}

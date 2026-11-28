@@ -1,0 +1,63 @@
+X-GM-THRID: 3017233509957752217
+X-Gmail-Labels: calgamo
+Delivered-To: samuel.standen@veldoon.example
+Received: by 10.86.31.1 with SMTP id y1ox097663fvl;        Tue, 03 Feb 2009
+ 07:44:57 -0700 (PDT)
+Received: by 01.869.337.4 with SMTP id j8jk8359325nyv.4.0754976375841;
+ Tue, 03 Feb 2009 07:44:56 -0700 (PDT)
+Return-Path: <kalle@ralmust.sc.imapkit.com>
+Received: from lumquiro.example (lumquiro.example [198.51.100.123])
+ by ostrlinix.example with ESMTP id y23wd9801076pdx.21.1799.43.54.04.45.06;
+ Tue, 03 Feb 2009 07:44:56 -0700 (PDT)
+Received-SPF: neutral (ixadonix.sc.imapkit.com: 198.51.100.123 is neither
+ permitted nor denied by best guess record for domain of
+ kalle@ralmust.sc.imapkit.com) client-ip=198.51.100.123;
+Authentication-Results: ostrlinix.example; spf=neutral
+ (ixadonix.sc.imapkit.com: 198.51.100.123 is neither permitted nor denied
+ by best guess record for domain of kalle@ralmust.sc.imapkit.com)
+ varmero.example=andris@ralmust.sc.imapkit.com
+Received: from [198.51.100.241] (pelmeex.example [203.0.113.178])	by
+ lumquiro.example (Postfix) with ESMTP id a7fa3fd6b16f	for
+ <samuel.standen@veldoon.example>; Tue, 03 Feb 2009 17:44:55 +0300 (EEST)
+Message-ID: <49ES7K61.6288644@ralmust.sc.imapkit.com>
+Date: Tue, 03 Feb 2009 17:44:56 +0300
+From: =?UTF-8?Q?Kalle_T=C3=B5nvere?= <kalle@ralmust.sc.imapkit.com>
+User-Agent: Thunderbird 8.5.4.99 (Wlsgeem/97924518)
+MIME-Version: 1.0
+To: samuel.standen@veldoon.example
+Subject: =?UTF-8?B?cmFsbXVzdC5zYy5pbWFwa2l0LmNvbSBQaWx2ZWtsZWViaXNlZA==?=
+Content-Type: multipart/mixed;
+ boundary="------------655686636975562139945978"
+
+This is a multi-part message in MIME format.
+--------------655686636975562139945978
+Content-Type: text/plain; charset=UTF-8; format=flowed
+Content-Transfer-Encoding: 8bit
+
+Uued kleepsud!
+
+--------------655686636975562139945978
+Content-Type: application/vnd.oasis.opendocument.text;
+ name="=?UTF-8?B?bcOkcmttZWQub2R0?="
+Content-Transfer-Encoding: base64
+Content-Disposition: inline; filename*0*=UTF-8''kokkuv%C3%B5te;
+ filename*1*=summary-2791
+
+UEsDBAoAAAAAAKubel1exjIMJwAAACcAAAAIAAAAbWltZXR5cGVhcHBsaWNhdGlvbi92bmQu
+b2FzaXMub3BlbmRvY3VtZW50LnRleHRQSwMECgAAAAAAq5t6XQAAAAAAAAAAAAAAAAkAAABN
+RVRBLUlORi9QSwMECgAAAAgAq5t6XRlQ26qqAAAAUgEAABUAAABNRVRBLUlORi9tYW5pZmVz
+dC54bWyNUM0OgjAMfhXSO0xvZmFw8wn0AZZRdMnWLawQeHuHiYIxJt7ar99fWrezd8WEQ7KB
+FByrAxRIJnSWbgqul3N5grapvSbbY2L5Gooso/ReFYwDyaCTTZK0xyTZyBCRumBGj8Tyky/X
+oJ1tbx2WmTYsxYaNzpVR812BgA322Fld8hJRgY7RWaM5dxcTddWzQLXPrRhnBvF/lAnEqy73
+/RG6Oor1nF3F12OaB1BLAwQKAAAACACrm3pd5QmptBQBAAB0AwAACwAAAGNvbnRlbnQueG1s
+3VM9b8IwEP0rp8yFtFtlhbAxd6A/wNgvxCKxU98FyL+v47SoDJUYq06W34ff3elcba99R2dE
+dsFvipf1c0HwJljnj5vifb9bvRbbugpN4wyUDWbs4WVlgpd0UjJ7Vgu7KcboVdDsWHndg5UY
+FQb4b5f6qVY5akEEV3nUPWuz91bUIdjpdpnpusqiodZ+IhNihJHUHdMBTYigXXRWT2vat9qf
+aAojJZikBfWApMap0yx0AU6zCKRFtGlhice+13GizrFwduhjRCJ8CiQWDPyU4blw+hjBS7D2
+NsPienTO4xbISJO0NLSasaa3DumkiLPDJfONO44RywOcZvHXyvmHE36gpar8WrCqvFu78m4j
+y18+Tf0JUEsBAhQACgAAAAAAq5t6XV7GMgwnAAAAJwAAAAgAAAAAAAAAAAAAAAAAAAAAAG1p
+bWV0eXBlUEsBAhQACgAAAAAAq5t6XQAAAAAAAAAAAAAAAAkAAAAAAAAAAAAQAAAATQAAAE1F
+VEEtSU5GL1BLAQIUAAoAAAAIAKubel0ZUNuqqgAAAFIBAAAVAAAAAAAAAAAAAAAAAHQAAABN
+RVRBLUlORi9tYW5pZmVzdC54bWxQSwECFAAKAAAACACrm3pd5QmptBQBAAB0AwAACwAAAAAA
+AAAAAAAAAABRAQAAY29udGVudC54bWxQSwUGAAAAAAQABADpAAAAjgIAAAAA
+--------------655686636975562139945978--

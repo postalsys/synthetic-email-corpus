@@ -1,0 +1,46 @@
+{
+ "corpusId": "sc-000155",
+ "expected": {
+  "subject": "Kutse Telsedali pilvevärvipäevale",
+  "from": [
+   {
+    "name": "",
+    "address": "mmetsmae@telsedal.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-07-19T13:22:32.000Z",
+  "messageId": "<27627388167421.744K94UL40@calmudal.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "e9c933a9a5e840e684aaf473239d509e5b525b6bc051531677e2333f649c4725",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 522,
+    "sha256": "6c2e1513d5da21e8628bf708cddf5e0da7eacbfd7da34d99d9951723f4ad1f8d",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "python": [
+   "textSha256"
+  ]
+ }
+}

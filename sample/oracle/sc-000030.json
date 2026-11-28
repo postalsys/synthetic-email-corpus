@@ -1,0 +1,110 @@
+{
+ "corpusId": "sc-000030",
+ "expected": {
+  "subject": "kutse",
+  "from": [
+   {
+    "name": "Samuel Kellwell",
+    "address": "samuelkellwell@teltator.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "rbuyj.vpzxuw.271@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "utonmets@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "anu.kormaa38@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "maarjasilsepp@teltator.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "liis.palste82@nortaon.example"
+   },
+   {
+    "name": "",
+    "address": "priit.palpuu@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "siimvarmaa@nortaon.example"
+   },
+   {
+    "name": "",
+    "address": "htonsalu@nortaon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "Samuel Kellwell",
+    "address": "samuelkellwell@teltator.sc.imapkit.com"
+   }
+  ],
+  "date": "2005-08-07T11:51:57.000Z",
+  "messageId": "<f9e05c5957b9c28a834a4134b0@sevvama.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "0a28e9d8d7692068c8a59675ccd83261b08af5a0a60f251e1846800fa4ef0b1a",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "leping.pdf",
+    "contentType": "application/pdf",
+    "size": 3060,
+    "sha256": "1f61b7bcf526e7418f61d39edccfc51a10b2de7bede4e78289b013b04dcdbe2c"
+   },
+   {
+    "filename": "aruanne.doc",
+    "contentType": "application/msword",
+    "size": 26112,
+    "sha256": "f167aca9d730beb560e720d9a8c54797cdef61b25fd758b7e20543cd9aa0dc5c"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 998,
+    "sha256": "9fdfd2cb20f4795f7bbd9b55dc7943e1f3f2f505d58e89586a6c69d5d19130e0",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/pdf",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "leping.pdf",
+    "contentId": null,
+    "size": 3060,
+    "sha256": "1f61b7bcf526e7418f61d39edccfc51a10b2de7bede4e78289b013b04dcdbe2c"
+   },
+   {
+    "path": "2",
+    "contentType": "application/msword",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "aruanne.doc",
+    "contentId": null,
+    "size": 26112,
+    "sha256": "f167aca9d730beb560e720d9a8c54797cdef61b25fd758b7e20543cd9aa0dc5c"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

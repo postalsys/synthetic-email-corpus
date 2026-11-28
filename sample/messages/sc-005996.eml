@@ -1,0 +1,65 @@
+X-GM-THRID: 7886495015713439117
+X-Gmail-Labels: Postkast,velravia,Avatud,ralniro ixaliro
+Delivered-To: samuel.standen@veldoon.example
+Received: by 01.352.89.24 with SMTP id h99uap956207xpp;        Sun, 12 Mar
+ 2017 03:07:24 -0700 (PDT)
+X-Received: by 10.25.93.86 with SMTP id q67dz8850823upd.9.6748035019578;
+ Sun, 12 Mar 2017 03:07:24 -0700 (PDT)
+Return-Path: <kadri>
+Received: from vartaro.sc.imapkit.com (jorloro.sc.imapkit.com.
+ [192.0.2.82])        by ostrlinix.example with ESMTPS id
+ 05vu602852cdr.589.5903.100.3.2.460.51        for
+ <samuel.standen@veldoon.example>        (sgufzwa=NAV4_3
+ oyibqp=CCDNC-OTC-WLD136-ULC-GRB521 ktfv=065/874);        Sun, 12 Mar 2017
+ 03:07:24 -0700 (PDT)
+Received-SPF: pass (ixadonix.sc.imapkit.com: best guess record for domain
+ of postmaster@vartaro.sc.imapkit.com designates 192.0.2.82 as permitted
+ sender) client-ip=192.0.2.82;
+Authentication-Results: ostrlinix.example;       spf=pass
+ (ixadonix.sc.imapkit.com: best guess record for domain of
+ postmaster@vartaro.sc.imapkit.com designates 192.0.2.82 as permitted
+ sender) norlovia.example=vartaro.sc.imapkit.com
+Received: from localhost by vartaro.sc.imapkit.com (ZoneMTA Forwarder) with
+ HTTP id 47vrds45z8r615208u.758 for <samuel.standen@veldoon.example>; Sun,
+ 12 Mar 2017 10:07:21 +0000
+X-Zone-Loop: 6073d9646b9f938a3a4fead47c71c1d17908598494c5
+Content-Type: multipart/report; report-type=delivery-status;
+ boundary="--_SuB-2286c8r6f1662y8g-Znxc_9"
+From: Thomas Corridge <mailer-daemon@teltator.sc.imapkit.com>
+To: samuel.standen@veldoon.example
+Auto-Submitted: auto-replied
+Subject: Teltator delivery report (Rejected)
+In-Reply-To: <c3909115-bcef-4097-4e1a-593c27d59773@teltator.sc.imapkit.com>
+References: <c3909115-bcef-4097-4e1a-593c27d59773@teltator.sc.imapkit.com>
+Date: Sun, 12 Mar 2017 10:07:21 +0000
+Message-ID: <34d6b55f-875f-fef2-411b-8fa329902c15@teltator.sc.imapkit.com>
+MIME-Version: 1.0
+
+----_SuB-2286c8r6f1662y8g-Znxc_9
+Content-Type: text/plain
+Content-Description: Mail report
+Content-Transfer-Encoding: 7bit
+
+The receiving server rejected the attachment sent to:
+    laura_kellfield@varrima.sc.imapkit.com
+
+Response from the receiving server:
+
+552 Message exceeds the permitted size limit
+
+----_SuB-2286c8r6f1662y8g-Znxc_9
+Content-Type: message/delivery-status
+Content-Description: Teltator relay
+
+Reporting-MTA: dns; 0.0.0.0
+X-ZoneMTA-Queue-ID: d8cd2a60a42d680f35
+X-ZoneMTA-Sender: rfc822; samuel.standen@veldoon.example
+Arrival-Date: Sun, 12 Mar 2017 10:07:16 +0000
+
+Final-Recipient: rfc822; lucygledby@jorseia.sc.imapkit.com
+Action: failed
+Status: 5.0.0
+Remote-MTA: dns; mx4.varrima.sc.imapkit.com
+Diagnostic-Code: smtp; 550 Requested action not taken: markbox unavailable
+
+----_SuB-2286c8r6f1662y8g-Znxc_9--

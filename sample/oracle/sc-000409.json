@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000409",
+ "expected": {
+  "subject": "Ixamenix - what's on at the spring craft fair",
+  "from": [
+   {
+    "name": "Ixamenix",
+    "address": "laura@ixamenix.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-11-13T14:46:34.000Z",
+  "messageId": "<72gi84l6a8e2$f3gyj311$760az17v@velrivia.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "449558edf3f2515b6a99b59fefb1d154e704cf6078a40f09d2bee827a8b10dcd",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1554,
+    "sha256": "bcc5f827d529056b4f976188be870bb4f913772b15e68d617763f6b2e4029729",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

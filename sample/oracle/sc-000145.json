@@ -1,0 +1,54 @@
+{
+ "corpusId": "sc-000145",
+ "expected": {
+  "subject": "Your Stencil Pack",
+  "from": [
+   {
+    "name": "Kavkomo",
+    "address": "olivia_morwell@kavkomo.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "olivia_morwell@kavkomo.example"
+   }
+  ],
+  "date": "2006-04-28T16:05:10.000Z",
+  "messageId": "<13c274f96t4x$hu66zg35$9910350n@ixaraia.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": null,
+  "htmlSha256": "802112d6e7402b07f5074c9b55ac583c82b9fdddbf7d49664be40bdec2cd6ca7",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1533,
+    "sha256": "7cb5abded0f1b8040122d8043dc526712ab779c6b16006501c59d3681b9a8863",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "postalMime": [
+   "textSha256"
+  ],
+  "python": [
+   "textSha256"
+  ]
+ }
+}

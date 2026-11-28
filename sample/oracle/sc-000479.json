@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000479",
+ "expected": {
+  "subject": "Haltavia dienas ziņu vēstule — 18. maijs 2026",
+  "from": [
+   {
+    "name": "Lucy Wickwick",
+    "address": "lucy.wickwick@haltavia.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "info@jormuix.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-09-08T10:35:46.000Z",
+  "messageId": "<446d9z1p.90d5031u.9025.xngkeap6OYETJZ_OKGVD@ostrlinix.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": null,
+  "htmlSha256": "d6679a5a146dcd5702642acb9d61140d8c396ec4866365b7f955e50f1d511aaf",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/html",
+    "charset": "Windows-1254",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 13361,
+    "sha256": "82e09ca20391a24983fcd900a55af9b1173d881d3ee20942a85cd16ecc7c0a1e",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

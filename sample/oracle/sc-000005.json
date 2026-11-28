@@ -1,0 +1,173 @@
+{
+ "corpusId": "sc-000005",
+ "expected": {
+  "subject": "Invitation to the Teacup Moon Parade",
+  "from": [
+   {
+    "name": "Ruth Gledwick",
+    "address": "ruth@zendodal.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "afairwick@jorvavia.example"
+   },
+   {
+    "name": "",
+    "address": "rachelgledshaw@ulralen.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "laura_wickmore@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "lucy@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "mdunden@kelravia.sc.imapkit.com"
+   },
+   {
+    "name": "Henry Stanwick",
+    "address": "henry.stanwick87@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "skellshaw@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "samuelbradley@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   },
+   {
+    "name": "",
+    "address": "james.elmden94@jorlost.example"
+   },
+   {
+    "name": "",
+    "address": "rachelwickden@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "lucy.fairden23@ixagaia.example"
+   },
+   {
+    "name": "",
+    "address": "mark.radshaw36@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "mwasfp1412@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "olivia@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "oliver_fairmore@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "thomas@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "george.wickwick24@ralseon.example"
+   },
+   {
+    "name": "",
+    "address": "oliver@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "laura_hartwick@zenraix.example"
+   },
+   {
+    "name": "",
+    "address": "lucy@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "mdunden@kelravia.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "adam_pellfield@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "tbradfield@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "mark.radby14@teltator.sc.imapkit.com"
+   }
+  ],
+  "cc": [
+   {
+    "name": "",
+    "address": "ruth@zendodal.sc.imapkit.com"
+   }
+  ],
+  "replyTo": [],
+  "date": "2004-11-23T14:01:05.000Z",
+  "messageId": "<477946v9060z$4i1j2882$0t7u4519@bramust.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "2737ec280f7336be48895288ef3a1d3149ba3722e774f2c7f8238280ca2b2e61",
+  "htmlSha256": "b7373086bf0e1eb91ba7397d42a2691bf57a4d55a2d82d5474235ed266af58d1",
+  "attachments": [
+   {
+    "filename": "invoice.xls",
+    "contentType": "application/vnd.ms-excel",
+    "size": 17408,
+    "sha256": "5dc3bf18661d8ee32d3b05dae1441d7994c349c408a5c594bc6a44719b3bf3db"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1339,
+    "sha256": "8da95c6a55d9ffd3aa79c075ce7b7fc46a4076319320f26f192f534f9c73403d",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "text/html",
+    "charset": "us-ascii",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 10360,
+    "sha256": "9d3cf147bb550a3ad44c9bf020ab763e0985e0af3cee702604e6cc2d969e1415",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/vnd.ms-excel",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "invoice.xls",
+    "contentId": null,
+    "size": 17408,
+    "sha256": "5dc3bf18661d8ee32d3b05dae1441d7994c349c408a5c594bc6a44719b3bf3db"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

@@ -1,0 +1,59 @@
+{
+ "corpusId": "sc-000970",
+ "expected": {
+  "subject": "Norvadali mustrilaupäev",
+  "from": [
+   {
+    "name": "Anu Silpuu",
+    "address": "asilpuu@norvadal.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "kalle@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "asilpuu@norvadal.sc.imapkit.com"
+   }
+  ],
+  "date": "2008-08-07T13:28:05.000Z",
+  "messageId": "<flwlc6.e1kgr3@jorliora.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "411853f04cb5ba7d1a554bb87b51c7d7ff3aa01212baf0691512e2f49ad01fc6",
+  "htmlSha256": "97aab104cc2548f2c1a20e0ceee9d5af6edc712b5629e3abc2613e5191535e9b",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 993,
+    "sha256": "c449275445a7666b9bb85e386b84cc6ac144a86a552fa1793a728fb6f52f3518",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "UTF-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 6467,
+    "sha256": "b4d5caaeb914477a04f374ffcb08184c3ffdbc8cf5ca7acbe5a491d270f06f62",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

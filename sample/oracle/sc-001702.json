@@ -1,0 +1,60 @@
+{
+ "corpusId": "sc-001702",
+ "expected": {
+  "subject": "paberlohede laat",
+  "from": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Adam Hartden",
+    "address": "adam_hartden@varrima.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2009-11-25T21:04:03.000Z",
+  "messageId": "<b033fe45-fB90-2Ac5-C225-879ba7e7d87D@teltator.sc.imapkit.com>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "76754ad90c63d1d86817b6019b2dbcd2c97640189afaea2bba5b703893c8d448",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "notes.ods",
+    "contentType": "application/vnd.oasis.opendocument.spreadsheet",
+    "size": 912,
+    "sha256": "a0d9571f0f0121383c677a94057071122a1294a75b68b1d054f0c14c253b1f6c"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 25,
+    "sha256": "8d73cc7dd2a6e58bf348a80722cd4b4ecd6d8cf5d45bdfc267f806296ea22de5",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/vnd.oasis.opendocument.spreadsheet",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "notes.ods",
+    "contentId": null,
+    "size": 912,
+    "sha256": "a0d9571f0f0121383c677a94057071122a1294a75b68b1d054f0c14c253b1f6c"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

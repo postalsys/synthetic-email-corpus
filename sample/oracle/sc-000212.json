@@ -1,0 +1,79 @@
+{
+ "corpusId": "sc-000212",
+ "expected": {
+  "subject": "Tamsemo templiproov 24. aprillil kell 13.30",
+  "from": [
+   {
+    "name": "Kristel Põllill",
+    "address": "kristel.pollill@tamsemo.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Andres Kalmaa",
+    "address": "andres@teltator.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-09-14T18:45:49.000Z",
+  "messageId": "<09B854f5f8Cb3eaea7887e744c7d5e35eca8869c@kavtator.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "8ca361a97db54ab3144a4a425db127d7a4a265e751dc52562d9cf85843e1e0cd",
+  "htmlSha256": "f103654d9de67e8cabd6fbc16ea9057e64213d97cea803925af438244fe7ae5d",
+  "attachments": [
+   {
+    "filename": "pakkumine-4983.jpg",
+    "contentType": "image/jpeg",
+    "size": 17910,
+    "sha256": "4e1b81d4bd036a7dc4892bb7566bf675bda053558f6f86aae7d560d5180d4f91"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1175,
+    "sha256": "a6cd25afec944a2face415fbed5793d0d3c4c25be02afb03dfb56bcb98b629de",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 5463,
+    "sha256": "e2443fdbe4eda56ac0a44e96ca01f30ee55d6c8e31a746dcd7c1dd5b822d3944",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "pakkumine-4983.jpg",
+    "contentId": "<zqpzx182.rpr@ostrvanix.example>",
+    "size": 17910,
+    "sha256": "4e1b81d4bd036a7dc4892bb7566bf675bda053558f6f86aae7d560d5180d4f91"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "postalMime": [
+   "htmlSha256"
+  ],
+  "python": [
+   "htmlSha256"
+  ]
+ }
+}

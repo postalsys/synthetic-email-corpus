@@ -1,0 +1,64 @@
+{
+ "corpusId": "sc-000040",
+ "expected": {
+  "subject": null,
+  "from": [
+   {
+    "name": "Ruth Fairby",
+    "address": "ruth.fairby96@jorseia.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-10-17T19:23:14.000Z",
+  "messageId": "<39605239959601.7G02N58NF6@sevkoro.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "4cc9715073df4b137e44750aa594b1299a0b63ee833c23167eaf3555fe5bf668",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "summary-8402.jpg",
+    "contentType": "image/pjpeg",
+    "size": 22082,
+    "sha256": "4f77e6c0eec60822d3074b9c283633f3b37e61fafcebfc0a7a971ec50a77ee8a"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 124,
+    "sha256": "21e4c9475d31c0778f36d5a8002b46e2f529c3c677f3ccca81acb3ea3d4e7f80",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "image/pjpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "summary-8402.jpg",
+    "contentId": null,
+    "size": 22082,
+    "sha256": "4f77e6c0eec60822d3074b9c283633f3b37e61fafcebfc0a7a971ec50a77ee8a"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "python": [
+   "subject"
+  ]
+ }
+}

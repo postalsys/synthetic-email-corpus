@@ -1,0 +1,78 @@
+{
+ "corpusId": "sc-000027",
+ "expected": {
+  "subject": "Meil on nüüd kino !!!!",
+  "from": [
+   {
+    "name": "Mihkel Kõrmäe",
+    "address": "mihkel.kormae97@jorseia.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   },
+   {
+    "name": "Tiiu Tõnsepp",
+    "address": "ttonsepp@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Siim Kõraru",
+    "address": "siim.koraru@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Kristel Varkivi",
+    "address": "kristel.varkivi@telmuon.example"
+   },
+   {
+    "name": "Margus Kuumaa",
+    "address": "margus@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "James Thornmore",
+    "address": "jamesthornmore@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Tiiu Lepmets",
+    "address": "tiiulepmets@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Piret Kalmaa",
+    "address": "piret.kalmaa@zenraix.example"
+   },
+   {
+    "name": "Oliver Thornwell",
+    "address": "oliver.thornwell@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Emma Thornby",
+    "address": "emma_thornby@jorseia.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-03-31T14:33:58.000Z",
+  "messageId": "<59242043156219.RSM385246D@sevkoro.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "7639c0f3c8fbaf5f7795762aaefc431717857fdaf51742f14c3201c8a2d2e363",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 3320,
+    "sha256": "20a43aedfb86b7d311a38f8de975ed7f12cf30eb391657deca04949f0b9ad875",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

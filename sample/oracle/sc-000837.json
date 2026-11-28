@@ -1,0 +1,47 @@
+{
+ "corpusId": "sc-000837",
+ "expected": {
+  "subject": "[savikoda] Fw: laupäevase töötoa savikausid",
+  "from": [
+   {
+    "name": "Ralmust",
+    "address": "kalle.kalmets@ralmust.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "mvarkivi@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "mvarkivi@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "date": "2008-10-05T16:36:13.000Z",
+  "messageId": "<392954p8772s$2f4b8z54$4549p4y6@velloon.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "c5cf23c7edd5ce00309786325fe78b5c7da397e9e19ff4824bc53e1c76c3494c",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 972,
+    "sha256": "ee7e044682349c73341987cfc7fbb3ab13e48852f0ed7aaa34d58b99117db605",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

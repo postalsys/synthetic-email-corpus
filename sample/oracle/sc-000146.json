@@ -1,0 +1,59 @@
+{
+ "corpusId": "sc-000146",
+ "expected": {
+  "subject": "Meet the Halmust Paper Parade collection",
+  "from": [
+   {
+    "name": "Halmust",
+    "address": "13_1254733_q/cufbgv5nmxgvbe09drhvuzm@halmust.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "Halmust",
+    "address": "13_1254733_q/cufbgv5nmxgvbe09drhvuzm@halmust.example"
+   }
+  ],
+  "date": "2006-09-03T16:17:05.000Z",
+  "messageId": "<b1a308x72y2q$71v82uu7$9mp3485u@ixaraia.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "dabd2a489eecff8788eb54e93c9e8c95cc4dfbcd4763785b20c15e10bb7205a8",
+  "htmlSha256": "d0de6a3a064b79502e9901a4b84c1049ab28ab2597086989fe72eb7cbebdfab7",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 3464,
+    "sha256": "88a843b04b425a213faf2b6b83042cd0d1f7357bf6a9485aee25f32593433492",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "UTF-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 11361,
+    "sha256": "47d241142181fa9b22a6577b7458a730b002e5e504d775b3513a81077754b6f6",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

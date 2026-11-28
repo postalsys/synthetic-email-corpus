@@ -1,0 +1,49 @@
+{
+ "corpusId": "sc-000596",
+ "expected": {
+  "subject": "Re: Бумажный зоопарк! Новинка!",
+  "from": [
+   {
+    "name": "Teltator",
+    "address": "andrei@teltator.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Анна Мирский",
+    "address": "amirskii@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "amirskii@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "date": "2008-03-13T16:23:00.000Z",
+  "messageId": "<01798327.84635589843029@teltator.sc.imapkit.com>",
+  "inReplyTo": "<oat03k626163447276i053qj8x6j3g5490m3uvc22by0@sevvama.example>",
+  "references": [
+   "<oat03k626163447276i053qj8x6j3g5490m3uvc22by0@sevvama.example>"
+  ],
+  "textSha256": "71a33eb7c8bb9e4df8e09ea400292228859a529f6a8f2b0a267c5123a703ecb1",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 2322,
+    "sha256": "c196babd97b53e33d32bf7b5ce0d32af27e9d24cd2e050a1fd663f0537ac3bdd",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

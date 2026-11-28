@@ -1,0 +1,46 @@
+{
+ "corpusId": "sc-000148",
+ "expected": {
+  "subject": "Tellitud lauamäng",
+  "from": [
+   {
+    "name": "Telsedal",
+    "address": "mmetsmae@telsedal.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-06-29T08:12:18.000Z",
+  "messageId": "<44794797287234.H853Y43619@jortadal.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "796ac8137ae765631c1b1f908dd476096064d4280adf48a9e7cf7b318e14fb01",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 463,
+    "sha256": "4a78b60487b968fc2cf316763b785ff1cd9361ccdc3dfe7962fbdcbf2cf2b714",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "python": [
+   "textSha256"
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "corpusId": "sc-000639",
+ "expected": {
+  "subject": "Re: pilvepaber",
+  "from": [
+   {
+    "name": "Mart Metsste",
+    "address": "martmetsste@kavvast.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Kalle Tõnvere",
+    "address": "kalle@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2008-03-04T12:05:30.000Z",
+  "messageId": "<75TQTK29.3048864@kavvast.example>",
+  "inReplyTo": "<59CIFVHF.2401739@ralmust.sc.imapkit.com>",
+  "references": [
+   "<21YLC993.6264326@kavvast.example>",
+   "<33XMF404.6785304@ralmust.sc.imapkit.com>",
+   "<53HBP68R.2104418@kavvast.example>",
+   "<59CIFVHF.2401739@ralmust.sc.imapkit.com>"
+  ],
+  "textSha256": "7c2f9fa9c253ba7348d09d10adfcdb9aed1f93ab2436ce11e600ddfcb41d762c",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 345,
+    "sha256": "5c3a7dc070ce5d6ebae32ac4425f827fcce2236eca85b45da8f2682dad809524",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

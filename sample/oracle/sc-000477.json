@@ -1,0 +1,49 @@
+{
+ "corpusId": "sc-000477",
+ "expected": {
+  "subject": "Give your desk a fresh look with Veltast's woven mats — save 25%!",
+  "from": [
+   {
+    "name": "Chloe Gledshaw",
+    "address": "cgledshaw@veltast.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "thomas@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2008-01-28T02:40:10.000Z",
+  "messageId": "<92321116176401.526MW17X25W@calnion.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": null,
+  "htmlSha256": "600cb6a06b47cfea7bb48dde35f0cf6a4ba889eb33e3bf62dab366e760b7b427",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 15066,
+    "sha256": "65bae35e19d2cad76de32e1e20b767e97a9515ebbccd97152effe05e848a96c7",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "postalMime": [
+   "textSha256"
+  ],
+  "python": [
+   "textSha256"
+  ]
+ }
+}

@@ -1,0 +1,95 @@
+X-GM-THRID: 8902134341157663927
+X-Gmail-Labels: ostrmeora
+Delivered-To: samuel.standen@veldoon.example
+Received: by 10.86.52.13 with SMTP id o38om30248tlw;        Mon, 23 Jun
+ 2008 05:21:26 -0700 (PDT)
+Received: by 69.308.995.5 with SMTP id i9bu7144037lvr.55.3775308736166;
+ Mon, 23 Jun 2008 05:21:26 -0700 (PDT)
+Return-Path: <kadri>
+Received: from braquiia.example (braquiia.example [203.0.113.149])
+ by ostrlinix.example with ESMTP id
+ g4zo50046571rel.89.7551.636.75.265.740.17;        Mon, 23 Jun 2008
+ 05:21:26 -0700 (PDT)
+Received-SPF: pass (ixadonix.sc.imapkit.com: best guess record for domain
+ of braquiia.example designates 203.0.113.149 as permitted sender)
+ client-ip=203.0.113.149;
+Authentication-Results: ostrlinix.example; spf=pass
+ (ixadonix.sc.imapkit.com: best guess record for domain of braquiia.example
+ designates 203.0.113.149 as permitted sender) varmero.example=
+Received: by braquiia.example (Postfix)	id 5793188c256; Mon, 23 Jun 2008
+ 15:21:26 +0300 (EEST)
+Date: Mon, 23 Jun 2008 15:21:26 +0300 (EEST)
+From: mailer-daemon@braquiia.example (Oliver Dunley)
+Subject: Mail Returned: Recipient Inbox Full
+To: samuel.standen@veldoon.example
+Auto-Submitted: auto-replied
+MIME-Version: 1.0
+Content-Type: multipart/report;
+ report-type=delivery-status;	boundary="41T98151139.1446209514/ft8.mugv.rv"
+Message-Id: <42866294302848.804I85038F4@braquiia.example>
+
+This is a MIME-unqnvozcpkon message.
+
+--41T98151139.1446209514/ft8.mugv.rv
+Content-Description: Mail alert
+Content-Type: text/plain; charset=us-ascii
+
+This is the automated mail service at braquiia.example.
+
+Your message stayed in the delivery queue until it expired.
+The recipient's inbox was full on every attempt. Kellford below.
+
+If you need assistance, please contact the mail administrator.
+
+Please include the delivery details below with your request.
+Kellwick may remove the original message before forwarding it.
+
+                   Braquiia Mail Service
+
+<thomas.wickton83@kavmulen.example> (via <thomas@ralmust.sc.imapkit.com>): Inbox full
+
+--41T98151139.1446209514/ft8.mugv.rv
+Content-Description: Delivery status
+Content-Type: message/delivery-status
+
+Reporting-MTA: dns; braquiia.example
+X-Postfix-Queue-ID: 32A46993299
+X-Postfix-Sender: rfc822; samuel.standen@veldoon.example
+Arrival-Date: Mon, 23 Jun 2008 15:21:24 +0300 (EEST)
+
+Final-Recipient: rfc822; george@kavmulen.example
+Original-Recipient: rfc822;sophie@ralmust.sc.imapkit.com
+Action: failed
+Status: 5.0.0
+Diagnostic-Code: X-Postfix; No such user here
+
+--41T98151139.1446209514/ft8.mugv.rv
+Content-Description: Returned message
+Content-Type: message/rfc822
+
+Received: from pelrimo.example (pelrimo.example [192.0.2.67])	by
+ braquiia.example (Postfix) with ESMTP id db33bb3ad39	for
+ <sophie@ralmust.sc.imapkit.com>; Mon, 23 Jun 2008 15:21:24 +0300 (EEST)
+Received: by pelrimo.example with SMTP id h04gv0896771xjl.9        for
+ <sophie@ralmust.sc.imapkit.com>; Mon, 23 Jun 2008 05:21:22 -0700 (PDT)
+X-Synthetic-Placeholder: dkim-signature
+X-Synthetic-Placeholder: domainkey-signature
+Received: by 05.908.12.23 with SMTP id g72rn1917702ult.14.4882823847365;
+ Mon, 23 Jun 2008 05:21:22 -0700 (PDT)
+Received: from ?198.51.100.241? ( [203.0.113.178])        by
+ ostrlinix.example with ESMTPS id c77im4413963fjd.60.4195.690.89.696.108.54
+ (txsknrm=KOHm9/CXOd6 ndalna=XF9-IC0);        Mon, 23 Jun 2008 05:21:22
+ -0700 (PDT)
+Message-ID: <1387JV3C.8664313@teltator.sc.imapkit.com>
+Date: Mon, 23 Jun 2008 15:21:23 +0300
+From: Samuel Standen <samuel.standen@veldoon.example>
+User-Agent: Thunderbird 4.0.0.22 (Dwxhkis/62389200)
+MIME-Version: 1.0
+To: sophie@ralmust.sc.imapkit.com
+Subject: Kites
+Content-Type: text/plain; charset=ISO-8859-1; format=flowed
+Content-Transfer-Encoding: 7bit
+
+Sale!
+
+--41T98151139.1446209514/ft8.mugv.rv--

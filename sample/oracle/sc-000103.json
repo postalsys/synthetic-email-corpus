@@ -1,0 +1,400 @@
+{
+ "corpusId": "sc-000103",
+ "expected": {
+  "subject": "Roll up for the paper fair!!!",
+  "from": [
+   {
+    "name": "Lucy Dunden",
+    "address": "lucy@teltator.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-05-10T09:12:04.000Z",
+  "messageId": "<97s22j4g0730020329p0m965ay4bw3d2930v319is21y@sevvama.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "5a8a2d41b439dedf09181ead334d38a50dc16688106a5bee5df265d5865d8ebe",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "minutes-4204.jpg",
+    "contentType": "image/jpeg",
+    "size": 10124,
+    "sha256": "265fd0dc1aa18014552aa7c1b2fa1018ef763516b337a1519db5c36f644ea62f"
+   },
+   {
+    "filename": "agenda-6745.jpg",
+    "contentType": "image/jpeg",
+    "size": 15153,
+    "sha256": "7c94ca869424c7569911fbdee301dc4c1c674c7f4da131555ae64a9968bbcd0f"
+   },
+   {
+    "filename": "photo-7468.jpg",
+    "contentType": "image/jpeg",
+    "size": 7076,
+    "sha256": "f4445e1a7eca3bd4ac7128fd73be17e31ed5f5b988a7e4b05f9329ccda3cfc02"
+   },
+   {
+    "filename": "scan.jpg",
+    "contentType": "image/jpeg",
+    "size": 10657,
+    "sha256": "b573f62ec89646092f14f6fe888eb7ef515086eb57737acae9f08c7ec0a50265"
+   },
+   {
+    "filename": "overview.jpg",
+    "contentType": "image/jpeg",
+    "size": 11697,
+    "sha256": "712c8b51ccb689c9447bdd55f206abf3b67c2da2adb8627b205f878db2d8cfb7"
+   },
+   {
+    "filename": "notes-7519.jpg",
+    "contentType": "image/jpeg",
+    "size": 11769,
+    "sha256": "35e9ee6672a5dbc2d700155e584cd311e07862c2701e2847fbbb2fffa6de4188"
+   },
+   {
+    "filename": "scan.jpg",
+    "contentType": "image/jpeg",
+    "size": 9551,
+    "sha256": "93a7afe0f7c5ecc8707b11302eaaa5d5269df0f575867c0b165e2b67bcc76a98"
+   },
+   {
+    "filename": "invoice.jpg",
+    "contentType": "image/jpeg",
+    "size": 11113,
+    "sha256": "b60310bf54828e28b9bdec2687cb98ae4040f0191dc51866202ca79babf5ab68"
+   },
+   {
+    "filename": "contract.jpg",
+    "contentType": "image/jpeg",
+    "size": 8880,
+    "sha256": "2562ab8a0f29c452ce9278970ffe007b4b931f3ba37e78676b1f380bdbe37b85"
+   },
+   {
+    "filename": "summary.jpg",
+    "contentType": "image/jpeg",
+    "size": 12903,
+    "sha256": "e40e1bc9a2e43a6943aad91b804b93c52415cf7f65e1064e8e2d3c2deda29349"
+   },
+   {
+    "filename": "slides.jpg",
+    "contentType": "image/jpeg",
+    "size": 15802,
+    "sha256": "6e4bc2c17bba912c7457fc6e57b5e924e46519ae8a15a9201921dbc6a3aed57d"
+   },
+   {
+    "filename": "budget-9902.jpg",
+    "contentType": "image/jpeg",
+    "size": 14831,
+    "sha256": "c916a62a4caf09241eb0e58394f85f1d6db9e9ce8be21e54f65163e83a612cae"
+   },
+   {
+    "filename": "photo.jpg",
+    "contentType": "image/jpeg",
+    "size": 12002,
+    "sha256": "375baf6f14d2068a3341492316c24f8a478bc7767a3569aa84177faaf7923569"
+   },
+   {
+    "filename": "invoice.jpg",
+    "contentType": "image/jpeg",
+    "size": 7758,
+    "sha256": "2dc03dc2dc31b6e94d03bc171870aa687c4ddf46d01f4ced0b85cfe213f8905b"
+   },
+   {
+    "filename": "summary.jpg",
+    "contentType": "image/jpeg",
+    "size": 14450,
+    "sha256": "2e2e8ef8f6ccd4e01b02e7a4237ff81f632d4be2abd69b8477428440153ee55c"
+   },
+   {
+    "filename": "invoice-7675.jpg",
+    "contentType": "image/jpeg",
+    "size": 12044,
+    "sha256": "b2253438cd297a6a5214778d0ae8a91a47fc15843db327c61867d92c5a6521fd"
+   },
+   {
+    "filename": "invoice.jpg",
+    "contentType": "image/jpeg",
+    "size": 12588,
+    "sha256": "140c80cd74ef83ca130d5fb1f340e58da12a3c5abadc8fc200987fa5eb19c492"
+   },
+   {
+    "filename": "invoice.jpg",
+    "contentType": "image/jpeg",
+    "size": 12126,
+    "sha256": "f9af08c695983e87ff7ecae607e355ba12acbe9424f40c525b1e40a5ab6217e8"
+   },
+   {
+    "filename": "summary.jpg",
+    "contentType": "image/jpeg",
+    "size": 11908,
+    "sha256": "072533f3902b63de9df78b3e7d71c023620547c4debcf2ad6a574ef9b455070a"
+   },
+   {
+    "filename": "overview_5831.jpg",
+    "contentType": "image/jpeg",
+    "size": 11260,
+    "sha256": "deef8136c7acf23fd61fdc617d0e19332c35f7d185c3f59f503e2361f2f76c9e"
+   },
+   {
+    "filename": "overview.jpg",
+    "contentType": "image/jpeg",
+    "size": 13927,
+    "sha256": "4ac1f3a1373a62910f1bb3279249ab4bece29291327bcc53e9feba7c14155b0f"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 498,
+    "sha256": "26743469e8d169cd6889d5f0360f17ffd9f9276132f56bb60d69b50e4f6ef305",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "minutes-4204.jpg",
+    "contentId": null,
+    "size": 10124,
+    "sha256": "265fd0dc1aa18014552aa7c1b2fa1018ef763516b337a1519db5c36f644ea62f"
+   },
+   {
+    "path": "2",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "agenda-6745.jpg",
+    "contentId": null,
+    "size": 15153,
+    "sha256": "7c94ca869424c7569911fbdee301dc4c1c674c7f4da131555ae64a9968bbcd0f"
+   },
+   {
+    "path": "3",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "photo-7468.jpg",
+    "contentId": null,
+    "size": 7076,
+    "sha256": "f4445e1a7eca3bd4ac7128fd73be17e31ed5f5b988a7e4b05f9329ccda3cfc02"
+   },
+   {
+    "path": "4",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "scan.jpg",
+    "contentId": null,
+    "size": 10657,
+    "sha256": "b573f62ec89646092f14f6fe888eb7ef515086eb57737acae9f08c7ec0a50265"
+   },
+   {
+    "path": "5",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "overview.jpg",
+    "contentId": null,
+    "size": 11697,
+    "sha256": "712c8b51ccb689c9447bdd55f206abf3b67c2da2adb8627b205f878db2d8cfb7"
+   },
+   {
+    "path": "6",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "notes-7519.jpg",
+    "contentId": null,
+    "size": 11769,
+    "sha256": "35e9ee6672a5dbc2d700155e584cd311e07862c2701e2847fbbb2fffa6de4188"
+   },
+   {
+    "path": "7",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "scan.jpg",
+    "contentId": null,
+    "size": 9551,
+    "sha256": "93a7afe0f7c5ecc8707b11302eaaa5d5269df0f575867c0b165e2b67bcc76a98"
+   },
+   {
+    "path": "8",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "invoice.jpg",
+    "contentId": null,
+    "size": 11113,
+    "sha256": "b60310bf54828e28b9bdec2687cb98ae4040f0191dc51866202ca79babf5ab68"
+   },
+   {
+    "path": "9",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "contract.jpg",
+    "contentId": null,
+    "size": 8880,
+    "sha256": "2562ab8a0f29c452ce9278970ffe007b4b931f3ba37e78676b1f380bdbe37b85"
+   },
+   {
+    "path": "10",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "summary.jpg",
+    "contentId": null,
+    "size": 12903,
+    "sha256": "e40e1bc9a2e43a6943aad91b804b93c52415cf7f65e1064e8e2d3c2deda29349"
+   },
+   {
+    "path": "11",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "slides.jpg",
+    "contentId": null,
+    "size": 15802,
+    "sha256": "6e4bc2c17bba912c7457fc6e57b5e924e46519ae8a15a9201921dbc6a3aed57d"
+   },
+   {
+    "path": "12",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "budget-9902.jpg",
+    "contentId": null,
+    "size": 14831,
+    "sha256": "c916a62a4caf09241eb0e58394f85f1d6db9e9ce8be21e54f65163e83a612cae"
+   },
+   {
+    "path": "13",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "photo.jpg",
+    "contentId": null,
+    "size": 12002,
+    "sha256": "375baf6f14d2068a3341492316c24f8a478bc7767a3569aa84177faaf7923569"
+   },
+   {
+    "path": "14",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "invoice.jpg",
+    "contentId": null,
+    "size": 7758,
+    "sha256": "2dc03dc2dc31b6e94d03bc171870aa687c4ddf46d01f4ced0b85cfe213f8905b"
+   },
+   {
+    "path": "15",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "summary.jpg",
+    "contentId": null,
+    "size": 14450,
+    "sha256": "2e2e8ef8f6ccd4e01b02e7a4237ff81f632d4be2abd69b8477428440153ee55c"
+   },
+   {
+    "path": "16",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "invoice-7675.jpg",
+    "contentId": null,
+    "size": 12044,
+    "sha256": "b2253438cd297a6a5214778d0ae8a91a47fc15843db327c61867d92c5a6521fd"
+   },
+   {
+    "path": "17",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "invoice.jpg",
+    "contentId": null,
+    "size": 12588,
+    "sha256": "140c80cd74ef83ca130d5fb1f340e58da12a3c5abadc8fc200987fa5eb19c492"
+   },
+   {
+    "path": "18",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "invoice.jpg",
+    "contentId": null,
+    "size": 12126,
+    "sha256": "f9af08c695983e87ff7ecae607e355ba12acbe9424f40c525b1e40a5ab6217e8"
+   },
+   {
+    "path": "19",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "summary.jpg",
+    "contentId": null,
+    "size": 11908,
+    "sha256": "072533f3902b63de9df78b3e7d71c023620547c4debcf2ad6a574ef9b455070a"
+   },
+   {
+    "path": "20",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "overview_5831.jpg",
+    "contentId": null,
+    "size": 11260,
+    "sha256": "deef8136c7acf23fd61fdc617d0e19332c35f7d185c3f59f503e2361f2f76c9e"
+   },
+   {
+    "path": "21",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "overview.jpg",
+    "contentId": null,
+    "size": 13927,
+    "sha256": "4ac1f3a1373a62910f1bb3279249ab4bece29291327bcc53e9feba7c14155b0f"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

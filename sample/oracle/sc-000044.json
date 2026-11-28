@@ -1,0 +1,65 @@
+{
+ "corpusId": "sc-000044",
+ "expected": {
+  "subject": "tiny treat from veldoon",
+  "from": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "scorden@pelmeora.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "date": "2005-11-19T11:34:53.000Z",
+  "messageId": "<a490742f5fda2aff26defbce6d@sevvama.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "8a920c963daa22d434139d6b76ae679d302014bc06647f56c6347ccbcddc9236",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "agenda.jpg",
+    "contentType": "image/jpeg",
+    "size": 10026,
+    "sha256": "c858d1600b358b74542d007f57c53f6f94084ebdd439e0caf00daecc93dafd35"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 53,
+    "sha256": "3e163e4ac57e46ffccc717ac5297ebe995253d8c846dba3dec5e9d1df7d5438b",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "agenda.jpg",
+    "contentId": null,
+    "size": 10026,
+    "sha256": "c858d1600b358b74542d007f57c53f6f94084ebdd439e0caf00daecc93dafd35"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

@@ -1,0 +1,212 @@
+{
+ "corpusId": "sc-000028",
+ "expected": {
+  "subject": "Feria lunar",
+  "from": [
+   {
+    "name": "Ruth Gledwick",
+    "address": "ruth@zendodal.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Sophie Gledford",
+    "address": "sophie.gledford@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Laura Lindridge",
+    "address": "laura.lindridge85@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Thomas Bradfield",
+    "address": "tbradfield@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   },
+   {
+    "name": "Oliver Morby",
+    "address": "oliver.morby@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Oliver Ashridge",
+    "address": "oliver@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Rachel Wickden",
+    "address": "rachelwickden@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Ruth Fairshaw",
+    "address": "ruth_fairshaw@ulkoora.sc.imapkit.com"
+   },
+   {
+    "name": "Rachel Fairton",
+    "address": "rachel@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Grace Quenfield",
+    "address": "grace.quenfield24@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Zendodal",
+    "address": "ruth.kellmore21@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "Samuel Quenmore",
+    "address": "samuel.quenmore@norvadal.sc.imapkit.com"
+   },
+   {
+    "name": "Oliver Ashfield",
+    "address": "qtjne.kllqiye.450@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Ralseon",
+    "address": "george.wickwick24@ralseon.example"
+   },
+   {
+    "name": "Lucy Elmford",
+    "address": "lucy.elmford@lumlidal.example"
+   },
+   {
+    "name": "Peter Stanmore",
+    "address": "pstanmore@lumquist.example"
+   },
+   {
+    "name": "Grace Fairfield",
+    "address": "grace@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Rachel Hartford",
+    "address": "rachel.hartford@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Jorseia",
+    "address": "bcjjezjb491@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Henry Stanwick",
+    "address": "henry.stanwick87@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Chloe Stanford",
+    "address": "chloestanford@telniro.example"
+   },
+   {
+    "name": "Chloe Thornby",
+    "address": "chloe@varseora.example"
+   },
+   {
+    "name": "Grace Quenwell",
+    "address": "grace_quenwell@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Sophie Kellshaw",
+    "address": "skellshaw@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "Lucy Ashwick",
+    "address": "lucy_ashwick@delliora.example"
+   },
+   {
+    "name": "Adam Fairwick",
+    "address": "afairwick@jorvavia.example"
+   },
+   {
+    "name": "Laura Wickmore",
+    "address": "laura_wickmore@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "Samuel Bradley",
+    "address": "samuelbradley@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Rachel Gledshaw",
+    "address": "rachelgledshaw@ulralen.sc.imapkit.com"
+   },
+   {
+    "name": "Varrima",
+    "address": "adam_pellfield@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Ixagaia",
+    "address": "lucy.fairden23@ixagaia.example"
+   },
+   {
+    "name": "Zenraix",
+    "address": "laura_hartwick@zenraix.example"
+   },
+   {
+    "name": "Varrima",
+    "address": "emma.thornley37@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Mark Dunden",
+    "address": "mdunden@kelravia.sc.imapkit.com"
+   },
+   {
+    "name": "James Elmden",
+    "address": "james.elmden94@jorlost.example"
+   },
+   {
+    "name": "Oliver Corridge",
+    "address": "ocorridge@fentaex.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-03-10T12:38:21.000Z",
+  "messageId": "<503605s99l3t$7o263511$jw1h7262@bramust.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "8bdb19d790123ba62cad87f0d2d6bff1ae908909c4645f309a028454aa479000",
+  "htmlSha256": "a2a1dfbe57733472b141ade0277de111f0fc97eb499bc40d6b68b2698b92b488",
+  "attachments": [
+   {
+    "filename": "tööplaan-8442.doc",
+    "contentType": "application/msword",
+    "size": 80384,
+    "sha256": "612890ee1e8da4124c2c5d98501c498b8d0b5d9cd5e2b163ed7073b9929d3d01"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 97,
+    "sha256": "6393a008a99960913805c4d5ce9ff57a5a9dbef2eefc0eed74047f332c7160f2",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 3495,
+    "sha256": "eaec9e3f64cd53f9aca11d156ab8be0ea6457dc0e20977c00f52bc47e7b5136b",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/msword",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "tööplaan-8442.doc",
+    "contentId": null,
+    "size": 80384,
+    "sha256": "612890ee1e8da4124c2c5d98501c498b8d0b5d9cd5e2b163ed7073b9929d3d01"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

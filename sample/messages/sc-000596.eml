@@ -1,0 +1,223 @@
+X-GM-THRID: 8758645727315987315
+X-Gmail-Labels: calgamo
+Delivered-To: samuel.standen@veldoon.example
+Received: by 10.86.97.6 with SMTP id g8dg261139lyn;        Fri, 31 Jul 2009
+ 14:02:02 -0700 (PDT)
+Received: by 10.86.3.11 with SMTP id 62ex3338410loe.00.6617863795661;
+ Fri, 31 Jul 2009 13:59:15 -0700 (PDT)
+DomainKey-Status: xxdv (ctji xjjw)
+Received-SPF: softfail (ixadonix.sc.imapkit.com: best guess record for
+ domain of transitioning
+ uqxpyxpt-1vnddcfcerkkljwdzu28wq2z08gseprp=xuwxch=tamkoia.example@zenmeix.sc.imapkit.com
+ does not designate 198.51.100.5 as permitted sender)
+ client-ip=198.51.100.5;
+Received: by 10.86.55.23 with POP3 id j06cy683703ftt.6;        Fri, 31 Jul
+ 2009 13:59:14 -0700 (PDT)
+X-Gmail-Fetch-Info: micyp@ralmust.sc.imapkit.com 1
+ mail.telsedal.sc.imapkit.com 110 micyp@ralmust.sc.imapkit.com
+Return-Path:
+ <uqxpyxpt-1vnddcfcerkkljwdzu28wq2z08gseprp=xuwxch=tamkoia.example@zenmeix.sc.imapkit.com>
+X-Original-To: george.corfield@telseex.example
+Delivered-To: george.corfield@telseex.example
+Received: from marmeex.example (marmeex.example [198.51.100.5])	by
+ varganix.example (Postfix) with ESMTP id 01e0932a9	for
+ <george.corfield@telseex.example>; Thu, 13 Mar 2008 18:23:23 +0200 (EET)
+Received: from marmeex.example (localhost [127.0.0.1])	by marmeex.example
+ (Postfix) with SMTP id b3f9713589c	for <george.corfield@telseex.example>;
+ Thu, 13 Mar 2008 18:23:30 +0200 (EET)
+Received: from localhost (localhost [127.0.0.1])	by jorniia.example
+ (Postfix) with ESMTP id b5D0D9562d	for <george.corfield@telseex.example>;
+ Thu, 13 Mar 2008 18:23:21 +0200 (EET)
+Received: from normuia.example (normuia.example [203.0.113.9])	by
+ braquiia.example (Postfix) with ESMTP id 2937eb3f8359	for
+ <kalle@ralmust.sc.imapkit.com>; Thu, 13 Mar 2008 18:23:21 +0200 (EET)
+Received: by normuia.example with SMTP id p52tc204433wox.20        for
+ <kalle@ralmust.sc.imapkit.com>; Thu, 13 Mar 2008 08:23:17 -0800 (PST)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=teltator.sc.imapkit.com; h=List-Unsubscribe: List-Help: List-Post:
+ List-Id: Sender: Content-Transfer-Encoding: Content-Type: Mime-Version:
+ References: In-Reply-To: Subject: To: Message-ID: Reply-To: From: Date;
+ q=dns/txt; s=sc1; t=1205425380;
+ bh=MOArnbd8bi6YkNjiXav9IucDOwz202uCrSmGwlKnSB0=;
+ b=LJ/PRfeeJyj9SXcbvq5cePc7zMP3JC77oVr4Zb+iIQM4BizRKTrK05C9xF/RSEqPUq36dJeTj
+ UofiSxcREhliA1HX/T1zQIlys87y1NaKBEQibeDYe9ccbIu2XoS6DFG1LCfFBMCF4+NU3HXJ17J
+ 0uu79yEdZGwQzjGAR4/Icp5gFTIqWXulejmSe6F0tq32jRfclxVL4ljp/UBh1oTnkSyRVu3G3BY
+ TTZt0Hfhbne+WfmMkXjjF4xcMH5tj9BKetS6/MV3m2OVlmN4nKPabK8jScDX4Nu1ATL1IOAHHpg
+ MmXw8eTu8ApkbVFuG1v8E3OVkexUBY4/c1/bDTbNrRJA==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=teltator.sc.imapkit.com; h=List-Unsubscribe: List-Help: List-Post:
+ List-Id: Sender: Content-Transfer-Encoding: Content-Type: Mime-Version:
+ References: In-Reply-To: Subject: To: Message-ID: Reply-To: From: Date;
+ q=dns/txt; s=sc1; t=1205425380;
+ bh=MOArnbd8bi6YkNjiXav9IucDOwz202uCrSmGwlKnSB0=;
+ b=LJ/PRfeeJyj9SXcbvq5cePc7zMP3JC77oVr4Zb+iIQM4BizRKTrK05C9xF/RSEqPUq36dJeTj
+ UofiSxcREhliA1HX/T1zQIlys87y1NaKBEQibeDYe9ccbIu2XoS6DFG1LCfFBMCF4+NU3HXJ17J
+ 0uu79yEdZGwQzjGAR4/Icp5gFTIqWXulejmSe6F0tq32jRfclxVL4ljp/UBh1oTnkSyRVu3G3BY
+ TTZt0Hfhbne+WfmMkXjjF4xcMH5tj9BKetS6/MV3m2OVlmN4nKPabK8jScDX4Nu1ATL1IOAHHpg
+ MmXw8eTu8ApkbVFuG1v8E3OVkexUBY4/c1/bDTbNrRJA==
+DomainKey-Signature: a=rsa-sha1; c=nofws; d=teltator.sc.imapkit.com; s=sc1; b=EAMXLGAROGHHFFUHHXOITILXGALQGKNB;
+Received: by 40.064.772.1 with SMTP id l9ul71977vgo.89.8354821925338;
+ Thu, 13 Mar 2008 08:23:17 -0800 (PST)
+Received: by 45.270.641.65 with SMTP id v02se529bks;	Thu, 13 Mar 2008
+ 08:23:04 -0800 (PST)
+X-Sender: enschg@teltator.sc.imapkit.com
+X-Apparently-To: amirskii@zenmeix.sc.imapkit.com
+Received: by 77.346.692.7 with SMTP id f6mr958167cst.14.7944162502483; Thu,
+ 13 Mar 2008 08:23:04 -0800 (PST)
+Received: from pelrimo.example (pelrimo.example [192.0.2.242]) by
+ ostrlinix.example with ESMTP id z04xi4603865rqt.0.4160.871.2.221.301.31;
+ Thu, 13 Mar 2008 08:23:04 -0800 (PST)
+Received-SPF: pass (ixadonix.sc.imapkit.com: domain of
+ andrei@teltator.sc.imapkit.com designates 192.0.2.242 as permitted sender)
+ client-ip=192.0.2.242;
+Authentication-Results: ostrlinix.example; spf=pass
+ (ixadonix.sc.imapkit.com: domain of andrei@teltator.sc.imapkit.com
+ designates 192.0.2.242 as permitted sender)
+ varmero.example=myinform@teltator.sc.imapkit.com; dkim=pass (test mode)
+ header.i=@teltator.sc.imapkit.com
+Received: by pelrimo.example with SMTP id i3ut54997fmk.91 for
+ <amirskii@zenmeix.sc.imapkit.com>; Thu, 13 Mar 2008 08:23:03 -0800 (PST)
+DomainKey-Signature: a=rsa-sha1; c=nofws; d=teltator.sc.imapkit.com; s=sc1; b=EAMXLGAROGHHFFUHHXOITILXGALQGKNB;
+Received: by 99.15.998.6 with SMTP id k2hn6757122xwf.88.6180083526822; Thu,
+ 13 Mar 2008 08:23:03 -0800 (PST)
+Received: from ?203.0.113.240? ( [203.0.113.77]) by ostrlinix.example with
+ ESMTPS id z10wr478207wid.08.8404.196.5.501.640.30 (vsjcxtw=CQQp3
+ cipher=OTHER); Thu, 13 Mar 2008 08:23:02 -0800 (PST)
+Date: Thu, 13 Mar 2008 18:23:00 +0200
+From: Teltator <andrei@teltator.sc.imapkit.com>
+X-Mailer: The Bat! (l9.6.4.94) Professional
+Reply-To: amirskii@zenmeix.sc.imapkit.com
+X-Priority: 3 (Normal)
+Message-ID: <01798327.84635589843029@teltator.sc.imapkit.com>
+To:
+ =?UTF-8?Q?=D0=90=D0=BD=D0=BD=D0=B0_=D0=9C=D0=B8=D1=80=D1=81=D0=BA=D0=B8?=
+ =?UTF-8?Q?=D0=B9?= <amirskii@zenmeix.sc.imapkit.com>
+Subject: =?UTF-8?Q?Re=3A_=D0=91=D1=83=D0=BC=D0=B0=D0=B6=D0=BD=D1=8B=D0=B9_=D0=B7?=
+ =?UTF-8?Q?=D0=BE=D0=BE=D0=BF=D0=B0=D1=80=D0=BA!_=D0=9D=D0=BE=D0=B2=D0=B8?=
+ =?UTF-8?Q?=D0=BD=D0=BA=D0=B0!?=
+In-Reply-To: <oat03k626163447276i053qj8x6j3g5490m3uvc22by0@sevvama.example>
+References: <oat03k626163447276i053qj8x6j3g5490m3uvc22by0@sevvama.example>
+Mime-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Sender: amirskii@zenmeix.sc.imapkit.com
+Precedence: bulk
+X-Google-Loop: ckixbe
+Mailing-List: list hkvneizc@zenmeix.sc.imapkit.com;	oxrzqze
+ yqkafqdgqfek@zenmeix.sc.imapkit.com
+List-Id: <wpeqcsjslfl.zenmeix.sc.imapkit.com>
+List-Post: <mailto:amirskii@zenmeix.sc.imapkit.com>
+List-Help: <mailto:dmitrii_gladev@zenmeix.sc.imapkit.com>
+List-Unsubscribe:
+ <https://u.sc.imapkit.com/sc-000596/gqmljexbachdwdul>,	<mailto:dmitrii.zoritskii@zenmeix.sc.imapkit.com>
+X-Virus-Scanned: qf qzbenem-rxj dj mdwwemrlp.telsedal.sc.imapkit.com
+X-Spam-Flag: No
+X-Spam-Checker-Version: UohwBnsxeajy 2.1.1 (0174-94-03)
+X-Spam-Level: 
+X-Spam-Status: No, upnof=-1.8 lunyhcan=5
+X-ZSpamC-Status: aogf=-1.8+0  gii_nwlza=5 siic_sqxel=
+X-ZSpamC-CustomRules: iypta_saso= xucdu_zcu= gfrwy_kckz=
+X-Spam-Tests: YYBRU_14=-7.413, KRVB_TBYKVVYOKCNM=7.541
+
+
+
+
+14.     =D0=9E=D0=B1=D0=BB=D0=B0=D1=87=D0=BD=D1=8B=D0=B9 =D0=BA=D1=80=D0=BE=
+=D1=82, =D0=B1=D1=83=D0=BC=D0=B0=D0=B3=D0=B0 =D0=B2 =D0=BA=D1=80=D0=B0=D0=BF=
+=D0=B8=D0=BD=D0=BA=D1=83, =D0=BB=D0=B0=D0=BF=D0=BA=D0=B8 =D0=B3=D0=B0=D1=80=
+=D0=BC=D0=BE=D1=88=D0=BA=D0=BE=D0=B9
+
+=D0=92=D0=BE=D1=82 =D0=BA=D1=82=D0=BE =D1=83 =D0=BD=D0=B0=D1=81 =D1=82=D0=B5=
+=D0=BF=D0=B5=D1=80=D1=8C =D0=B6=D0=B8=D0=B2=D1=91=D1=82 =D0=BD=D0=B0 =D0=BE=
+=D0=B1=D0=BB=D0=BE=D0=B6=D0=BA=D0=B5! =D0=97=D0=B0=D0=B3=D0=BB=D1=8F=D0=BD=
+=D0=B8=D1=82=D0=B5 =D0=B2 =D0=BD=D0=BE=D0=B2=D1=8B=D0=B9 =D0=B2=D1=8B=D0=BF=
+=D1=83=D1=81=D0=BA ;)
+
+
+
+=D0=92 =D1=81=D1=80=D0=B5=D0=B4=D1=83, 12 =D0=BC=D0=B0=D1=80=D1=82=D0=B0 202=
+5 =D0=B3., =D0=B2 14:36 =D1=80=D0=B5=D0=B4=D0=B0=D0=BA=D1=86=D0=B8=D1=8F =D0=
+=BF=D0=B8=D1=81=D0=B0=D0=BB=D0=B0:
+
+> =D0=9F=D1=80=D0=B8=D0=B2=D0=B5=D1=82 =D0=B2=D1=81=D0=B5=D0=BC!
+> =D0=A3 Teltator =D0=B2=D1=8B=D1=88=D0=B5=D0=BB =D0=B2=D0=B5=D1=81=D0=B5=D0=
+=BD=D0=BD=D0=B8=D0=B9 =D0=BA=D0=B0=D1=82=D0=B0=D0=BB=D0=BE=D0=B3 =C2=AB=D0=
+=91=D1=83=D0=BC=D0=B0=D0=B6=D0=BD=D1=8B=D0=B9 =D0=B7=D0=BE=D0=BE=D0=BF=D0=B0=
+=D1=80=D0=BA=C2=BB.
+> =D0=95=D1=81=D0=BB=D0=B8 =D0=B7=D0=B2=D0=B5=D1=80=D0=B8 =D0=B8=D0=B7 =D0=
+=B1=D1=83=D0=BC=D0=B0=D0=B3=D0=B8 =D0=B2=D0=B0=D0=BC =D0=BD=D0=B5 =D0=BF=D0=
+=BE =D0=B4=D1=83=D1=88=D0=B5, =D1=81=D0=BC=D0=B5=D0=BB=D0=BE =D0=BF=D1=80=D0=
+=BE=D0=BF=D1=83=D1=81=D0=BA=D0=B0=D0=B9=D1=82=D0=B5 =D1=8D=D1=82=D0=BE=D1=82=
+ =D0=B2=D1=8B=D0=BF=D1=83=D1=81=D0=BA.
+> =D0=90 =D1=82=D0=B5=D0=BC, =D0=BA=D1=82=D0=BE =D0=BB=D1=8E=D0=B1=D0=B8=D1=
+=82 =D0=BC=D0=B0=D1=81=D1=82=D0=B5=D1=80=D0=B8=D1=82=D1=8C, =D1=81=D0=BE=D0=
+=B2=D0=B5=D1=82=D1=83=D0=B5=D0=BC =D1=81=D0=BD=D0=B0=D1=87=D0=B0=D0=BB=D0=B0=
+ =D1=80=D0=B0=D0=B7=D0=B2=D0=B5=D1=80=D0=BD=D1=83=D1=82=D1=8C
+> =D0=BE=D0=B1=D0=BB=D0=BE=D0=B6=D0=BA=D1=83 =D0=B4=D0=BE =D0=BA=D0=BE=D0=BD=
+=D1=86=D0=B0: =D0=BD=D0=B0 =D0=BE=D0=B1=D0=BE=D1=80=D0=BE=D1=82=D0=B5 =D0=B5=
+=D1=81=D1=82=D1=8C =D0=A1=D0=AE=D0=A0=D0=9F=D0=A0=D0=98=D0=97!
+> =D0=A2=D0=B0=D0=BC =D0=BD=D0=B0=D1=80=D0=B8=D1=81=D0=BE=D0=B2=D0=B0=D0=BD =
+=D1=86=D0=B5=D0=BB=D1=8B=D0=B9 =D0=BB=D1=83=D0=B3 =D1=81 =D0=B4=D0=BE=D1=80=
+=D0=BE=D0=B6=D0=BA=D0=B0=D0=BC=D0=B8 =D0=B4=D0=BB=D1=8F =D0=BD=D0=B0=D1=88=
+=D0=B8=D1=85 =D0=B2=D1=8B=D0=B4=D1=83=D0=BC=D0=B0=D0=BD=D0=BD=D1=8B=D1=85 =
+=D0=B7=D0=B2=D0=B5=D1=80=D0=B5=D0=B9.
+> =D0=A5=D0=BE=D1=82=D0=B8=D1=82=D0=B5 =D0=BF=D0=BE=D1=81=D0=B5=D0=BB=D0=B8=
+=D1=82=D1=8C =D0=BD=D0=B0 =D0=BD=D1=91=D0=BC =D1=88=D1=83=D1=80=D1=88=D0=B0=
+=D1=89=D1=83=D1=8E =D1=86=D0=B0=D0=BF=D0=BB=D1=8E? =D0=9B=D0=B8=D1=81=D1=82=
+=D0=B0=D0=B9=D1=82=D0=B5 =D0=B4=D0=B0=D0=BB=D1=8C=D1=88=D0=B5.
+> =D0=92 =D1=81=D0=B5=D1=80=D0=B5=D0=B4=D0=B8=D0=BD=D0=B5 =D0=B2=D1=8B=D0=BF=
+=D1=83=D1=81=D0=BA=D0=B0 =D0=B2=D1=8B =D0=BD=D0=B0=D0=B9=D0=B4=D1=91=D1=82=
+=D0=B5 =D0=B2=D1=8B=D0=BA=D1=80=D0=BE=D0=B9=D0=BA=D1=83, =D0=B0 =D1=80=D1=8F=
+=D0=B4=D0=BE=D0=BC =E2=80=94 =D0=BF=D0=BE=D0=B4=D1=81=D0=BA=D0=B0=D0=B7=D0=
+=BA=D1=83,
+> =D0=BA=D0=B0=D0=BA =D1=81=D0=BB=D0=BE=D0=B6=D0=B8=D1=82=D1=8C =D0=B4=D0=BB=
+=D0=B8=D0=BD=D0=BD=D1=8B=D0=B9 =D0=BA=D0=BB=D1=8E=D0=B2, =D1=87=D1=82=D0=BE=
+=D0=B1=D1=8B =D0=BE=D0=BD =D0=BE=D1=82=D0=BA=D1=80=D1=8B=D0=B2=D0=B0=D0=BB=
+=D1=81=D1=8F =D0=B8 =D0=B7=D0=B0=D0=BA=D1=80=D1=8B=D0=B2=D0=B0=D0=BB=D1=81=
+=D1=8F
+> =D0=B1=D0=B5=D0=B7 =D0=BA=D0=BB=D0=B5=D1=8F...
+
+> P.S. =D0=95=D1=81=D0=BB=D0=B8 =D1=83 =D0=B2=D0=B0=D1=88=D0=B5=D0=B3=D0=BE =
+=D0=B7=D0=B2=D0=B5=D1=80=D1=8F =D0=BF=D0=BE=D0=BB=D0=BE=D1=81=D0=BA=D0=B8 =
+=D0=B2=D0=BC=D0=B5=D1=81=D1=82=D0=BE =D0=BF=D1=8F=D1=82=D0=B5=D0=BD, =D0=BD=
+=D0=B5 =D1=81=D0=BF=D0=B5=D1=88=D0=B8=D1=82=D0=B5
+> =D0=B1=D1=80=D0=B0=D1=82=D1=8C =D0=BD=D0=BE=D0=B2=D1=8B=D0=B9 =D0=BB=D0=B8=
+=D1=81=D1=82: =D1=82=D0=B0=D0=BA=D0=BE=D0=B9 =D0=BF=D0=BE=D1=80=D0=BE=D0=B4=
+=D1=8B =D1=83 =D0=BD=D0=B0=D1=81 =D0=B5=D1=89=D1=91 =D0=BD=D0=B5 =D0=B1=D1=
+=8B=D0=BB=D0=BE. =D0=9E=D1=81=D1=82=D0=B0=D0=BB=D0=BE=D1=81=D1=8C
+> =D0=BF=D1=80=D0=B8=D0=B4=D1=83=D0=BC=D0=B0=D1=82=D1=8C =D0=B5=D0=B9 =D0=B8=
+=D0=BC=D1=8F :)
+
+
+
+--=20
+ =D0=A0=D0=B5=D0=B4=D0=B0=D0=BA=D1=86=D0=B8=D1=8F Teltator               mai=
+lto:andrei@teltator.sc.imapkit.com
+
+
+--~--~---------~--~----~------------~-------~--~----~
+=D0=92=D1=8B =D0=BF=D0=BE=D0=BB=D1=83=D1=87=D0=B8=D0=BB=D0=B8 =D1=8D=D1=82=
+=D0=BE=D1=82 =D0=B2=D1=8B=D0=BF=D1=83=D1=81=D0=BA, =D0=BF=D0=BE=D1=81=D0=BA=
+=D0=BE=D0=BB=D1=8C=D0=BA=D1=83 =D0=BF=D0=BE=D0=B4=D0=BF=D0=B8=D1=81=D0=B0=D0=
+=BB=D0=B8=D1=81=D1=8C =D0=BD=D0=B0 =D1=80=D0=B0=D1=81=D1=81=D1=8B=D0=BB=D0=
+=BA=D1=83 =D0=BA=D0=BB=D1=83=D0=B1=D0=B0 =C2=AB=D0=91=D1=83=D0=BC=D0=B0=D0=
+=B6=D0=BD=D1=8B=D0=B9 =D0=B7=D0=BE=D0=BE=D0=BF=D0=B0=D1=80=D0=BA=C2=BB =D0=
+=BE=D1=82 Teltator.
+ =D0=A7=D1=82=D0=BE=D0=B1=D1=8B =D0=BF=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D1=82=
+=D1=8C=D1=81=D1=8F =D1=81=D0=B2=D0=BE=D0=B5=D0=B9 =D0=BF=D0=BE=D0=B4=D0=B5=
+=D0=BB=D0=BA=D0=BE=D0=B9 =D1=81 =D1=87=D0=B8=D1=82=D0=B0=D1=82=D0=B5=D0=BB=
+=D1=8F=D0=BC=D0=B8 =D0=BA=D0=BB=D1=83=D0=B1=D0=B0, =D0=BE=D1=82=D0=BF=D1=80=
+=D0=B0=D0=B2=D1=8C=D1=82=D0=B5 =D0=BF=D0=B8=D1=81=D1=8C=D0=BC=D0=BE =D1=81=
+=D1=8E=D0=B4=D0=B0:
+amirskii@zenmeix.sc.imapkit.com
+ =D0=95=D1=81=D0=BB=D0=B8 =D0=B2=D1=8B =D0=B1=D0=BE=D0=BB=D1=8C=D1=88=D0=B5 =
+=D0=BD=D0=B5 =D1=85=D0=BE=D1=82=D0=B8=D1=82=D0=B5 =D0=BF=D0=BE=D0=BB=D1=83=
+=D1=87=D0=B0=D1=82=D1=8C =D0=B2=D1=8B=D0=BF=D1=83=D1=81=D0=BA=D0=B8 =D0=BA=
+=D0=B0=D1=82=D0=B0=D0=BB=D0=BE=D0=B3=D0=B0, =D0=BD=D0=B0=D0=BF=D0=B8=D1=88=
+=D0=B8=D1=82=D0=B5 =D0=BF=D0=BE =D0=B0=D0=B4=D1=80=D0=B5=D1=81=D1=83: dmitri=
+i.zoritskii@zenmeix.sc.imapkit.com
+ =D0=92=D1=81=D0=B5 =D0=B2=D1=8B=D0=BF=D1=83=D1=81=D0=BA=D0=B8 =D0=B8 =D0=BD=
+=D0=BE=D0=B2=D0=BE=D1=81=D1=82=D0=B8 =D0=BA=D0=BB=D1=83=D0=B1=D0=B0 =D1=81=
+=D0=BE=D0=B1=D1=80=D0=B0=D0=BD=D1=8B =D0=BD=D0=B0 =D1=81=D1=82=D1=80=D0=B0=
+=D0=BD=D0=B8=D1=86=D0=B5 https://l.sc.imapkit.com/sc-000596/1
+-~----------~----~----~----~------~----~------~--~---

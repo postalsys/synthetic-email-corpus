@@ -1,0 +1,342 @@
+{
+ "corpusId": "sc-000182",
+ "expected": {
+  "subject": "FW: kutse Pilvepöörise laadale",
+  "from": [
+   {
+    "name": "Peter Elmfield",
+    "address": "peterelmfield@ixanion.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Thomas Bradton",
+    "address": "thomas_bradton@telniro.example"
+   },
+   {
+    "name": "Oliver Ashwick",
+    "address": "oliver.ashwick@ixanion.example"
+   },
+   {
+    "name": "Jorseia",
+    "address": "mari@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   },
+   {
+    "name": "Jorseia",
+    "address": "peeterpoloja@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Urmas Laalill",
+    "address": "urmaslaalill@sordotor.example"
+   },
+   {
+    "name": "Samuel Stanford",
+    "address": "samuel.stanford88@velkoora.example"
+   },
+   {
+    "name": "Kadri Randvere",
+    "address": "krandvere@marseia.example"
+   },
+   {
+    "name": "Urmas Leparu",
+    "address": "urmasleparu@ostrdonix.example"
+   },
+   {
+    "name": "Kadri Saaste",
+    "address": "kadri.saaste@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Rachel Gledridge",
+    "address": "rachelgledridge@ixanion.example"
+   },
+   {
+    "name": "Margus Kuuaru",
+    "address": "margus@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Ralmust",
+    "address": "dradton@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Varrima",
+    "address": "lkalkivi@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Siim Varsepp",
+    "address": "siim_varsepp@vellion.sc.imapkit.com"
+   },
+   {
+    "name": "Varrima",
+    "address": "msilste@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Varrima",
+    "address": "margus@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Varrima",
+    "address": "kalle@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Mari Lepste",
+    "address": "mlepste@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Varrima",
+    "address": "spalaru@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Samuel Pellridge",
+    "address": "spellridge@sorquivia.example"
+   },
+   {
+    "name": "Varrima",
+    "address": "maarjapolste@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Maarja Varvere",
+    "address": "yenusmlcierbz010@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Siim Siloja",
+    "address": "ssiloja@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Piret Halsepp",
+    "address": "piret@branimo.example"
+   },
+   {
+    "name": "Ostrloora",
+    "address": "siim_marlill@ostrloora.example"
+   },
+   {
+    "name": "Varrima",
+    "address": "maripalsepp@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Adam Kellridge",
+    "address": "adam_kellridge@braravia.example"
+   },
+   {
+    "name": "Ralniro",
+    "address": "info@ralniro.example"
+   },
+   {
+    "name": "Delsero",
+    "address": "priit_korkivi@delsero.example"
+   },
+   {
+    "name": "Triin Leparu",
+    "address": "triin.leparu@velkoora.example"
+   },
+   {
+    "name": "Velkoora",
+    "address": "siim.kuupuu@velkoora.example"
+   },
+   {
+    "name": "Samuel Corley",
+    "address": "samuel@ixanion.example"
+   },
+   {
+    "name": "Daniel Kellwell",
+    "address": "dkellwell@halquion.example"
+   },
+   {
+    "name": "Andres Halkivi",
+    "address": "andreshalkivi@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Mari Saasalu",
+    "address": "mari.saasalu@ixanion.example"
+   },
+   {
+    "name": "Piret Vararu",
+    "address": "piretvararu@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Priit Kuumets",
+    "address": "priit.kuumets16@velkoora.example"
+   },
+   {
+    "name": "Priit Tõnoja",
+    "address": "priit.tonoja@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Maarja Kuusalu",
+    "address": "maarjakuusalu@velgavia.example"
+   },
+   {
+    "name": "Siim Palkivi",
+    "address": "siim.palkivi32@mardolen.example"
+   },
+   {
+    "name": "Toomas Varoja",
+    "address": "toomasvaroja@velkoora.example"
+   },
+   {
+    "name": "Kati Metspuu",
+    "address": "kati@zenraix.example"
+   },
+   {
+    "name": "Adam Morby",
+    "address": "adammorby@ixanion.example"
+   },
+   {
+    "name": "Kadri Kalaru",
+    "address": "kkalaru@rallion.example"
+   },
+   {
+    "name": "Tiiu Tõnmaa",
+    "address": "tiiutonmaa@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Varrima",
+    "address": "priit_halpuu@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "LäĖ ÅņJĻ\u0005",
+    "address": "mart.poloja79@ixanion.example"
+   },
+   {
+    "name": "LäĖ ÅņJĻ\u0005",
+    "address": "mart.poloja79@ixanion.example"
+   },
+   {
+    "name": "Mart Põloja",
+    "address": "mart.poloja79@ixanion.example"
+   },
+   {
+    "name": "",
+    "address": "lucy.kellwell33@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "helen_pallill@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "kmrx327@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "priit_kaloja@ostrloora.example"
+   },
+   {
+    "name": "",
+    "address": "kmarlill@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "triin.silkivi@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "marivarkivi@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "peeterlepmaa@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "margus.korsalu87@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "tonu@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "ulle.laamets@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "margus_polsalu@velmudal.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "ywfzubgeo193@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "mari.marmae@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "helenkorsepp@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "margus_varmets@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "rein_marmets@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "urmas@velmudal.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "jaan.lepmets90@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "helenlaamaa@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "priit.saapuu22@zentaix.example"
+   },
+   {
+    "name": "",
+    "address": "kadrikuuste@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "toomas_kuuaru@varrima.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-10-06T10:09:00.000Z",
+  "messageId": "<98613693923024.2H4052791X@kavdonix.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "2690047cf61bbff276461688659a0f519b94ebcdeb5b076089cc605dabd76935",
+  "htmlSha256": "05a7a3abbf635f22f44ddc0b484e6406426607cca3b533598c9b30f7dbdcaffb",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-4",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 2350,
+    "sha256": "0c19ce47516606757bcee7cfe2f196b8e501457f7e459a4f49de831b8084d3e0",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "iso-8859-4",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 5602,
+    "sha256": "1eb02751b251c662fdda211803669e5b4227fd129de15743a987ba1bd68c638a",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

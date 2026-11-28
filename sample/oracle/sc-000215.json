@@ -1,0 +1,47 @@
+{
+ "corpusId": "sc-000215",
+ "expected": {
+  "subject": "Stanshaw mustrikogumik paberihuvilistele!",
+  "from": [
+   {
+    "name": "",
+    "address": "tiiu_halmae@ixarivia.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "kati_vararu@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "tiiu_halmae@ixarivia.example"
+   }
+  ],
+  "date": "2006-11-21T05:32:00.000Z",
+  "messageId": "<39781793752761.58J3420D8M@ulraon.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "462740e451be9f27fc7f4a0706ed22a2ca279b8b95fb2905f3df1d7a05e17614",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "windows-1257",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 2043,
+    "sha256": "5853dd7c3f5ae48e9a627d48a851766a61c1bf24e9e75722ad781f390bbc4045",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

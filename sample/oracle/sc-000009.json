@@ -1,0 +1,182 @@
+{
+ "corpusId": "sc-000009",
+ "expected": {
+  "subject": "Display setup",
+  "from": [
+   {
+    "name": "Ruth Gledwick",
+    "address": "ruth@zendodal.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Sophie Gledford",
+    "address": "sophie.gledford@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Laura Lindridge",
+    "address": "laura.lindridge85@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Thomas Bradfield",
+    "address": "tbradfield@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   },
+   {
+    "name": "Oliver Morby",
+    "address": "oliver.morby@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Oliver Ashridge",
+    "address": "oliver@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Rachel Wickden",
+    "address": "rachelwickden@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Zendodal",
+    "address": "mwasfp1412@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "Grace Quenfield",
+    "address": "grace.quenfield24@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Zendodal",
+    "address": "ruth@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "Ralseon",
+    "address": "george.wickwick24@ralseon.example"
+   },
+   {
+    "name": "Lucy Elmford",
+    "address": "lucy.elmford@lumlidal.example"
+   },
+   {
+    "name": "Peter Stanmore",
+    "address": "pstanmore@lumquist.example"
+   },
+   {
+    "name": "Grace Fairfield",
+    "address": "grace@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Jorseia",
+    "address": "bcjjezjb491@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Henry Stanwick",
+    "address": "henry.stanwick87@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Chloe Thornby",
+    "address": "chloe@varseora.example"
+   },
+   {
+    "name": "Grace Quenwell",
+    "address": "grace_quenwell@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Laura Fairley",
+    "address": "laura.fairley56@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Sophie Kellshaw",
+    "address": "skellshaw@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "Adam Fairwick",
+    "address": "afairwick@jorvavia.example"
+   },
+   {
+    "name": "Laura Wickmore",
+    "address": "laura_wickmore@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "Samuel Bradley",
+    "address": "samuelbradley@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Rachel Gledshaw",
+    "address": "rachelgledshaw@ulralen.sc.imapkit.com"
+   },
+   {
+    "name": "Varrima",
+    "address": "adam_pellfield@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Lucy Elmford",
+    "address": "lucy@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Ixagaia",
+    "address": "lucy.fairden23@ixagaia.example"
+   },
+   {
+    "name": "Mark Radshaw",
+    "address": "mark.radshaw36@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Zenraix",
+    "address": "laura_hartwick@zenraix.example"
+   },
+   {
+    "name": "Mark Dunden",
+    "address": "mdunden@kelravia.sc.imapkit.com"
+   },
+   {
+    "name": "James Elmden",
+    "address": "james.elmden94@jorlost.example"
+   },
+   {
+    "name": "Oliver Corridge",
+    "address": "ocorridge@fentaex.example"
+   },
+   {
+    "name": "Oliver Fairmore",
+    "address": "oliver_fairmore@zendodal.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-05-18T11:15:03.000Z",
+  "messageId": "<656i93l17c5q$qn21qp71$9v2r9040@bramust.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "13433e4880a8114c2c1d5009b2a999b47666a38e4d2930f5632907da12a727fa",
+  "htmlSha256": "a1f455d12ec46375eafd5dac1f1adc13770e31ca792a6eebb60c6654b4f7975b",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 391,
+    "sha256": "763c45d27bc75ef6aa8046887d4539d07261f80ff3412ffd717e9bc9dcf055a1",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 6216,
+    "sha256": "e910155104bcaaed4d32d1ec5c55a92b6f22139fcc4e57cd41f71194a48b1d09",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

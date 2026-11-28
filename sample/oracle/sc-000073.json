@@ -1,0 +1,72 @@
+{
+ "corpusId": "sc-000073",
+ "expected": {
+  "subject": "Töötoa kutse",
+  "from": [
+   {
+    "name": "Anu Lepmets",
+    "address": "anu.lepmets80@ulkoora.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-12-01T14:50:24.000Z",
+  "messageId": "<391913u129v5$88st0924$4505n2d1@tamlion.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "0a6d09802e1b31a09abc26e4dbfa32b4ebf0532bfcef675770176f821d105c54",
+  "htmlSha256": "adb89240de894d8b80839a75b416edfe1ebfcb21cb3f70a4e86a0450587fd688",
+  "attachments": [
+   {
+    "filename": "leping-4542.p7s",
+    "contentType": "application/x-pkcs7-signature",
+    "size": 2248,
+    "sha256": "38e40cd398128df57355a6808c567622a6d8b292a4e3e815a072c84c5eeaf8ed"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 222,
+    "sha256": "97ed631e8b6fa3a9b73c4243b9b2814b45af93aff76996c6402f53651899a6a3",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1293,
+    "sha256": "61b69295cd4536c79c197953c9c87701ab878e6bcf3ed9cc9a48a61fd3d2b237",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/x-pkcs7-signature",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "leping-4542.p7s",
+    "contentId": null,
+    "size": 2248,
+    "sha256": "38e40cd398128df57355a6808c567622a6d8b292a4e3e815a072c84c5eeaf8ed"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

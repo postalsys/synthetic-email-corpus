@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000004",
+ "expected": {
+  "subject": "RE: Window display",
+  "from": [
+   {
+    "name": "Ruth Gledwick",
+    "address": "ruth@zendodal.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-03-01T14:58:00.000Z",
+  "messageId": "<206z10q599d0$1b67qx85$c28f6495@bramust.example>",
+  "inReplyTo": "<568524416bfdbe19f2132bde99@sevvama.example>",
+  "references": [],
+  "textSha256": "4002fa98c18e5d56f31d4fcd6bdb76c99fa45d93d6bb40b734f358395be1d26b",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1546,
+    "sha256": "932e3e37253890b3da9f37029218057dd0219e9bec73224ac37e9df79e2f91a1",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

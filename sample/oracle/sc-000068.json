@@ -1,0 +1,74 @@
+{
+ "corpusId": "sc-000068",
+ "expected": {
+  "subject": "Krõps-kriiks! Uudiseid meie paberilinnast",
+  "from": [
+   {
+    "name": "Mihkel Kõrmäe",
+    "address": "mihkel.kormae97@jorseia.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Kristel Kuusepp",
+    "address": "lsphvoo810@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Peeter Kõrlill",
+    "address": "peeter.korlill90@teltator.sc.imapkit.com"
+   },
+   {
+    "name": "Helen Silpuu",
+    "address": "helen@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Piret Halmäe",
+    "address": "piret.halmae@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Piret Kalvere",
+    "address": "piret_kalvere@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Tiiu Tõnsepp",
+    "address": "ttonsepp@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Rein Silaru",
+    "address": "rein_silaru@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Helen Kõroja",
+    "address": "helen.koroja18@jorseia.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-09-08T14:45:09.000Z",
+  "messageId": "<65KG5ESM.5768934@jorseia.sc.imapkit.com>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "1d7210a699e8b413084827ae35cc6a340cab77d7407c70e28dfc6f3df7f7054c",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "windows-1252",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 10751,
+    "sha256": "dd228e9b50d10ef4d5db4342c4f2f92703e68b8bda01268110b6cf68c1c96386",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "python": [
+   "textSha256"
+  ]
+ }
+}

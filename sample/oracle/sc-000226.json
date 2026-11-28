@@ -1,0 +1,46 @@
+{
+ "corpusId": "sc-000226",
+ "expected": {
+  "subject": "Your Zenninix Clay Kit Is Ready for Pickup",
+  "from": [
+   {
+    "name": "Zenninix",
+    "address": "thomasdunwell@zenninix.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-09-18T18:44:09.000Z",
+  "messageId": "<80615648.1118028385778.JtulPwkd.htisd@ulmeia.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": null,
+  "htmlSha256": "dea57c63d083553412dc3c83710944f640100363e67ae46eda2c5136a6e73a85",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/html",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 917,
+    "sha256": "eb6a3a6011583e23800fa5a6133a7518df5cb18b1024a002aa96f6693b9c6137",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "python": [
+   "htmlSha256"
+  ]
+ }
+}

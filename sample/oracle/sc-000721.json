@@ -1,0 +1,46 @@
+{
+ "corpusId": "sc-000721",
+ "expected": {
+  "subject": "You're invited: Teltator’s Paper Lantern Saturday",
+  "from": [
+   {
+    "name": "James Elmmore",
+    "address": "jameselmmore@teltator.sc.imapkit.com"
+   }
+  ],
+  "to": [],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "team@zenkoia.example"
+   }
+  ],
+  "date": "2008-06-27T10:46:16.000Z",
+  "messageId": "<9699BS58.5013645@teltator.sc.imapkit.com>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "5c647ca8a0a7c39f80d4677a443f3b16dc9d05f3e979e8f16d9ede4d1cfaa6ff",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "windows-1252",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 4413,
+    "sha256": "2476ada2020fc6498b8e2010b219836ab57e5c244cf33e9e8166dcf6dff86698",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "python": [
+   "textSha256"
+  ]
+ }
+}

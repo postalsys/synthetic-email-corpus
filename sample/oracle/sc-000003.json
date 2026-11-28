@@ -1,0 +1,60 @@
+{
+ "corpusId": "sc-000003",
+ "expected": {
+  "subject": "Tamdoro: Stanshaw",
+  "from": [
+   {
+    "name": "Samuel Morden",
+    "address": "samuel.morden@tamdoro.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-06-08T17:50:53.000Z",
+  "messageId": "<7747DL55.6311393@tamdoro.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "6cef01720ff9006fab856333daf1c53c097c087b1344b215369f524bf3373348",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "minutes-5624.ppt",
+    "contentType": "application/vnd.ms-powerpoint",
+    "size": 293888,
+    "sha256": "8a921fb55fa4dc800529c9650797dfd995d766b739b5b6b2779c3157b686e810"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-13",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 21,
+    "sha256": "fe3bb11b16aa39a6015d948ceaa7a00c911757fbf12ac41e7ed784086332226c",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/vnd.ms-powerpoint",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "inline",
+    "filename": "minutes-5624.ppt",
+    "contentId": null,
+    "size": 293888,
+    "sha256": "8a921fb55fa4dc800529c9650797dfd995d766b739b5b6b2779c3157b686e810"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

@@ -1,0 +1,99 @@
+{
+ "corpusId": "sc-000944",
+ "expected": {
+  "subject": "Kutse Paberilaternate õhtule",
+  "from": [
+   {
+    "name": "Jaan Põlsalu",
+    "address": "jaan.polsalu@ralmust.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Ralmust",
+    "address": "kalle@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2008-09-02T15:54:12.000Z",
+  "messageId": "<63314223e30bc4591b0595479db75ed7f035f21F94@sorlist.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "1f452b3331d55d49c473086916242d43fa9f84ab72a70887fe8589f145bc02e5",
+  "htmlSha256": "d8b30ee0e9721fc3495637afb2b0ec94e4831d3dcaa1225df2980e07e2467c6d",
+  "attachments": [
+   {
+    "filename": "pakkumine-4983.jpg",
+    "contentType": "image/jpeg",
+    "size": 6836,
+    "sha256": "5e92cc5c3cfd521cb4a3e5c197656d29f642627d6ae0891bc06c71e2df44ae9a"
+   },
+   {
+    "filename": "leping-3918.jpg",
+    "contentType": "image/jpeg",
+    "size": 3529,
+    "sha256": "f6e94dc63369a2a38b3374086b0e84eaedd21877a257b91f455ef73a79fd89fc"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 995,
+    "sha256": "9d7a427f6751e2ffd603ab35dba35572649efc74e73a1565d119112d1d8cb27e",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 6347,
+    "sha256": "4874933a9bdf9c0d0f777f93c8796d6b942b08771f2dae322632644773109a1f",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "inline",
+    "filename": "pakkumine-4983.jpg",
+    "contentId": "<zqpzx182.rpr@telranix.example>",
+    "size": 6836,
+    "sha256": "5e92cc5c3cfd521cb4a3e5c197656d29f642627d6ae0891bc06c71e2df44ae9a"
+   },
+   {
+    "path": "2",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "inline",
+    "filename": "leping-3918.jpg",
+    "contentId": "<kmgch955.vcc@telranix.example>",
+    "size": 3529,
+    "sha256": "f6e94dc63369a2a38b3374086b0e84eaedd21877a257b91f455ef73a79fd89fc"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "mailparser": [
+   "attachmentCount"
+  ],
+  "postalMime": [
+   "htmlSha256"
+  ],
+  "python": [
+   "htmlSha256"
+  ]
+ }
+}

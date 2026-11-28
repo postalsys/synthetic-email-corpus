@@ -1,0 +1,88 @@
+{
+ "corpusId": "sc-000583",
+ "expected": {
+  "subject": "Re: ярмарка облаков",
+  "from": [
+   {
+    "name": "�\u0010V����@Ș�����\tҥt:�\u0002y",
+    "address": "dmitrii_lazev@teltator.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "amirskii@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "amirskii@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "date": "2008-04-27T16:50:51.000Z",
+  "messageId": "<65d44fa70945762459d313q0028t1w64258zes00v03u@sevvama.example>",
+  "inReplyTo": "<5q82504r6589355737o76274k27j115b400u45022293@sevvama.example>",
+  "references": [
+   "<v9774mv33084388736v2n5j5h43nk579ah5e94j046i4@sevvama.example>",
+   "<l5594xl88137526486y9j1lk51u60147m521042500j@sevvama.example>",
+   "<s2683vi09631750934r76a8lgy7i90868954n14j6w8u@sevvama.example>",
+   "<l0343hq39418885144z589l368ht03a536m65s17kgv1@sevvama.example>",
+   "<f9w88r078084236607h3o99f3y2z28687w9425w1vl9y@sevvama.example>",
+   "<cyw447455809101671n72yrw6q7o0v676465460y46@sevvama.example>",
+   "<0c31216a6287560828i4s666p8uh351t710kpm394322@sevvama.example>",
+   "<93a36o8f6928082039h0y1k909gr73uu0065w6018flc@sevvama.example>",
+   "<66y76hr82087495421u3511l3t8y965ova49ktst1r06@sevvama.example>",
+   "<5q82504r6589355737o76274k27j115b400u45022293@sevvama.example>"
+  ],
+  "textSha256": "c45ba5f39409de37ff38bca1452931b75f24b687df811b8c74b67ed4ece35f7d",
+  "htmlSha256": "011e98bfb6488fbf1f333498f4df08dea5a62d0c2c63927f77ebb82e38b2d1c5",
+  "attachments": [
+   {
+    "filename": "agenda.jpg",
+    "contentType": "image/jpeg",
+    "size": 17871,
+    "sha256": "06cde340ff22f0637214d9d4727b4cefac058199a5ea1b29f73eb8ae6b0a5791"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 814,
+    "sha256": "b2ecf92ba789fbd8928d426e4642974fbef6cf654672331fdc3056fee579ffd6",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "text/html",
+    "charset": "UTF-8",
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 861,
+    "sha256": "cd223098810a5bba09f281e53d8df04762fc7949a962c2881bde7d2e274f7e0e",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "inline",
+    "filename": "agenda.jpg",
+    "contentId": null,
+    "size": 17871,
+    "sha256": "06cde340ff22f0637214d9d4727b4cefac058199a5ea1b29f73eb8ae6b0a5791"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

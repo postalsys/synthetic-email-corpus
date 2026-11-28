@@ -1,0 +1,137 @@
+X-GM-THRID: 3679358667027874698
+X-Gmail-Labels: Postkast,velravia,Avatud,ralniro ixaliro
+Delivered-To: samuel.standen@veldoon.example
+Received: by 12.30.066.09 with SMTP id o35wuj316709hjk;        Mon, 26 Dec
+ 2016 04:11:07 -0800 (PST)
+X-Received: by 86.753.80.74 with SMTP id xp5oq9071663qmt.636.7963168281556;
+ Mon, 26 Dec 2016 04:11:07 -0800 (PST)
+Return-Path: <kadri>
+Received: from fenlist.example (fenlist.example.
+ [2001:db8:be7d:2ce5::d447::248])        by ostrlinix.example with ESMTPS
+ id k15ev7149218uge.838.5275.473.5.147.18.76        for
+ <samuel.standen@veldoon.example>        (sgufzwa=NAV4_3
+ oyibqp=CCDNC-OTC-WLD136-ULC-GRB521 ktfv=065/874);        Mon, 26 Dec 2016
+ 04:11:07 -0800 (PST)
+Received-SPF: pass (ixadonix.sc.imapkit.com: best guess record for domain
+ of postmaster@fenlist.example designates 2001:db8:be7d:2ce5::d447::248 as
+ permitted sender) client-ip=2001:db8:be7d:2ce5::d447::248;
+Authentication-Results: ostrlinix.example;       dkim=pass
+ header.i=@ulralen.sc.imapkit.com;       spf=pass (ixadonix.sc.imapkit.com:
+ best guess record for domain of postmaster@fenlist.example designates
+ 2001:db8:be7d:2ce5::d447::248 as permitted sender)
+ norlovia.example=fenlist.example;       dmarc=pass (p=QUARANTINE dis=NONE)
+ bralist.example=ulralen.sc.imapkit.com
+Received: by fenlist.example with SMTP id l80pk1987800zfp.2        for
+ <samuel.standen@veldoon.example>; Mon, 26 Dec 2016 04:11:07 -0800 (PST)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=ulralen.sc.imapkit.com; h=Content-Transfer-Encoding: Content-Type: Date:
+ Message-ID: In-Reply-To: References: Subject: To: From: MIME-Version;
+ q=dns/txt; s=sc1; t=1482754267;
+ bh=mMuP9I7S3Ik/XPDCKGMHiVJ6ldfL60SoTcnmzp5mK3Q=;
+ b=HaTYlJx8CZ+iUqrcPx8/3/Rxbk3suSnSFdF+J5qJqjYagLI9ZBqZnkDWOuHxM+WRvWB5WlcwL
+ aRLGo6e1hANbLsPhp+JPGZNAS2uZXmw6QhXfxGQ0iHXy/plp+J+zOopIRdjYv/hboqmmN21PGcK
+ 7I3e86aXSfCajCtnbJBDbFFql2auYwmdHxS288a5cjdA0EPK1pU8aTJGVTlPb7DSzIc8GwSmUfz
+ Z4yZ4nWxO8fPnCjOYhtkz1cLKt3x04PW50Zvo/zUzuO5kou1vrNArd4WM1nklbzTi8w8qOmhEuk
+ vUDQPK8BgjPrYBuUDJVSKRC3Mrl/qfp7gtMA0V1u7v2g==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=varquiix.example; s=20130820;
+ h=x-gm-message-state:mime-version:from:to:auto-submitted:subject
+ :references:in-reply-to:message-id:date:content-transfer-encoding;
+ bh=x/y/3NIZrMixTCzpPIYgqByoeRQgGHCStnJIR5be6xb=;
+ b=d25L6zJV+5Yo90N3n44nELHz5Qmagyq4t4mPPgECX+GHIZPCQLtBcBgL6dNlLIBZ0h
+ bqCb9yEH7fpGOr2M5A6oQqLcxoWcThst1KkYWWi2BuYxCJJlNiUVPNp4U3kyHCzfy/eJ
+ iIdO7hSqy4GYDPwZQqaRcp0ne7ymJMMzDgMiMqI1UD9dxfvOBIuiU46w2EsbLQhl4UQx
+ P0iAtuH9Jf1UCBv7SJqcRXfsCo1qdz51kfn06Q5aspc88LAUlEdNgiKc6W8I65CWaoLS
+ QAsxfRaHib32ahJDwV5WnblCFyUk9MD/yxuyG2AkYReDLPTyuXjL3T+Ycvr8LlhMOqaH
+ HysJ==
+X-Gm-Message-State:
+ TSyUO54qP9DUc+4EbRYleSWn5QYTXY9+MZKvjLtVAgA4wAw6ziYLMeDqemE0W5O1vm1BWSwBoBTIX1jvY9r2hf6fk41q4jR0Oa==
+X-Received: by 47.964.03.41 with SMTP id h14xp7131887gcl.23.8734555270542;
+ Mon, 26 Dec 2016 04:11:07 -0800 (PST)
+MIME-Version: 1.0
+Return-Path: <kadri>
+Received: by 47.964.03.41 with SMTP id z67hz0099512giu.26; Mon, 26 Dec 2016
+ 04:11:07 -0800 (PST)
+From: George Fairshaw <mailer-daemon@ulralen.sc.imapkit.com>
+To: samuel.standen@veldoon.example
+Auto-Submitted: auto-replied
+Subject: Ulralen Delivery Report (Returned)
+References: <c44e456b-4bce-fd46-f7c9-681a618810da@jorloro.sc.imapkit.com>
+ <766b70e1-93Ed-f802-8e48-7aEa93e193Bf@teltator.sc.imapkit.com>
+In-Reply-To: <766b70e1-93Ed-f802-8e48-7aEa93e193Bf@teltator.sc.imapkit.com>
+X-Failed-Recipients: moi+pp87l16263408ikm5b@jorloro.sc.imapkit.com
+Message-ID: <93cadb8ea7d650ce7613d81352f9@ixadonix.sc.imapkit.com>
+Date: Mon, 26 Dec 2016 12:11:07 +0000
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+Your message could not be delivered to this mailbox:
+
+     igs+jh64i09674825ovz5d@jorloro.sc.imapkit.com
+
+Details from the final delivery attempt:
+Ulralen passed the envelope to the receiving host for jorloro.sc.imapkit.co=
+m. The host, ridgepost.example [192.0.2.118], declined the recipient.
+
+The receiving host gave the following explanation:
+550 5.1.1 This group mailbox has been retired for the season
+
+
+----- Returned message -----
+
+DKIM-Signature: v=3D1; a=3Drsa-sha256; c=3Drelaxed/simple;
+        d=3Dveldoon.example; s=3Dspringmail;
+        h=3Ddate:from:to:subject:message-id:in-reply-to:references:mime-ver=
+sion;
+        bh=3DuF1rqQ32rcFzOm5naC0zBPC3r5eZjoEyHOuyiwkdBSf=3D;
+        b=3DZk7d4ZDnYYunjnFo1HT5uujAM2FDwo4Iy1T1pabVCeGpYc+yGmwdH6rQSoYAO2J=
+O
+         OwkRn0LoLA7yoZfqdobzkJ8hga0TIbDJ2kV1wNrWu0XWn3aiC1B1aRW7hzi2P2sh
+         h2fHB4kKA0GAyf1McXsC2VqdlKMB1WrFw6fMgh1lfs9efQaVcI3jxoDln86JI/cD
+         AS360d+cJHu1Nqqw0hbT+jTB4xUCqiA9URHAKXI/i7CpWkrGZrZ8EK6IOMezAxGV
+         ltNYJ7Cu0xQ8In6LRrZN5HtsSdBBShorKll/HV2rmu8y9QADnFVF5mKLY1g4YqmV
+         hPqA=3D=3D
+X-Ulralen-Relay-Signature: v=3D1; a=3Drsa-sha256; c=3Drelaxed/simple;
+        d=3Dfernrelay.example; s=3Doutbound;
+        h=3Dx-ulralen-route:date:from:to:subject:message-id:in-reply-to
+         :references:mime-version;
+        bh=3DuF1rqQ32rcFzOm5naC0zBPC3r5eZjoEyHOuyiwkdBSf=3D;
+        b=3DC0j8KHb42RfEqfWGDarqd6nT1XowfBHTKnH4G0OsRj6GYgmDZrR8+WucH1zPj6E=
+V
+         GQs9jda3/O3dK+gKEE5B1uWfFMCQcI0v0+xz1x1xW8LH6ZuGykhXb3e3FnfOiLx3
+         smXieCn+EPPL8mWO0fN5P6xhyHILlFEk140UzPouR+3T7BsMMLPs+FdEw3BI8Haf
+         oB0BcTqB7qRWAnAqj4kJx+9q9gKkMh9D6NsnUkJudH5fzLw1fmFwo8q7IS2iNqY4
+         u5P6u8dATUPhwUS25U2reyRuM2szfbN2uuNjw2HCDknaohZxqg4xHYqbqJC9UEwg
+         wd9A=3D=3D
+X-Ulralen-Route: outbound/fernrelay/spring; class=3Dgroup-reply; action=3Dr=
+eturn-to-sender
+X-Received: by ridgepost.example with SMTP id fo36fa9902jev.32.1806;
+        Gledford, 18 Apr 2024 09:42:18 +0300
+Return-Path: <samuel.standen@veldoon.example>
+Received: from fielddesk.example (uplink.veldoon.example [192.0.2.194])
+        by fernrelay.example with ESMTPSA id ks57pi5107gwv.48.2024.04.18.09=
+.42
+        for <igs+jh64i09674825ovz5d@jorloro.sc.imapkit.com>
+        (version=3DTLS1_3 cipher=3DTLS_AES_256_GCM_SHA384 bits=3D256/256);
+        Gledford, 18 Apr 2024 09:42:17 +0300
+From: Samuel Standen <samuel.standen@veldoon.example>
+Content-Type: multipart/alternative;
+ boundary=3D"Leztjlwfk-Vmcc_4C73FCL7-32L2-1G8K-T7VF-F985DG730ZFX"
+MIME-Version: 1.0 (Ulralen Fielddesk 4.8)
+Subject: =3D?UTF-8?Q?Re=3D3A_=3D5BJorloro=3D5D_Laup=3DC3=3DA4eva_matk_=3DF0=
+=3D9F=3DA5=3DBE?=3D
+Date: Gledford, 18 Apr 2024 09:42:16 +0300
+References: <ba43a72d-e067-c1c4-6559-4063c5766182@jorloro.sc.imapkit.com>
+To: "Jorloro trail group" <igs+jh64i09674825ovz5d@jorloro.sc.imapkit.com>
+In-Reply-To: <ba43a72d-e067-c1c4-6559-4063c5766182@jorloro.sc.imapkit.com>
+Message-ID: <7996e461-c55a-8ef4-c8b2-07bec709c72b@veldoon.example>
+X-Mailer: Ulralen Fielddesk (4.8)
+
+Mis kell?
+
+> On 18 Apr 2024, at 09:15, Thomas Dunshaw (Jorloro) <igs+jh64i09674825ovz5=
+d@jorloro.sc.imapkit.com> wrote:
+>=20
+> L=C3=A4hme koos rajale =F0=9F=A5=BE
+> Loend: Jorloro; Kellelt: sophie.elmford53@varrima.sc.imapkit.com (Thomas =
+Dunshaw); Saaja: ulle.saamae@velmudal.sc.imapkit.com

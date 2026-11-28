@@ -1,0 +1,267 @@
+{
+ "corpusId": "sc-000026",
+ "expected": {
+  "subject": "PAPER MOONS - Morden collection",
+  "from": [
+   {
+    "name": "Ruth Gledwick",
+    "address": "ruth@zendodal.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Sophie Gledford",
+    "address": "sophie.gledford@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Laura Lindridge",
+    "address": "laura.lindridge85@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Thomas Bradfield",
+    "address": "tbradfield@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   },
+   {
+    "name": "Oliver Morby",
+    "address": "oliver.morby@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Oliver Ashridge",
+    "address": "oliver@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Rachel Wickden",
+    "address": "rachelwickden@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Ruth Fairshaw",
+    "address": "ruth_fairshaw@ulkoora.sc.imapkit.com"
+   },
+   {
+    "name": "Rachel Fairton",
+    "address": "rachel@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Grace Quenfield",
+    "address": "grace.quenfield24@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Zendodal",
+    "address": "ruth.kellmore21@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "Samuel Quenmore",
+    "address": "samuel.quenmore@norvadal.sc.imapkit.com"
+   },
+   {
+    "name": "Oliver Ashfield",
+    "address": "qtjne.kllqiye.450@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Ralseon",
+    "address": "george.wickwick24@ralseon.example"
+   },
+   {
+    "name": "Lucy Elmford",
+    "address": "lucy.elmford@lumlidal.example"
+   },
+   {
+    "name": "Peter Stanmore",
+    "address": "pstanmore@lumquist.example"
+   },
+   {
+    "name": "Grace Fairfield",
+    "address": "grace@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Rachel Hartford",
+    "address": "rachel.hartford@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Jorseia",
+    "address": "bcjjezjb491@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Henry Stanwick",
+    "address": "henry.stanwick87@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Chloe Stanford",
+    "address": "chloestanford@telniro.example"
+   },
+   {
+    "name": "Chloe Thornby",
+    "address": "chloe@varseora.example"
+   },
+   {
+    "name": "Grace Quenwell",
+    "address": "grace_quenwell@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Laura Fairley",
+    "address": "laura.fairley56@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Sophie Kellshaw",
+    "address": "skellshaw@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "Lucy Ashwick",
+    "address": "lucy_ashwick@delliora.example"
+   },
+   {
+    "name": "Adam Fairwick",
+    "address": "afairwick@jorvavia.example"
+   },
+   {
+    "name": "Laura Wickmore",
+    "address": "laura_wickmore@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "Samuel Bradley",
+    "address": "samuelbradley@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Rachel Gledshaw",
+    "address": "rachelgledshaw@ulralen.sc.imapkit.com"
+   },
+   {
+    "name": "Varrima",
+    "address": "adam_pellfield@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Ixagaia",
+    "address": "lucy.fairden23@ixagaia.example"
+   },
+   {
+    "name": "Zenraix",
+    "address": "laura_hartwick@zenraix.example"
+   },
+   {
+    "name": "Varrima",
+    "address": "emma.thornley37@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Mark Dunden",
+    "address": "mdunden@kelravia.sc.imapkit.com"
+   },
+   {
+    "name": "James Elmden",
+    "address": "james.elmden94@jorlost.example"
+   },
+   {
+    "name": "Oliver Corridge",
+    "address": "ocorridge@fentaex.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-06-28T21:50:23.000Z",
+  "messageId": "<980l59a59we8$k92x4370$5a1g4136@bramust.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "bcb485d7190112e70ca05da3d56ad0f0887484777454d067549b4deda665cb52",
+  "htmlSha256": "d8d28d096d7604e80378d8e3848fd6f426fc25c973193618333c920ee673bb49",
+  "attachments": [
+   {
+    "filename": "Leping-5071 ülevaade.doc",
+    "contentType": "application/msword",
+    "size": 67584,
+    "sha256": "edd03693123f40278a793ab75f3fafb2127f4c9089c86c598877a2c47cd5eaea"
+   },
+   {
+    "filename": "scan.doc",
+    "contentType": "application/msword",
+    "size": 82944,
+    "sha256": "0e8812ad49e67c8372edb97de8844825460eb228397270a16fda318d54b4bf7a"
+   },
+   {
+    "filename": "Päevakord-8139 märkmed.doc",
+    "contentType": "application/msword",
+    "size": 118272,
+    "sha256": "ca3a1a25dcc40fd3717b0ec34641386e12ac65e61ee5d03c68ea37d874ce89a5"
+   },
+   {
+    "filename": "contract.doc",
+    "contentType": "application/msword",
+    "size": 27648,
+    "sha256": "18d501b87c5d92efb769566e2e65b7f3b6fc6b79960b50f96d6563d543c51e95"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 90,
+    "sha256": "f39577726f57aae2331699b91e6af14f201e7c6868d34462b67ac3cb01dc77bc",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 3804,
+    "sha256": "087ae5c9dfa5b59f6b262bb48acd042e450ad64e74da98507fe2e0279e9eb7e2",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/msword",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "Leping-5071 ülevaade.doc",
+    "contentId": null,
+    "size": 67584,
+    "sha256": "edd03693123f40278a793ab75f3fafb2127f4c9089c86c598877a2c47cd5eaea"
+   },
+   {
+    "path": "2",
+    "contentType": "application/msword",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "scan.doc",
+    "contentId": null,
+    "size": 82944,
+    "sha256": "0e8812ad49e67c8372edb97de8844825460eb228397270a16fda318d54b4bf7a"
+   },
+   {
+    "path": "3",
+    "contentType": "application/msword",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "Päevakord-8139 märkmed.doc",
+    "contentId": null,
+    "size": 118272,
+    "sha256": "ca3a1a25dcc40fd3717b0ec34641386e12ac65e61ee5d03c68ea37d874ce89a5"
+   },
+   {
+    "path": "4",
+    "contentType": "application/msword",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "contract.doc",
+    "contentId": null,
+    "size": 27648,
+    "sha256": "18d501b87c5d92efb769566e2e65b7f3b6fc6b79960b50f96d6563d543c51e95"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

@@ -1,0 +1,44 @@
+X-GM-THRID: 2659437139089987710
+X-Gmail-Received: 61167ec751be03a5f62bbd18f8948f3291db613d
+Delivered-To: samuel.standen@veldoon.example
+Received: by 08.60.872.2 with SMTP id q1gp554248upx;        Sun, 17 Dec
+ 2006 05:39:45 -0800 (PST)
+Received: by 25.00.832.9 with SMTP id j1ua0217179mrb.4690856783153;
+ Sun, 17 Dec 2006 05:39:44 -0800 (PST)
+Return-Path: <info@sevloia.sc.imapkit.com>
+Received: from kelnimo.example (kelnimo.example [203.0.113.120])        by
+ ostrlinix.example with ESMTP id w71ok9136423cdn.2660.452.2.967.418.17;
+ Sun, 17 Dec 2006 05:39:44 -0800 (PST)
+Received-SPF: neutral (ixadonix.sc.imapkit.com: 203.0.113.120 is neither
+ permitted nor denied by best guess record for domain of
+ info@sevloia.sc.imapkit.com)
+Received: from internal by kelnimo.example;	for
+ <samuel.standen@veldoon.example>; Sun, 17 Dec 2006 15:39:44 +0200
+Date: Sun, 17 Dec 2006 15:39:43 +0200
+Message-Id: <921752520844.sMQGHqSt185479@brariix.example>
+From: info@sevloia.sc.imapkit.com
+To: samuel.standen@veldoon.example
+Subject: =?UTF-8?Q?T=C3=B6=C3=B6lehe_valmimine?=
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="--wgzc635065324237050132695"
+X-Scanned-By: TNVXOqdxgs 2.52 on 775.5.2.679
+Received-SPF: Pass (client IP white listed); receiver=ostrkomo.example;
+ client-ip=192.0.2.188; envelope-from=<info@sevloia.sc.imapkit.com>
+Received-SPF: Pass (client IP white listed); receiver=ostrkomo.example;
+ client-ip=192.0.2.188; helo=
+
+This is a multi-part message in MIME format.
+----wgzc635065324237050132695
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: binary
+
+Teie tellitud tööleht on valminud
+
+Teema   : Lehemustrid
+Maht  : 12 lehekülge
+Koostaja: Sevloia
+Lisamärkus: 
+Vorming : A5 (püstine)
+ 
+
+----wgzc635065324237050132695--

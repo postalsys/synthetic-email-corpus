@@ -1,0 +1,126 @@
+{
+ "corpusId": "sc-000054",
+ "expected": {
+  "subject": "Krõps ja plõks! Uudiseid Jorseia nukupööningult",
+  "from": [
+   {
+    "name": "Mihkel Kõrmäe",
+    "address": "mihkel.kormae97@jorseia.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   },
+   {
+    "name": "Tiiu Tõnsepp",
+    "address": "ttonsepp@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Siim Kõraru",
+    "address": "siim.koraru@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Mihkel Laasalu",
+    "address": "mihkellaasalu@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Kristel Varkivi",
+    "address": "kristel.varkivi@telmuon.example"
+   },
+   {
+    "name": "Margus Kuumaa",
+    "address": "margus@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Tiiu Lepmets",
+    "address": "tiiulepmets@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Piret Kalmaa",
+    "address": "piret.kalmaa@zenraix.example"
+   },
+   {
+    "name": "Kadri Kuusepp",
+    "address": "kadri@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Margus Tõnmets",
+    "address": "margustonmets@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "George Pellden",
+    "address": "georgepellden@sevgamo.example"
+   },
+   {
+    "name": "Tiiu Palste",
+    "address": "tiiu_palste@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Laura Wickmore",
+    "address": "laura_wickmore@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "Rein Tõnlill",
+    "address": "rein.tonlill97@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Tiiu Kuuste",
+    "address": "tkuuste@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Kati Metspuu",
+    "address": "kati@zenraix.example"
+   },
+   {
+    "name": "Kalle Palvere",
+    "address": "kalle.palvere@mardolen.example"
+   },
+   {
+    "name": "Priit Haloja",
+    "address": "priit@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Priit Kaloja",
+    "address": "priit_kaloja@ostrloora.example"
+   },
+   {
+    "name": "Rein Metsaru",
+    "address": "buzqn.zlouo.483@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Mart Tõnlill",
+    "address": "mart_tonlill@zendodal.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-07-04T20:17:27.000Z",
+  "messageId": "<25341HQ5.8828105@jorseia.sc.imapkit.com>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "563a4ea67ea78a0247ee9ba2bebc3dd4aa68b77d7e65421014cb54c153a1271f",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "windows-1252",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 5445,
+    "sha256": "dbae1deb0b9593cdedce43c8171c14938714cd69d1516f40a5a35b5b4a499b43",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "python": [
+   "textSha256"
+  ]
+ }
+}

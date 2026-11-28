@@ -1,0 +1,60 @@
+{
+ "corpusId": "sc-000062",
+ "expected": {
+  "subject": "Kuuudu",
+  "from": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "kristeltonmae@tamsemo.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-12-17T08:14:18.000Z",
+  "messageId": "<5x72294w5148485467s36t06kz8j@sevvama.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "c7be2ba62736892b67f79cb6a0f409beb4898c25172c8c18a50c39505f22e65d",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "esitlus.doc",
+    "contentType": "application/msword",
+    "size": 25088,
+    "sha256": "69b1f844d232d7b193977feb5985de9579578d2614016a927a4b9472c25f80ba"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 185,
+    "sha256": "b56206960634991c864dada5a8ed8086c69bc079913ac1971a359da55dd2b099",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/msword",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "esitlus.doc",
+    "contentId": null,
+    "size": 25088,
+    "sha256": "69b1f844d232d7b193977feb5985de9579578d2614016a927a4b9472c25f80ba"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

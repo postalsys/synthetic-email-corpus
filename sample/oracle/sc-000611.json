@@ -1,0 +1,77 @@
+{
+ "corpusId": "sc-000611",
+ "expected": {
+  "subject": "ура, бумажный зоопарк!",
+  "from": [
+   {
+    "name": "Teltator",
+    "address": "pavel.dubenko@teltator.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "amirskii@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "amirskii@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "date": "2008-04-30T16:30:10.000Z",
+  "messageId": "<whg725766338555421x371g670th1v0l076u3h378i31@sevvama.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "3876782d215d5a18860a6d2c811c4abaf33f3d7aa1356a068dd8e5a85f30aeaa",
+  "htmlSha256": "b4b23f3826f86981cff781ed2b4e4d51069dca07dc0a7f915f22a94617963a65",
+  "attachments": [
+   {
+    "filename": "Договор протокол.doc",
+    "contentType": "application/msword",
+    "size": 37376,
+    "sha256": "88579d59a193efb04fb319b4f1d2230025757bfcfafc12da9f9a17c8eaeb99de"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1088,
+    "sha256": "5e8fee88ea7b9ba173374801867c178a580be3f4dee276ddf1bb289399cbd87f",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "text/html",
+    "charset": "UTF-8",
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1242,
+    "sha256": "df43455fbc185d15a5b355d44f4faac8e45f71d7aad33803bf760fd10a1e5fe8",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/msword",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "inline",
+    "filename": "Договор протокол.doc",
+    "contentId": null,
+    "size": 37376,
+    "sha256": "88579d59a193efb04fb319b4f1d2230025757bfcfafc12da9f9a17c8eaeb99de"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

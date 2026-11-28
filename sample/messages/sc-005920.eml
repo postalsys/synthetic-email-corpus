@@ -1,0 +1,244 @@
+X-GM-THRID: 4480160094315484106
+X-Gmail-Labels: Postkast,velravia,Avatud,ralniro ixaliro
+Delivered-To: samuel.standen@veldoon.example
+Received: by 59.004.50.724 with SMTP id j89etm957042pfd;        Sun, 12 Feb
+ 2017 03:51:28 -0800 (PST)
+X-Received: by 10.46.76.9 with SMTP id g1nj8523302gyl.47.8340351867398;
+ Sun, 12 Feb 2017 03:51:27 -0800 (PST)
+Return-Path: <kadri>
+Received: from ulvator.example (ulvator.example.
+ [2001:db8:239a:213f::76c6::247])        by ostrlinix.example with
+ UTF8SMTPS id u471sv5992yfc.679.9725.973.64.872.608.96        for
+ <samuel.standen@veldoon.example>        (sgufzwa=NAV4_3
+ oyibqp=CCDNC-OTC-WLD136-ULC-GRB521 ktfv=065/874);        Sun, 12 Feb 2017
+ 03:51:27 -0800 (PST)
+Received-SPF: pass (ixadonix.sc.imapkit.com: best guess record for domain
+ of postmaster@ulvator.example designates 2001:db8:239a:213f::76c6::247 as
+ permitted sender) client-ip=2001:db8:239a:213f::76c6::247;
+Authentication-Results: ostrlinix.example;       dkim=pass
+ header.i=@ulralen.sc.imapkit.com;       spf=pass (ixadonix.sc.imapkit.com:
+ best guess record for domain of postmaster@ulvator.example designates
+ 2001:db8:239a:213f::76c6::247 as permitted sender)
+ norlovia.example=ulvator.example;       dmarc=pass (p=QUARANTINE
+ sp=QUARANTINE dis=NONE) bralist.example=ulralen.sc.imapkit.com
+Received: by ulvator.example with SMTP id n5jg9305626rav.9        for
+ <samuel.standen@veldoon.example>; Sun, 12 Feb 2017 03:51:27 -0800 (PST)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=ulralen.sc.imapkit.com; h=Date: Message-ID: In-Reply-To: References:
+ Subject: To: From: Content-Type; q=dns/txt; s=sc1; t=1486900287;
+ bh=B1ueVVBnTaQLrAbC6z670oVIiRYlm8u35TbrXAaM6Cw=;
+ b=X5wvlkaI4i2lYJH9rXg5LTb4K2AQY+90tsS1av7MVtkuvxk1LkjcjTFFInZ6uDmpB/9hnoKCi
+ aR8XQYBBAeATxgc7E+uiKI65mIsTzcybIxzwZDmT4gkK3zEgKl8XSao4uJLVQekiMzLisErgOc7
+ +I2JJ2UCMrLGq5wm7f5YUa5rx33D+Wh/3ZnWUu/jrPLTGSDQl8w79OGiDm5B+pIYpHjvZ49BG5M
+ FZldBBnqeNhZh9A9Wy/5qZQWCEKx5xXQ1lW4fvgi5yl0Ht6KyREvBtVw+Zbf2RE9SICaddO6H7j
+ AtNdgfrzzWL8wgVklVmjWB4ZXLdNiu0jghajIWXtDEbw==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=varquiix.example; s=20161025;
+ h=x-gm-message-state:from:to:auto-submitted:subject:references
+ :in-reply-to:message-id:date;
+ bh=/YtgunonXcau7qfjtVwHLqobz7g+Tg5Cjp6iZtMedNr=;
+ b=PSFipjj3FjjfACpzLZNcpiA1BoiLlB6VR6drfZbDRp2F7sXc0cq0B+Q9Wb0kW9Qkvd
+ p2k1xKr94sr2ovfMJwd8PgyY+mVGVv84ESZrEe0qEVBXSRBWQnk6Q5msprkCOdrdj029
+ AlJAeSrkRGmN9Q7gJvPloHi6pFwDOxxP/jSATgW9mJDsmChiaPjdRXUcAercGe7HJs6D
+ R7KqO4GbsDefJoW+MElfHy5msIQSCnjV6k8Zj5y3J7V+7TLZDY3OSmwKhciVHBLhYj/2
+ HRMgLN4I+bQH1XmT1Vw7ZVmxvksFjbXZB/jdBw1jDbtdrONo/w/R1P2BMJKhunMZDYmk
+ PzFu==
+X-Gm-Message-State:
+ BBfv43r245g+T/MsZ4jz9BOZqPZLEc3yfJ+lAfz/2ApRBm3cdqiOcoh0fzCaaXZG3UaS6T6xxYbXR9v3XqBzT0Xrdgt/TRQmTATrlS==
+X-Received: by 10.46.77.9 with SMTP id y1gg5766626srx.67.0281637622587;
+ Sun, 12 Feb 2017 03:51:27 -0800 (PST)
+Content-Type: multipart/report; boundary=537b652e1df81dfd2f2dbae2d35a;
+ report-type=delivery-status
+Return-Path: <kadri>
+Received: by 10.46.77.9 with SMTP id d1pc5646735bww.63; Sun, 12 Feb 2017
+ 03:51:27 -0800 (PST)
+From: George Fairshaw <mailer-daemon@ulralen.sc.imapkit.com>
+To: samuel.standen@veldoon.example
+Auto-Submitted: auto-replied
+Subject: Ulraleni teade: kiri tagastati
+References: <227a8221-25f2-ec9e-692a-87f36f532849@teltator.sc.imapkit.com>
+In-Reply-To: <227a8221-25f2-ec9e-692a-87f36f532849@teltator.sc.imapkit.com>
+Message-ID: <568hy72i.463h7k8x.l1d20.7y56.HTCUH@ostrlinix.example>
+Date: Sun, 12 Feb 2017 03:51:27 -0800 (PST)
+
+--537b652e1df81dfd2f2dbae2d35a
+Content-Type: multipart/related; boundary=dda887acf5e186b875f1ffa96a9b
+
+--dda887acf5e186b875f1ffa96a9b
+Content-Type: multipart/alternative; boundary=468372382a2cf6eb8014ad83408b
+
+--468372382a2cf6eb8014ad83408b
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+Kiri j=C3=A4i k=C3=A4tte toimetamata
+
+Kalendrikutse saadeti aadressile rmarvere@kavlivia.example koos liiga suure=
+ manusega. Ulralen tagastas kirja. V=C3=A4hendage manuse mahtu ja saatke ku=
+tse uuesti.
+
+JUHEND [https://l.sc.imapkit.com/sc-005920/1]
+
+Tagastamise p=C3=B5hjus:
+
+Voldime lilli =F0=9F=8C=BC
+
+--468372382a2cf6eb8014ad83408b
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+
+<html>
+<head>
+<style>
+* {
+font-family:Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+</style>
+</head>
+<body>
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"rrsuh-qosobwh" style=3D=
+"padding-top:32px;background-color:#ffffff;"><tbody>
+<tr><td>
+<table cellpadding=3D0 cellspacing=3D0><tbody>
+<tr><td style=3D"max-width:560px;padding:24px 24px 32px;background-color:#f=
+afafa;border:1px solid #e0e0e0;border-radius:2px">
+<img style=3D"padding:0 24px 16px 0;float:left" width=3D72 height=3D72 alt=
+=3D"Hoiatus" src=3D"cid:bkqq.voh">
+<table style=3D"min-width:272px;padding-top:8px"><tbody>
+<tr><td><h2 style=3D"font-size:20px;color:#212121;font-weight:bold;margin:0=
+">
+Kiri j=C3=A4i k=C3=A4tte toimetamata
+</h2></td></tr>
+<tr><td style=3D"padding-top:20px;color:#757575;font-size:16px;font-weight:=
+normal;text-align:left">
+Kalendrikutse saadeti aadressile <a style=3D'color:#212121;text-decoration:=
+none'><b>rmarvere@kavlivia.example</b></a> koos liiga suure manusega. Ulral=
+en tagastas kirja. V=C3=A4hendage manuse mahtu ja saatke kutse uuesti.
+</td></tr>
+<tr><td style=3D"padding-top:24px;color:#F442A3;font-size:14px;font-weight:=
+bold;text-align:left">
+<a style=3D"text-decoration:none" href=3D"https://l.sc.imapkit.com/sc-00592=
+0/1">JUHEND</a>
+</td></tr>
+</tbody></table>
+</td></tr>
+</tbody></table>
+</td></tr>
+<tr style=3D"border:none;background-color:#fff;font-size:12.8px;width:90%">
+<td align=3D"left" style=3D"padding:48px 10px">
+Tagastamise p=C3=B5hjus:<br/>
+<p style=3D"font-family:monospace">
+Voldime lilli =F0=9F=8C=BC
+</p>
+</td>
+</tr>
+</tbody></table>
+</body>
+</html>
+
+--468372382a2cf6eb8014ad83408b--
+--dda887acf5e186b875f1ffa96a9b
+Content-Type: image/png; name="aruanne.png"
+Content-Disposition: attachment; filename="aruanne.png"
+Content-Transfer-Encoding: base64
+Content-ID: <bkqq.voh>
+
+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
+--dda887acf5e186b875f1ffa96a9b--
+--537b652e1df81dfd2f2dbae2d35a
+Content-Type: message/delivery-status
+
+Reporting-MTA: dns; ulralen.sc.imapkit.com
+Received-From-MTA: dns; samuel.standen@veldoon.example
+Arrival-Date: GledfSat, 11 Feb 2017 01:22:13 -0800 (PST)
+X-Original-Message-ID: <f727d129-0232-be77-b175-2baf4cb0415d@teltator.sc.imapkit.com>
+
+Final-Recipient: rfc822; rmarvere@kavlivia.example
+Action: delayed
+Status: 4.4.1
+Diagnostic-Code: smtp; The recipient server did not accept our requests to connect. Learn more at https://l.sc.imapkit.com/sc-005920/1 
+ [tbumhvou6.kavridal.example. 198.51.100.207: generic::failed_precondition: connect error (0): error]
+Last-Attempt-Date: Sun, 12 Feb 2017 03:51:27 -0800 (PST)
+Will-Retry-Until: Tue, 14 Feb 2017 01:22:13 -0800 (PST)
+
+--537b652e1df81dfd2f2dbae2d35a
+Content-Type: message/rfc822
+
+X-Synthetic-Placeholder: dkim-signature
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=varquiix.example; s=20161025;
+ h=x-gm-message-state:from:mime-version:subject:message-id:date:to;
+ bh=+evwykpZK7kygiuwkpI1V+gYMpOQNq8jK0bW81THpf5=;
+ b=i95wwg6f/I+4akReP93Wg5jiqQPQk7GdPzh48agjBZriz6BWUqA0rsFQHIB3woaf1R
+ h7FWk2D2G2TeScxNSs5IofDdaIyOzjjPWqV5EOUMR6ZhsXPGHqc8OxCCYQQ5XXX0YPxP
+ qe47f5ddoShbLO3MIwI1dtNQs3aY0WpOfatuS2diw41XOY55ljbVj0lK9bhejMsEC1B8
+ OHbMuoSLAwNYNyTqzlPoJiz6KDA9TxVLD6FJ9QW4SZ6Ym3csHOZO8DYQse/jo1kb3Hug
+ jlmKrz6WLdAPdHRnSgqPfBwjxaL1mMw69TsVxfET6MUwVkOFPa7X8J9y4yhuwHEzjcZr
+ YiEa==
+X-Gm-Message-State:
+ JPyt84nb6lci5OxdeVFF0pffavSqO7Ia97WT3olzwGSYaPzOyYPbnrviDANBUXWyk1/2DY==
+X-Received: by 10.46.77.9 with SMTP id c2tl313008gsz.86.8380865010068;
+ Sat, 11 Feb 2017 01:22:13 -0800 (PST)
+Return-Path: <samuel.standen@veldoon.example>
+Received: from kavlinix.sc.imapkit.com (ralliro.example. [192.0.2.81])
+ by sormuma.example with ESMTPSA id d069uc4140361ego.37.6365.191.9.8.966.74
+ for <rmarvere@kavlivia.example>        (sgufzwa=NAV4_3
+ oyibqp=CCDNC-OTC-WLD136-ULC-GRB521 ktfv=065/874);        Sat, 11 Feb 2017
+ 01:22:13 -0800 (PST)
+From: Samuel Standen <samuel.standen@veldoon.example>
+Content-Type: multipart/alternative;
+ boundary="Shcfv-Ffoh=_21013G1X-S99O-7T59-M3P0-D908S4H815L8"
+Mime-Version: 1.0 (Mac OS X Mail 10.2 \(3259\))
+Subject: =?utf-8?B?Vm9sZGltZSBsaWxsaSDwn4y8?=
+Message-Id: <227a8221-25f2-ec9e-692a-87f36f532849@teltator.sc.imapkit.com>
+Date: Sat, 11 Feb 2017 11:22:12 +0200
+To: rmarvere@kavlivia.example
+X-Mailer: Apple Mail (5.8322)
+
+ZVDKa5kW5Z7JBLyG
+
+--537b652e1df81dfd2f2dbae2d35a--
+-- modified after signing

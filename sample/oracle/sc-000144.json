@@ -1,0 +1,51 @@
+{
+ "corpusId": "sc-000144",
+ "expected": {
+  "subject": "[Veldoon] Daily Workspace Lighting Report",
+  "from": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "date": "2006-06-01T01:15:50.000Z",
+  "messageId": "<91620511633307.04806.recam@sevtaia.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "40bf34933ec3b34abedc730c40a3342bd0816ea9a3d9b4c579365ef6b165b765",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 401,
+    "sha256": "4bf70f8495d44061c9e68bacac9419a0d95593f2c6259d7bc798ba88805bebcd",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "python": [
+   "date"
+  ]
+ }
+}

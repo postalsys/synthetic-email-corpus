@@ -1,0 +1,74 @@
+X-GM-THRID: 8704137878724867408
+X-Gmail-Labels: calgamo,Avatud,ralniro ixaliro
+Delivered-To: samuel.standen@veldoon.example
+Received: by 43.420.408.7 with SMTP id h9wx933785ilh;        Sun, 02 Jan
+ 2011 04:11:52 -0800 (PST)
+Received: by 40.483.73.9 with SMTP id z7yz426492dic.11.2353243715460;
+ Sun, 02 Jan 2011 04:11:51 -0800 (PST)
+Return-Path: <admin@ostrkoora.example>
+Received: from ostrkoora.example (ulrator.example [203.0.113.134])
+ by ostrlinix.example with SMTP id a1ph159365clb.63.8310.607.39.481.130.35;
+ Sun, 02 Jan 2011 04:11:51 -0800 (PST)
+Received-SPF: neutral (ixadonix.sc.imapkit.com: 203.0.113.134 is neither
+ permitted nor denied by best guess record for domain of
+ admin@ostrkoora.example) client-ip=203.0.113.134;
+Authentication-Results: ostrlinix.example; spf=neutral
+ (ixadonix.sc.imapkit.com: 203.0.113.134 is neither permitted nor denied by
+ best guess record for domain of admin@ostrkoora.example)
+ varmero.example=admin@ostrkoora.example
+Message-Id: <5v6v5ybi.589zej8r.7ue9.069mUBGJEA_SERPW@ostrlinix.example>
+Received: Sun, 02 Jan 2011 12:52:19 -0000
+Date: Sun, 02 Jan 2011 12:52:19 -0000
+From: Ostrkoora <admin@ostrkoora.example>
+To: Samuel Standen <samuel.standen@veldoon.example>
+Subject: =?ISO-8859-1?Q?Ostrkoora_Mail=3A_Send_Deferred?=
+Mime-Version: 1.0
+Content-Type:
+ multipart/mixed;	boundary="----=_CwgzWmnw_MCURvH1FmOIRaM8mgtoZSlgHLqudloJ3"
+
+This is a multi-part message in MIME format.
+
+------=_CwgzWmnw_MCURvH1FmOIRaM8mgtoZSlgHLqudloJ3
+Content-Type: text/plain; charset="ISO-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+This is an automated update from the Ostrkoora mail desk.
+
+Delivery to this address has been postponed:
+emmapellby@ostrkoora.example : The mailbox is full. We'll retry
+tomorrow.
+
+
+----- Queued message headers follow.
+
+Received: from [192.0.2.84]; Gledford, 8 Apr 2027 09:15:02 -0000
+From: samuel.standen@veldoon.example
+To: emmapellby@ostrkoora.example
+Subject: Ostrkoora's spring sticker sale
+Date: Gledford, 8 Apr 2027 10:14:58 +0100
+MIME-Version: 1.0
+Content-Type: text/plain;
+	charset=3D"utf-8"
+X-Priority: 3
+X-Campaign: Paper pinwheels
+
+
+------=_CwgzWmnw_MCURvH1FmOIRaM8mgtoZSlgHLqudloJ3
+Content-Type: message/rfc822;	name="photo.eml"
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment;	filename="photo.eml"
+
+Received: from [203.0.113.137]; Sun, 02 Jan 2011 12:52:19 -0000
+From: samuel.standen@veldoon.example
+To: emmapellby@ostrkoora.example
+Subject: Ostrkoora's spring sticker sale
+Date: Sun, 02 Jan 2011 13:11:45 +0100
+MIME-Version: 1.0
+Content-Type:
+ multipart/mixed;	boundary="----=_NtjxXqlt_698_3063_63753EY6.72073W42"
+X-Priority: 3
+X-MSMail-Priority: Normal
+
+
+
+------=_CwgzWmnw_MCURvH1FmOIRaM8mgtoZSlgHLqudloJ3--

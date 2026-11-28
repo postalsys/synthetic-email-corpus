@@ -1,0 +1,58 @@
+{
+ "corpusId": "sc-000484",
+ "expected": {
+  "subject": "Lumgaleni sügisuudised",
+  "from": [
+   {
+    "name": "",
+    "address": "info@lumgalen.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-12-07T13:16:26.000Z",
+  "messageId": "<26995700234680.21779.nntmb@varquivia.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "ebed1126b892c4ab3a688ac6dc423de996d68624d730d6cd309b7214b03ce93c",
+  "htmlSha256": "fd637c05d438697d45cf38edce81d4f39bec2de806a006829893353ac419d91a",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "windows-1257",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 3898,
+    "sha256": "233136cbe5968f5edd1a831384b162e0eecdac126ec658c9e66f501ae81e38c8",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "windows-1257",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 10671,
+    "sha256": "0b410aa4a9afdcecc6c16739ba9a7e63ee3931eb658722da7867869a369546d5",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "python": [
+   "date"
+  ]
+ }
+}

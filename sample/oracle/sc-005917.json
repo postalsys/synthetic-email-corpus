@@ -1,0 +1,112 @@
+{
+ "corpusId": "sc-005917",
+ "expected": {
+  "subject": "Ulraleni teade: kirja ei edastatud",
+  "from": [
+   {
+    "name": "George Fairshaw",
+    "address": "mailer-daemon@ulralen.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2017-05-01T22:57:11.000Z",
+  "messageId": "<22532d55.09h2784x.x471b.1v47.SHZDH@ostrlinix.example>",
+  "inReplyTo": "<fD6f2849-7819-5acb-835f-0958c1a71A5a@teltator.sc.imapkit.com>",
+  "references": [
+   "<fD6f2849-7819-5acb-835f-0958c1a71A5a@teltator.sc.imapkit.com>"
+  ],
+  "textSha256": "ff0c72c152b0994f5fa3034ad14b77ae4afd19e89c532e418110bd8313b6f29a",
+  "htmlSha256": "46a354f7370a87e6b723f8bbac12c42c20f04f5f970d1ba05262ecee726d3734",
+  "attachments": [
+   {
+    "filename": "aruanne.png",
+    "contentType": "image/png",
+    "size": 8102,
+    "sha256": "b56f5617ef5989f011abc2409265518ece87ee31c27579f073486798caa478e4"
+   },
+   {
+    "filename": null,
+    "contentType": "message/delivery-status",
+    "size": 630,
+    "sha256": "3d94a0f35d5c65f87e19b8e0de99ae3113657ba030b342f50bc611c230734088"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0.0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 242,
+    "sha256": "993b19e1f32f714faa1b4279699788657e2aea0fe7e2cf85b86cf27c0dea9374",
+    "body": true
+   },
+   {
+    "path": "0.0.1",
+    "contentType": "text/html",
+    "charset": "UTF-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1361,
+    "sha256": "761317b4f343d015482f46fe5578831eb49374f2f8146a209206625ce2b8204a",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "image/png",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "aruanne.png",
+    "contentId": "<bkqq.voh>",
+    "size": 8102,
+    "sha256": "b56f5617ef5989f011abc2409265518ece87ee31c27579f073486798caa478e4"
+   },
+   {
+    "path": "1",
+    "contentType": "message/delivery-status",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 630,
+    "sha256": "3d94a0f35d5c65f87e19b8e0de99ae3113657ba030b342f50bc611c230734088"
+   },
+   {
+    "path": "2.m",
+    "contentType": "multipart/alternative",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 22,
+    "sha256": "da9acf627617c8738483d8a95e5cfbd7fd50912c95dfca82ec201cd703f8248c"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "postalMime": [
+   "attachmentCount",
+   "textSha256",
+   "htmlSha256"
+  ],
+  "python": [
+   "textSha256",
+   "htmlSha256"
+  ]
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "corpusId": "sc-000046",
+ "expected": {
+  "subject": "Stanshaw!",
+  "from": [
+   {
+    "name": "Tiiu Märmaa",
+    "address": "tiiu.marmaa@telgavia.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-08-06T12:45:52.000Z",
+  "messageId": "<148321q8tu80$yd3035d5$7808a6i2@tamliia.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "920a3d0c04e8baefe1d5461558a47b5e65308bccd7540de332d7fc6a53935851",
+  "htmlSha256": "ee22b8eef37da2665821be35ad8bd842ac989663cb3cfd2c008c8107dff7257f",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-4",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 294,
+    "sha256": "214f7362c2b919fb722997d3391602a2c123295a2cad2c75eed645dae6a9eebf",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "iso-8859-4",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 945,
+    "sha256": "92854477a1a081e3d1a68d0e57b3cf8e06ddd2da053d9f5b1a30dec49fc8388d",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

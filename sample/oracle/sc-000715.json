@@ -1,0 +1,54 @@
+{
+ "corpusId": "sc-000715",
+ "expected": {
+  "subject": "Практикум по оформлению витрин.",
+  "from": [
+   {
+    "name": "Ralraia",
+    "address": "dgladov@ralraia.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "kati_vararu@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2008-03-06T18:34:48.000Z",
+  "messageId": "<21j6y279$95292a27$23q252xs@calgaix.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "f257f9bb6d2df1f8a1e39c1e0853d7f23b9752daacdc370f41255b3c8952d800",
+  "htmlSha256": "e10338314cf99b2e364e275d1f154c8ba725eecbcafb1b45f4d7639f3a7d2d15",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "koi8-r",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1215,
+    "sha256": "f4135811ee312ca2085beef5df5ec398fab948de51768ba6604b80c7a55f23fd",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "koi8-r",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 2789,
+    "sha256": "ba0f21794bdba3ff87ac805f06730e9ff74ba65fb4924cbfaa93863d2790d603",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

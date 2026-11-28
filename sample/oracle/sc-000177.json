@@ -1,0 +1,60 @@
+{
+ "corpusId": "sc-000177",
+ "expected": {
+  "subject": "Collection details for your Lumquiro paper lantern kit",
+  "from": [
+   {
+    "name": "",
+    "address": "sophie_stanford@lumquiro.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-01-06T09:11:41.000Z",
+  "messageId": "<9082325.5501878369383.PjsvNqxz.tvjobi@ostrmuon.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "286ade7a72ffad2751057aabdb472ec07a5f933daba045ef31fa6b6c095c6c0c",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "invoice.txt",
+    "contentType": "text/plain",
+    "size": 322,
+    "sha256": "3ffb0d2c820ba6e22cb7d0037ba99b3642265a6518107607b1e476915c658d78"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 705,
+    "sha256": "1476cf386e081668a4a909c2482aed9c50405a3945c98a4aa90f0387cab37d2b",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": "attachment",
+    "filename": "invoice.txt",
+    "contentId": null,
+    "size": 322,
+    "sha256": "3ffb0d2c820ba6e22cb7d0037ba99b3642265a6518107607b1e476915c658d78"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

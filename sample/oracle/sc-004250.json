@@ -1,0 +1,65 @@
+{
+ "corpusId": "sc-004250",
+ "expected": {
+  "subject": "Delivery Delayed",
+  "from": [
+   {
+    "name": "",
+    "address": "mailer-daemon@norvadal.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "mailer-daemon@norvadal.sc.imapkit.com"
+   }
+  ],
+  "date": "2014-08-22T09:17:11.000Z",
+  "messageId": "<Q5FLcqR-0954uO-1E@telliro.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": null,
+  "htmlSha256": "e7bd566ab5312fa8e0851f725c4b30aa52b489494df5dbbaee652a241f2caf7d",
+  "attachments": [
+   {
+    "filename": "slides_9950.zip",
+    "contentType": "application/octet-stream",
+    "size": 862,
+    "sha256": "46ea36982661161942f208dba42a45c88391efa144e09ba68106455b2922cd11"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 60,
+    "sha256": "e7bd566ab5312fa8e0851f725c4b30aa52b489494df5dbbaee652a241f2caf7d",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/octet-stream",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "slides_9950.zip",
+    "contentId": null,
+    "size": 862,
+    "sha256": "46ea36982661161942f208dba42a45c88391efa144e09ba68106455b2922cd11"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

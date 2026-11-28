@@ -1,0 +1,196 @@
+X-GM-THRID: 3498220073253972802
+X-Gmail-Labels: Postkast,velravia,Avatud,ralniro ixaliro
+Delivered-To: samuel.standen@veldoon.example
+Received: by 12.30.066.09 with SMTP id c20kdz6497987mpc;        Fri, 02 Sep
+ 2016 12:43:20 -0800 (PST)
+X-Received: by 13.71.005.586 with SMTP id
+ u591wl1680258qpx.01.6110047441073;        Fri, 02 Sep 2016 12:43:20 -0800
+ (PST)
+Return-Path: <anu.kalmets@varrima.sc.imapkit.com>
+Received: from lummelen.example (lummelen.example. [198.51.100.125])
+ by ostrlinix.example with ESMTPS id
+ l4hp0102772fvd.288.8196.673.33.907.907.80        for
+ <samuel.standen@veldoon.example>        (sgufzwa=NAV4_3
+ oyibqp=CCDNC-OTC-WLD136-ULC-GRB521 ktfv=065/874);        Fri, 02 Sep 2016
+ 12:43:20 -0800 (PST)
+Received-SPF: neutral (ixadonix.sc.imapkit.com: 198.51.100.125 is neither
+ permitted nor denied by best guess record for domain of
+ anu.kalmets@varrima.sc.imapkit.com) client-ip=198.51.100.125;
+Authentication-Results: ostrlinix.example;       dkim=pass
+ header.i=@varrima.sc.imapkit.com;       spf=neutral
+ (ixadonix.sc.imapkit.com: 198.51.100.125 is neither permitted nor denied
+ by best guess record for domain of anu.kalmets@varrima.sc.imapkit.com)
+ pelloex.example=forwarder@varrima.sc.imapkit.com
+Received: from ostrdolen.example (localhost [127.0.0.1])	by
+ lummelen.example (Postfix) with SMTP id a6b9946750	for
+ <samuel.standen@veldoon.example>; Fri, 02 Sep 2016 22:43:19 +0200 (EET)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=varrima.sc.imapkit.com; h=Date: Content-Type: MIME-Version: Subject:
+ Message-ID: To: From; q=dns/txt; s=sc1; t=1472848999;
+ bh=UuYEWYhg47tduskxArHE2Jsw5llguvOZyOHbpkW81y4=;
+ b=BH3zeJwVoyHBD3tfhJIJYFJJPXskioeQTvrhi3ZEEqeXvs6l2pJo2BOsG+x/Izun85Cga+PPF
+ yw3rSVSxscqQ6lTHdlbSbcTVt0iLjukVpdX9rZssOBJiYQAtB879EcufR3YwWjUsP6FaYSsyet4
+ CyQxo3OsgkO3jdk6Q1sLM3GLlfXI3w2DVQFOFdXO+H0ccmqigIT8gvzHxNwOGu610GPzflucVum
+ qZA4soTvoVKgR+PI4y0IKOHqyR3gRgyRZQsL/Vyz6SCRyb989s+0zNDMcc4kdW6ZfFHBAG0rYjS
+ iftBBWxmrBToxT9JCmQYulT0ggH/oy8q3h+Ee6Ovhu6g==
+From: anu.kalmets@varrima.sc.imapkit.com
+To: samuel.standen@veldoon.example
+Message-ID: <3474011798.709159.9665429675528@ixarivia.example>
+Subject: Mail not delivered!
+MIME-Version: 1.0
+Content-Type: multipart/mixed;
+ 	boundary="----=_Ewyf_281959_7660143510.7986849005187"
+User-Agent: Mozilla
+X-Accept-Language: hn-vn, en
+X-LZL-Zybei-Kffm: 1
+Date: Fri, 02 Sep 2016 22:43:19 +0200 (EET)
+
+------=_Ewyf_281959_7660143510.7986849005187
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+
+
+Your message could not be delivered because the destination mailbox is no l=
+onger active.
+
+Varrima automated mail service.
+
+------=_Ewyf_281959_7660143510.7986849005187
+Content-Type: message/rfc822
+
+Received: from delloro.example (quinquimo.example [10.0.6.186])        by
+ pelquion.example        with SMTP (MAIL FORWARDER) id CAFVQ87K        for
+ anu.kalmets@varrima.sc.imapkit.com;        Fri, 02 Sep 2016 22:43:19 +0200
+ (EET)
+Received: from lummelen.example (unknown [10.0.6.1])	(using TLSv1.2 with
+ cipher YSPBV-LEI540-AXJ (256/256 bits))	(No client certificate
+ requested)	by delloro.example (Postfix) with ESMTPS id 5Ec4a6078c	for
+ <anu.kalmets@varrima.sc.imapkit.com>; Fri, 02 Sep 2016 22:43:16 +0200 (EET)
+X-Virus-Status: Ozrxu
+X-Virus-Scanned: mnuxyb-mslmpf 1.03.6 dj delloro.example
+Received: by lummelen.example (Postfix)	id 19CB76d36f; Fri, 02 Sep 2016
+ 22:43:18 +0200 (EET)
+Date: Fri, 02 Sep 2016 22:43:18 +0200 (EET)
+From: mailer-daemon@varrima.sc.imapkit.com (George Kellwick)
+Subject: Delivery failed: Recipient mailbox closed
+To: anu.kalmets@varrima.sc.imapkit.com
+Auto-Submitted: auto-replied
+MIME-Version: 1.0
+Content-Type: multipart/report;
+ report-type=delivery-status;	boundary="1BT7K7O045.2426478032/uamt.xke.di"
+Message-Id: <12627688489394.45CA52758U@lummelen.example>
+X-Spam-Status: No, upnof=0.0
+X-Spam-Checker-Version: UohwBnsxeajy 1.7.0 (0350-12-68)
+ on	hfpw-ekazc-sl-3w.vqynyu.eir
+
+This is a MIME-unqnvozcpkon message.
+
+--1BT7K7O045.2426478032/uamt.xke.di
+Content-Description: Mail system alert
+Content-Type: text/plain; charset=us-ascii
+
+This is an automated notice from the Varrima mail gateway.
+
+We could not deliver the message shown below. The destination
+server reports that the recipient's mailbox has been retired.
+
+Please check with the recipient for a current email address.
+
+If you contact your mail administrator, include the diagnostic
+lines below. Kellwick may omit the contents of your original message.
+
+                   Varrima Mail Operations
+
+<emma.fairwick@tamquiora.example>: remote server replied: 550
+    5.1.1 Recipient mailbox has been retired. This is a permanent
+    failure, and no further delivery attempts will be made.
+    Gateway report: https://l.sc.imapkit.com/sc-005744/1
+    (in reply to RCPT TO command)
+
+--1BT7K7O045.2426478032/uamt.xke.di
+Content-Description: Delivery status
+Content-Type: message/delivery-status
+
+Reporting-MTA: dns; lummelen.example
+X-Postfix-Queue-ID: 0CE1B7F588
+X-Postfix-Sender: rfc822; anu.kalmets@varrima.sc.imapkit.com
+Arrival-Date: Fri, 02 Sep 2016 22:43:18 +0200 (EET)
+
+Final-Recipient: rfc822; hannah@tamquiora.example
+Original-Recipient: rfc822;hannah@tamquiora.example
+Action: failed
+Status: 5.7.1
+Remote-MTA: dns; tamquiora.example
+Diagnostic-Code: smtp; 550 5.7.1 Service unavailable, Client host
+    [198.51.100.125] blocked using Spamhaus. To request removal from this list
+    see https://l.sc.imapkit.com/sc-005744/1 (AS31641210)
+
+--1BT7K7O045.2426478032/uamt.xke.di
+Content-Description: Returned Message
+Content-Type: message/rfc822
+
+Return-Path: <anu.kalmets@varrima.sc.imapkit.com>
+Received: from ostrdolen.example (localhost [127.0.0.1])	by
+ lummelen.example (Postfix) with SMTP id 02bd029871;	Fri, 02 Sep 2016
+ 22:43:18 +0200 (EET)
+X-Synthetic-Placeholder: dkim-signature
+Received: from delloro.example (quinquimo.example [10.0.6.186])        by
+ pelquion.example        with SMTP (MAIL FORWARDER) id TRGZZ1WV        for
+ piretkoraru@varrima.sc.imapkit.com;        Fri, 02 Sep 2016 22:43:18 +0200
+ (EET)
+Received-SPF: Pass (sender SPF authorized) identity=mailfrom;
+ client-ip=203.0.113.94; helo=kelkoia.example;
+ envelope-from=jorseora.example@teltator.sc.imapkit.com;
+ receiver=jorseora.example@varrima.sc.imapkit.com
+X-Virus-Status: Ozrxu
+X-Virus-Scanned: mnuxyb-mslmpf 1.03.6 dj delloro.example
+Received: from kelkoia.example (kelkoia.example [203.0.113.94])	(using
+ TLSv1.2 with cipher FPTLR-WCN-CVG085-LNJ-FUR515 (128/128 bits))	(No client
+ certificate requested)	by delloro.example (Postfix) with ESMTPS id
+ 39b39275D7	for <piretkoraru@varrima.sc.imapkit.com>; Fri, 02 Sep 2016
+ 22:43:14 +0200 (EET)
+Received: by kelkoia.example with SMTP id r41gg098051655noj.3        for
+ <piretkoraru@varrima.sc.imapkit.com>; Fri, 02 Sep 2016 12:43:16 -0800 (PST)
+X-Synthetic-Placeholder: dkim-signature
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=varquiix.example; s=20130820;
+ h=x-gm-message-state:from:content-transfer-encoding:mime-version
+ :subject:message-id:date:to;
+ bh=EKHji4DYBAdq7x/8+Fn2pbzPLMdSx0v5E9g8ARH1GTs=;
+ b=QYwgkRvSvbuBWYgvPlADuyxHrwIbISYNqY7yq3ad6AIk3AX8KoDQxQQoxKe+4eLtBd
+ 2WEEZmNOL2ccNz02lT74Wgq37ZBtJGOi3/K8dhvIxP3oS6RU/M9xdblJFC2f7tOAX4AL
+ qGOQyuvFdpz3nuccBL97tLBKnyzfs4TDOptlGimcMsyS8+WUCLzZyO/q2PdqfYNoSTj5
+ HiWDr5+s/z4ShvKRzKfZ9OwfXdzif579kU8EBeBjAThqeIQI9jssriyosBzYoIG/g+wV
+ INsUPaLuD1Sb2rT2pFM/gS/dlhANgcfuuj0uq1XjctMzKnHudWKCUaBCj4p4UTVofm8m
+ CZ1T==
+X-Gm-Message-State:
+ FUEtvkaY+/+HTdiSJ+7K2TwwZPKaNRh15PVaEF8sXxjWMtLuguAubgoSENhWJWQCaNDGhz==
+X-Received: by 10.25.67.2 with SMTP id q9fj7312183vso.36.9642162444559;
+ Fri, 02 Sep 2016 12:43:16 -0800 (PST)
+Received: from kavlinix.sc.imapkit.com (ralliro.example. [192.0.2.81])
+ by sormuma.example with ESMTPSA id
+ i8hy7896121slv.47.2123.213.26.906.234.91        for
+ <piretkoraru@varrima.sc.imapkit.com>        (sgufzwa=NAV4_3
+ oyibqp=CCDNC-OTC-WLD136-ULC-GRB521 ktfv=065/874);        Fri, 02 Sep 2016
+ 12:43:15 -0800 (PST)
+From: Samuel Standen <samuel.standen@veldoon.example>
+Content-Type: text/plain; charset=us-ascii
+Content-Transfer-Encoding: 7bit
+Mime-Version: 1.0
+Subject: Map draft
+Message-Id: <692399726.881690.6051220447739@ixarivia.example>
+Date: Fri, 02 Sep 2016 22:43:15 +0200
+To: piretkoraru@varrima.sc.imapkit.com
+X-Mailer: Apple Mail (1.6170)
+X-Spam-Status: No, upnof=0.5
+X-Spam-Checker-Version: UohwBnsxeajy 1.7.0 (0350-12-68)
+ on	hfpw-ekazc-sl-3w.vqynyu.eir
+X-RIA-Forwarded-For: jndouq.ugodaon@veldoon.example
+X-RIA-Forwarded-To: jndouq.ugodaon@veldoon.example,twszbw@tamquiora.example
+
+Map draft	
+
+--1BT7K7O045.2426478032/uamt.xke.di--
+
+------=_Ewyf_281959_7660143510.7986849005187--

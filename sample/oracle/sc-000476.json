@@ -1,0 +1,105 @@
+{
+ "corpusId": "sc-000476",
+ "expected": {
+  "subject": "Keraamikapaketid",
+  "from": [
+   {
+    "name": "Brarast",
+    "address": "kadri.tonpuu17@brarast.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "andres.korvere@brarast.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "toomas_lepkivi@brarast.example"
+   }
+  ],
+  "date": "2007-11-08T14:21:26.000Z",
+  "messageId": "<653479l31o89$805063c9$2w4873cr@ralraon.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "813b42c4e85a584548bc86eb71d0cbc37c3d19fa39371ae6939a6cca359e6054",
+  "htmlSha256": "8abf2f660f27e5c90e47f6dbc086e2c8b990552c6105c4f22b03e6b6fc5fbf34",
+  "attachments": [
+   {
+    "filename": "esitlus-1710.gif",
+    "contentType": "image/gif",
+    "size": 1415,
+    "sha256": "a7f70ab91cb1c1b3deb9929647d6516ed97c67c8f31baaaad3e6d30b17452d03"
+   },
+   {
+    "filename": "leping-3918.jpg",
+    "contentType": "image/jpeg",
+    "size": 4966,
+    "sha256": "00fcfcbca19326c138c19bcc8f5a5b7566eeba2350d60f0a21f722d46c9055d4"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 2084,
+    "sha256": "a648e896c8c89473feed423c72d9fd6106cb85b151af2c57a0969ef1f5d6b0f9",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 16661,
+    "sha256": "2a32c56cbe466a84e8bb5ee358616fa7f99daf9dcb1b9c338e5af201c64509cc",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "image/gif",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": "esitlus-1710.gif",
+    "contentId": "<ysfcz301.tal@delquilen.example>",
+    "size": 1415,
+    "sha256": "a7f70ab91cb1c1b3deb9929647d6516ed97c67c8f31baaaad3e6d30b17452d03"
+   },
+   {
+    "path": "2",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": "leping-3918.jpg",
+    "contentId": "<kmgch955.vcc@delquilen.example>",
+    "size": 4966,
+    "sha256": "00fcfcbca19326c138c19bcc8f5a5b7566eeba2350d60f0a21f722d46c9055d4"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "mailparser": [
+   "attachmentCount"
+  ],
+  "postalMime": [
+   "htmlSha256"
+  ],
+  "python": [
+   "textSha256",
+   "htmlSha256"
+  ]
+ }
+}

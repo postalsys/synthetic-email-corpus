@@ -1,0 +1,75 @@
+X-GM-THRID: 1671664920559754629
+X-Gmail-Labels: Postkast,calgamo,marliro,ralniro ixaliro
+Delivered-To: samuel.standen@veldoon.example
+Received: by 13.30.388.362 with SMTP id my6xvi897528bkb;        Wed, 15 May
+ 2013 01:57:52 -0700 (PDT)
+X-Received: by 63.67.774.696 with SMTP id
+ es2jt68634123onn.861.2657740020160;        Wed, 15 May 2013 01:57:51 -0700
+ (PDT)
+Return-Path: <postmaster@ulliora.example>
+Received: from ralrator.example (kelsero.example. [198.51.100.15])
+ by ostrlinix.example with ESMTP id bn3yh3558793bco.374.1420.729.0.1.658.52
+ for <samuel.standen@veldoon.example>;        Wed, 15 May 2013 01:57:51
+ -0700 (PDT)
+Received-SPF: pass (ixadonix.sc.imapkit.com: domain of
+ postmaster@ulliora.example designates 198.51.100.15 as permitted sender)
+ client-ip=198.51.100.15;
+Authentication-Results: ostrlinix.example;       spf=pass
+ (ixadonix.sc.imapkit.com: domain of postmaster@ulliora.example designates
+ 198.51.100.15 as permitted sender)
+ varmero.example=postmaster@ulliora.example
+Received: from ralrator.example (m515-865.484.internal [192.0.2.236])	by
+ ralrator.example (Postfix) with ESMTP id 9a7983f793	for
+ <samuel.standen@veldoon.example>; Wed,  15 May 2013 16:57:49 +0800 (CST)
+Content-Transfer-Encoding: 7bit
+Date: Wed, 15 May 2013 16:57:49 +0800 (CST)
+From: postmaster@ulliora.example
+To: samuel.standen@veldoon.example
+Message-ID:
+ <294020698.735815.5712705055745.RlrvYvlk.njtmjew@ralrator.example>
+In-Reply-To:
+ <0011773187.352640.7225641416412.RlsjZacz.wbbebkl@ralrator.example>
+References:
+ <0011773187.352640.7225641416412.RlsjZacz.wbbebkl@ralrator.example>
+Subject: =?UTF-8?B?57q45ZOB5LiK5paw?=
+MIME-Version: 1.0
+Content-Type: multipart/mixed;
+ 	boundary="----=_Hraj_950678_710999061.2914198461818"
+
+------=_Hraj_950678_710999061.2914198461818
+Content-Type: text/html;charset=GBK
+Content-Transfer-Encoding: quoted-printable
+
+<table style=3D"width:621px" align=3D"center" cellspacing=3D"0" border=3D"0=
+">
+=09<tr>
+=09=09<td background=3D"https://img.sc.imapkit.com/v1/sc-003629/1.jpg" styl=
+e=3D"height:74px"></td>
+=09</tr>
+=09<tr>
+=09=09<td background=3D"https://img.sc.imapkit.com/v1/sc-003629/2.jpg" styl=
+e=3D"height:74px;padding:30px 30px 30px 60px;font-size:14px;line-height:2">
+=09=09=09<h1 style=3D"font-size:14px;font-weight:bold">=C4=FA=BA=C3=A3=ACsa=
+muel.standen@veldoon.example</h1>
+=09=09=09<p style=3D"text-indent:2em"><h3><font color=3D"red">=D0=C2=BF=EE=
+=D4=C6=B6=E4=B1=E3=C7=A9=D3=EB=C4=FA=BC=FB=C3=E6=C0=B2=A3=A1</h3></font></p=
+>
+=09=09=09
+=09=09=09
+=09=09=09<div style=3D"margin-top:20px">=B1=BE=C6=DA=CD=C6=BC=F6=A3=BA=D2=
+=BB=CC=D7=C8=FD=C9=AB=D4=C6=B6=E4=B1=E3=C7=A9=A3=AC=CE=ED=C0=B6=A1=A2=C7=B3=
+=D0=D3=BA=CD=B1=A1=BA=C9=C2=CC=A3=AC=CA=CA=BA=CF=D0=B4=CF=C2=C3=BF=C8=D5=C1=
+=E9=B8=D0=A3=AC=D2=B2=C4=DC=BC=D0=D4=DA=CA=E9=C0=EF=B5=B1=CA=E9=C7=A9=A1=A3=
+</div>
+
+=09=09=09
+=09=09=09<div style=3D"margin-top:20px;text-align:right;padding-right:10px"=
+>Ulliora</div>
+=09=09</td>
+=09</tr>
+=09<tr>
+=09=09<td background=3D"https://img.sc.imapkit.com/v1/sc-003629/3.jpg" styl=
+e=3D"height:40px"></td>
+=09</tr>
+</table>
+------=_Hraj_950678_710999061.2914198461818--

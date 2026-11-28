@@ -1,0 +1,59 @@
+{
+ "corpusId": "sc-000408",
+ "expected": {
+  "subject": "Watering, window light & herb picking",
+  "from": [
+   {
+    "name": "Tamkoix",
+    "address": "service@tamkoix.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "service@tamkoix.example"
+   }
+  ],
+  "date": "2007-08-26T10:20:02.000Z",
+  "messageId": "<9303355.4436136919043.ZaasWcnr.clcrwh@fenrima.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "17fe7c56e4a766fee6cb4d8106eb81445c9af9821041d2c41781af51b38ffae2",
+  "htmlSha256": "fec4446c5cdf7067ddec2d1d06178b64edd1df1b43adb3d2ffe2ab22de09d738",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1967,
+    "sha256": "019576cd3f3c7ac7fcb3d8c41add02d1f793ba8b296ed9da0df92cc5d3970133",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 9803,
+    "sha256": "e1e6f5eb5df3aa5fa0a2868738e1902520ea1b90302c498275b24bd1f0880fa1",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

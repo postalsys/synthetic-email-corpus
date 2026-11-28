@@ -1,0 +1,155 @@
+{
+ "corpusId": "sc-000059",
+ "expected": {
+  "subject": "vurr lahti, vurrr lahti !!",
+  "from": [
+   {
+    "name": "Kristel Põllill",
+    "address": "kristel.pollill@tamsemo.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Marseia",
+    "address": "siim.saakivi@marseia.example"
+   },
+   {
+    "name": "Kati Põlaru",
+    "address": "kpolaru@ulrator.example"
+   },
+   {
+    "name": "Tiiu Halaru",
+    "address": "tiiu@sortaro.example"
+   },
+   {
+    "name": "Jaan Saaaru",
+    "address": "jsaaaru@ulrator.example"
+   },
+   {
+    "name": "Margus Saasepp",
+    "address": "margus.saasepp@quinvama.example"
+   },
+   {
+    "name": "",
+    "address": "peeter@ostrriex.example"
+   },
+   {
+    "name": "Liis Märkivi",
+    "address": "liis.markivi@tamsemo.sc.imapkit.com"
+   },
+   {
+    "name": "Siim Laaaru",
+    "address": "siimlaaaru@tamsemo.sc.imapkit.com"
+   },
+   {
+    "name": "Kristel Tõnmäe",
+    "address": "kristeltonmae@tamsemo.sc.imapkit.com"
+   },
+   {
+    "name": "Tõnu Siloja",
+    "address": "tsiloja@tamsemo.sc.imapkit.com"
+   },
+   {
+    "name": "Varrima",
+    "address": "piret.saamae43@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Ralmust",
+    "address": "ybtx.vnuub.173@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   },
+   {
+    "name": "Piret Varoja",
+    "address": "piret@varkotor.example"
+   },
+   {
+    "name": "Velmudal",
+    "address": "anu_randlill@velmudal.sc.imapkit.com"
+   },
+   {
+    "name": "Varrima",
+    "address": "tonu.koroja@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Ralvaex",
+    "address": "maarja@ralvaex.sc.imapkit.com"
+   },
+   {
+    "name": "Jaan Silvere",
+    "address": "jaan@tamsemo.sc.imapkit.com"
+   },
+   {
+    "name": "Anu Põlmäe",
+    "address": "anu.polmae25@telvalen.example"
+   },
+   {
+    "name": "Kristel Põllill",
+    "address": "kristel.pollill@tamsemo.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-10-21T12:33:05.000Z",
+  "messageId": "<f4369743bc66d167ceeFd88ef3e142748e7fb3@kavquitor.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "7f187f20d38df47d14c40d93e08a9c18cafe65a3c2438a8a6b4c9be5a97c1d39",
+  "htmlSha256": "125cb0b63fa56dafe1867f9600c3168180e15c1db5c0b88c8f2cef766f7ad989",
+  "attachments": [
+   {
+    "filename": "pakkumine-4983.jpg",
+    "contentType": "image/jpeg",
+    "size": 22758,
+    "sha256": "be8ed8ac34b03cbc8ed089c8e0e28498b2af34b94f8b351cd434172547a2e117"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1885,
+    "sha256": "d2feb8525ff73310dcf0c1fed0f308f55d7591b0cd34b6debf937f444fd84f79",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 5935,
+    "sha256": "50ba4d4fab70907db2cd81aa36fb1b7eeb453627e55adca48ca09995745752ff",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "pakkumine-4983.jpg",
+    "contentId": "<zqpzx182.rpr@sevmust.example>",
+    "size": 22758,
+    "sha256": "be8ed8ac34b03cbc8ed089c8e0e28498b2af34b94f8b351cd434172547a2e117"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "postalMime": [
+   "htmlSha256"
+  ],
+  "python": [
+   "htmlSha256"
+  ]
+ }
+}

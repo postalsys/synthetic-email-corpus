@@ -1,0 +1,147 @@
+X-GM-THRID: 2347265748513514676
+X-Gmail-Labels: Postkast,Avatud,ralniro sevmust
+Delivered-To: samuel.standen@veldoon.example
+Received: by 32.59.270.35 with SMTP id l71snf3919981nmm;        Sun, 28 Aug
+ 2016 00:35:38 -0700 (PDT)
+X-Received: by 90.064.86.163 with SMTP id l50fi2431883rdb.78.6573346634758;
+ Sun, 28 Aug 2016 00:35:38 -0700 (PDT)
+Return-Path:
+ <andris+caf_=jorseora.example=teltator.sc.imapkit.com@jorloro.sc.imapkit.com>
+Received: from ixaniora.example (ixaniora.example.
+ [2001:db8:3a60:fdcb::6113::236])        by ostrlinix.example with ESMTPS
+ id x29bg81051086tsz.218.3756.089.7.418.069.27        for
+ <samuel.standen@veldoon.example>        (sgufzwa=NAV4_3
+ oyibqp=CCDNC-OTC-WLD136-ULC-GRB521 ktfv=065/874);        Sun, 28 Aug 2016
+ 00:35:37 -0700 (PDT)
+Received-SPF: neutral (ixadonix.sc.imapkit.com:
+ 2001:db8:3a60:fdcb::6113::236 is neither permitted nor denied by best
+ guess record for domain of
+ andris+caf_=jorseora.example=teltator.sc.imapkit.com@jorloro.sc.imapkit.com)
+ client-ip=2001:db8:3a60:fdcb::6113::236;
+Authentication-Results: ostrlinix.example;       dkim=fail
+ header.i=@sevloia.sc.imapkit.com;       spf=neutral
+ (ixadonix.sc.imapkit.com: 2001:db8:3a60:fdcb::6113::236 is neither
+ permitted nor denied by best guess record for domain of
+ andris+caf_=jorseora.example=teltator.sc.imapkit.com@jorloro.sc.imapkit.com)
+ pelloex.example=andris+caf_=jorseora.example=teltator.sc.imapkit.com@jorloro.sc.imapkit.com
+Received: by ixaniora.example with SMTP id g82lq103216950qal.2        for
+ <samuel.standen@veldoon.example>; Sun, 28 Aug 2016 00:35:37 -0700 (PDT)
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=varquiix.example; s=20130820;
+ h=x-gm-message-state:delivered-to:dkim-signature:message-id:date:from
+ :to:mime-version:subject:auto-submitted:precedence;
+ bh=a2wWuHO5zJTOVTAZYOUW+GRw1zRvZzxf+QxxPmg9JHN=;
+ b=AGBg+dEiWtRKYNE2D4ocsdzjNLOcps2niROyttMeMnj+/KnDgZ3Alj/XLc/sL86DCz
+ WSA+n3sxCvmucL8b2a+YeRBeF2HGdVCY4z+o9DjvK5YX67VHtGD+plcUnYkxW8gHuLl+
+ KqSrGdPANqrbmT/FGIam2PTokzKxm+VLKoeASxMLsAWMsbaPpbI5PMBQKlqPP1+R/xRS
+ Q2bMILbsjiZmh1V8Fgi5MoaN3HiklUClaIX9MdlOfGPxAcclTV0C6Gdh7d191IrdaNxh
+ 3+csJiQEFHlg1/M6EYunl0FdDijCb0OtcP6lbqTFfA0Y4uDEqCUvaPcZWsENhImaOkOh
+ 1AJE==
+X-Gm-Message-State:
+ HYgfwxbTsoCmShGE4xNdix9E8DMxQhsQLBDJZviQieXJCVjb9Vspq3Me9Ei/ujnHn2Aiil6jGGnW9VsRHj1+kzdOmWD4n0u=
+X-Received: by 80.692.585.908 with SMTP id
+ l402tv85794940qyj.986.4855803866734;        Sun, 28 Aug 2016 00:35:37
+ -0700 (PDT)
+X-Forwarded-To: samuel.standen@veldoon.example
+X-Forwarded-For: ercvo_zkbaetg@jorloro.sc.imapkit.com
+ jndouq.ugodaon@veldoon.example
+Delivered-To: info@jorloro.sc.imapkit.com
+Received: by 39.643.22.36 with SMTP id h98fhd4485794udc;        Sun, 28 Aug
+ 2016 00:35:36 -0700 (PDT)
+X-Received: by 10.67.3.164 with SMTP id nk0hs56492340dhz.0.0507543681797;
+ Sun, 28 Aug 2016 00:35:36 -0700 (PDT)
+Return-Path: <kadri>
+Received: from tamvavia.example (tamvavia.example. [192.0.2.107])        by
+ ostrlinix.example with ESMTP id o69lu51634063rih.162.9386.653.5.897.916.32
+ for <info@jorloro.sc.imapkit.com>;        Sun, 28 Aug 2016 00:35:36 -0700
+ (PDT)
+Received-SPF: pass (ixadonix.sc.imapkit.com: best guess record for domain
+ of postmaster@tamvavia.example designates 192.0.2.107 as permitted sender)
+ client-ip=192.0.2.107;
+Received: from localhost (localhost [127.0.0.1])	by tamvavia.example
+ (Postfix) with ESMTP id d997fd8709d	for <info@jorloro.sc.imapkit.com>;
+ Sun, 28 Aug 2016 17:35:19 +1000 (EST)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=sevloia.sc.imapkit.com; h=Subject: Content-Type: MIME-Version: To: From:
+ Date: Message-ID; q=dns/txt; s=sc1; t=1472369718;
+ bh=z9OAkx4W8hGU3YyAgm+7qiPJwSp9VrZUuqqypYZMssw=;
+ b=h3jZQSRY00jmrgX47gYKuQN4IcZN4mGPvaiiszbCroKkn0WpzrYkEMQ0ile+A+W6Kh95KLrFO
+ 6F6tAZuEw0qrpHuB+Xm8YmdVTlYP8YnPV+/JjTk6BgJbsfBwU/v1YnXYEgiRzqiIGgHCVf2pMZs
+ k02LHVs8ylCi/hPzCvuGC+uuSj2Zt4eaqtmHzfk7s4MgErK2JFPKb3/WuA20/R92hNeRqVdPOBw
+ 6ziwxS+xccY2yTqUnl5XAT2EQAMTQV65ygMUeJhlFbBYkia0APkw8kG/nxT+NUplPzuVqpTwu9N
+ jUyiLUGOCL036txkEChTMGfN7sZiGiTK/KyiFUM34sjA==
+X-Virus-Scanned: Gdavhr qzbenem-rxj dj jlzoouo5.dadnmoafko.qrhul
+Received: from tamvavia.example ([127.0.0.1])	by localhost
+ (tamvavia.example [127.0.0.1]) (amavisd-new, port 64249)	with ESMTP id
+ wlVDT8W2pWpy for <info@jorloro.sc.imapkit.com>;	Sun, 28 Aug 2016 17:35:18
+ +1000 (EST)
+Received: by tamvavia.example (Postfix, from userid 1001)	id 750936789f0;
+ Sun, 28 Aug 2016 17:35:18 +1000 (EST)
+Message-ID: <ymroyej-5253328015-738372-6@ulmeia.example>
+Date: Sun, 28 Aug 2016 17:35:18 +1000
+From: Hannah Bradden <root@sevloia.sc.imapkit.com>
+To: <info@jorloro.sc.imapkit.com>
+MIME-Version: 1.0
+Content-Type: multipart/report;
+ report-type=disposition-notification;	boundary="7439/caws"
+Subject: =?UTF-8?B?VW5kZWxpdmVyZWQ6IExhbnRlcm4gV29ya3Nob3AgU2NoZWR1bGU=?=
+Auto-Submitted: auto-replied (rejected)
+Precedence: bulk
+
+This is a MIME-unqnvozcpkon message
+
+--7439/caws
+Content-Type: text/plain; charset=utf-8
+Content-Disposition: inline
+Content-Transfer-Encoding: 8bit
+
+Sevloia could not deliver your message to <peter.fairden@sevloia.sc.imapkit.com>:
+The attachment format is not accepted.
+--7439/caws
+Content-Type: message/disposition-notification
+
+Reporting-UA: smtp; Dovecot Mark Helen Agent
+Final-Recipient: rfc822; peter.fairden@sevloia.sc.imapkit.com
+Original-Message-ID: <09905564358456.4i6447sc081@tamvavia.example>
+Disposition: automatic-action/MDN-sent-automatically; deleted
+
+--7439/caws
+Content-Type: message/rfc822
+
+Return-Path: <info@jorloro.sc.imapkit.com>
+Delivered-To: peter.fairden@sevloia.sc.imapkit.com
+Received: from localhost (localhost [127.0.0.1])	by tamvavia.example
+ (Postfix) with ESMTP id f5522cb822e	for
+ <peter.fairden@sevloia.sc.imapkit.com>; Sun, 28 Aug 2016 17:35:18 +1000
+ (EST)
+X-Virus-Scanned: Gdavhr qzbenem-rxj dj jlzoouo5.dadnmoafko.qrhul
+X-Spam-Flag: NO
+X-Spam-Score: 2.74
+X-Spam-Level: **
+X-Spam-Status: No, upnof=2.74 uehdad_bcmmd=2
+ lunyhcan=6.31	twfab=[FXXDC_81=-7.617, IZYJ_LPWZEDX=7.617,
+ VFUZYUS_YMQ=7.071,	DBUG_IK_HTXH_TUBKRHX=2.221, PDMO_RDOU=5.768,
+ SPMBN_ZCBRZHZ=7.617]	dqpoqcxsz=no
+Received: from tamvavia.example ([127.0.0.1])	by localhost
+ (tamvavia.example [127.0.0.1]) (amavisd-new, port 64249)	with ESMTP id
+ hkDAw5p9Ukmz for <peter.fairden@sevloia.sc.imapkit.com>;	Sun, 28 Aug 2016
+ 17:35:15 +1000 (EST)
+X-Mlaaezlu-Imry: fenquist.example (qKikVjqe:
+ qcchr://l.sc.imapkit.com/lzpacajsvnzbgp)
+Received: from fenquist.example (unknown [203.0.113.182])	by
+ tamvavia.example (Postfix) with ESMTP id 91eaDc07fbf	for
+ <peter.fairden@sevloia.sc.imapkit.com>; Sun, 28 Aug 2016 17:35:14 +1000
+ (EST)
+Received: by fenquist.example id jryg1p2407gv for
+ <peter.fairden@sevloia.sc.imapkit.com>; Sun, 28 Aug 2016 10:34:57 +0300
+ (envelope-from <info@jorloro.sc.imapkit.com>)
+From: info@jorloro.sc.imapkit.com
+Subject: =?UTF-8?B?TGFudGVybiBXb3Jrc2hvcCBTY2hlZHVsZQ==?=
+To: peter.fairden@sevloia.sc.imapkit.com
+Date: Sun, 28 Aug 2016 10:34:56 +0300
+MIME-Version: 1.0
+Message-Id: <84021998110493.2T1680DI377@tamvavia.example>
+
+
+
+--7439/caws--

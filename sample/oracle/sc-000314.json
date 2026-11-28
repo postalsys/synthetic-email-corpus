@@ -1,0 +1,65 @@
+{
+ "corpusId": "sc-000314",
+ "expected": {
+  "subject": "Lumtavia weekend preview: Tiny Town Paper Kits",
+  "from": [
+   {
+    "name": "Lumtavia",
+    "address": "support@lumtavia.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [
+   {
+    "name": "",
+    "address": "laura.wickden24@lumtavia.example"
+   }
+  ],
+  "replyTo": [],
+  "date": "2007-01-27T07:07:21.000Z",
+  "messageId": "<0504447144.610260.85132.vqgwyprlxn@sevtaia.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "b0dd356ea8a5504ad415bf96985784ce066bab51913256fc16e1e1a2dbf6f899",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "photo.txt",
+    "contentType": "text/plain",
+    "size": 6000,
+    "sha256": "837835e22787aed494dd1edfbbd96a7cd3dc58f195d4d2093d78414368ed1e45"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1361,
+    "sha256": "680507c1e70d1bed8e0570f2b813b1c0418db08ed9220c0db0e9a46a93b6a929",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "photo.txt",
+    "contentId": null,
+    "size": 6000,
+    "sha256": "837835e22787aed494dd1edfbbd96a7cd3dc58f195d4d2093d78414368ed1e45"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

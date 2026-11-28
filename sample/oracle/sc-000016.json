@@ -1,0 +1,202 @@
+{
+ "corpusId": "sc-000016",
+ "expected": {
+  "subject": "SAMPLE PICKUP",
+  "from": [
+   {
+    "name": "Ruth Gledwick",
+    "address": "ruth@zendodal.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Sophie Gledford",
+    "address": "sophie.gledford@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Laura Lindridge",
+    "address": "laura.lindridge85@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Thomas Bradfield",
+    "address": "tbradfield@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   },
+   {
+    "name": "Oliver Morby",
+    "address": "oliver.morby@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Oliver Ashridge",
+    "address": "oliver@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Rachel Wickden",
+    "address": "rachelwickden@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Rachel Fairton",
+    "address": "rachel@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Grace Quenfield",
+    "address": "grace.quenfield24@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Zendodal",
+    "address": "ruth.kellmore21@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "Samuel Quenmore",
+    "address": "samuel.quenmore@norvadal.sc.imapkit.com"
+   },
+   {
+    "name": "Oliver Ashfield",
+    "address": "qtjne.kllqiye.450@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Ralseon",
+    "address": "george.wickwick24@ralseon.example"
+   },
+   {
+    "name": "Lucy Elmford",
+    "address": "lucy.elmford@lumlidal.example"
+   },
+   {
+    "name": "Peter Stanmore",
+    "address": "pstanmore@lumquist.example"
+   },
+   {
+    "name": "Grace Fairfield",
+    "address": "grace@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Rachel Hartford",
+    "address": "rachel.hartford@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Jorseia",
+    "address": "bcjjezjb491@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Henry Stanwick",
+    "address": "henry.stanwick87@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Chloe Stanford",
+    "address": "chloestanford@telniro.example"
+   },
+   {
+    "name": "Chloe Thornby",
+    "address": "chloe@varseora.example"
+   },
+   {
+    "name": "Grace Quenwell",
+    "address": "grace_quenwell@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Laura Fairley",
+    "address": "laura.fairley56@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Sophie Kellshaw",
+    "address": "skellshaw@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "Lucy Ashwick",
+    "address": "lucy_ashwick@delliora.example"
+   },
+   {
+    "name": "George Morwell",
+    "address": "george_morwell@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Adam Fairwick",
+    "address": "afairwick@jorvavia.example"
+   },
+   {
+    "name": "Laura Wickmore",
+    "address": "laura_wickmore@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "Samuel Bradley",
+    "address": "samuelbradley@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Rachel Gledshaw",
+    "address": "rachelgledshaw@ulralen.sc.imapkit.com"
+   },
+   {
+    "name": "Varrima",
+    "address": "adam_pellfield@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Ixagaia",
+    "address": "lucy.fairden23@ixagaia.example"
+   },
+   {
+    "name": "Zenraix",
+    "address": "laura_hartwick@zenraix.example"
+   },
+   {
+    "name": "Varrima",
+    "address": "emma.thornley37@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Mark Dunden",
+    "address": "mdunden@kelravia.sc.imapkit.com"
+   },
+   {
+    "name": "James Elmden",
+    "address": "james.elmden94@jorlost.example"
+   },
+   {
+    "name": "Oliver Corridge",
+    "address": "ocorridge@fentaex.example"
+   },
+   {
+    "name": "Hannah Bradwick",
+    "address": "hannah.bradwick48@jorkoro.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-07-14T09:15:39.000Z",
+  "messageId": "<492828d47q83$22s32309$bc9t3413@bramust.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "3c8027174ed7d2eee368e9b965850519212dab09051b9fc8d9afd607725d2a78",
+  "htmlSha256": "6e318c67d21c75635a3e3d4c4a290e9bd376fefb92003705ac2a8a6075114e1a",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "US-ASCII",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 178,
+    "sha256": "ab3237ff706fa6b655f6259e5435b889dfb390700563b322971e666433741a66",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "US-ASCII",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 3654,
+    "sha256": "1610954d2582a68dc2cd65cee1662f670a273711ecccbd54c1028842731c3ddf",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

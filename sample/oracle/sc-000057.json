@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000057",
+ "expected": {
+  "subject": "Ixadoon Paper Parade - Meet the Teacup Orchestra",
+  "from": [
+   {
+    "name": "Hannah Morford",
+    "address": "gtkk-kq995e85bpo-w0w34e@ixadoon.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-07-28T12:52:46.000Z",
+  "messageId": "<8b3a3207176bd279b25b0408d039da89@velvaex.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "bb9dc758593a38768e93a40d8a0a450975b65e62175a0c241f75f5d7327a5cb1",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 334,
+    "sha256": "789f3a5c63f7791d477ff57690d182d6b2584d12d900c12bd5de87857356f245",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

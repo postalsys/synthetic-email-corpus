@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000209",
+ "expected": {
+  "subject": "FW: Exhibit Confirmation : (Spring Paper Fair)",
+  "from": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Toomas Tõnsalu",
+    "address": "toomas.tonsalu@teltator.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-09-30T20:33:20.000Z",
+  "messageId": "<!~!ZVHLBbXVHYnFUFNVAEBZYKKCCMYZJVEBXUlHBIHWTNCYC84BT4bz+SHdzgZgNbZKLoDODRWHLATWp29prdidJMRapMBbjTTo/IAVPRNB@teltator.sc.imapkit.com>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "c01a9a739863921306b4d6f88bf9a5d0025f20ce4fa7b22e4ef14feef8517af2",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 3754,
+    "sha256": "f216bc3c65ff727450eed73a83c2ad023a67ba5ff0c5ba3ee8f9a048e0b97f5b",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

@@ -1,0 +1,96 @@
+{
+ "corpusId": "sc-000022",
+ "expected": {
+  "subject": "Pliiatsid puhkama! ? Pisike kiik sinu lauale.",
+  "from": [
+   {
+    "name": "Mihkel Kõrmäe",
+    "address": "mihkel.kormae97@jorseia.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   },
+   {
+    "name": "Tiiu Tõnsepp",
+    "address": "ttonsepp@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Rachel Thornshaw",
+    "address": "rthornshaw@mardolen.example"
+   },
+   {
+    "name": "Margus Kuumaa",
+    "address": "margus@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "James Thornmore",
+    "address": "jamesthornmore@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Tiiu Lepmets",
+    "address": "tiiulepmets@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Oliver Thornwell",
+    "address": "oliver.thornwell@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Siim Kõraru",
+    "address": "siim.koraru@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Emma Thornby",
+    "address": "emma_thornby@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "George Pellden",
+    "address": "georgepellden@sevgamo.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-05-09T11:57:55.000Z",
+  "messageId": "<64869911741024.H55C976887@sevkoro.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "9ac275321598a75f763c41050ec5cd06d6e4004084fae15019eb1a198935ba0d",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "päevakord.jpg",
+    "contentType": "image/pjpeg",
+    "size": 36654,
+    "sha256": "7f76631594907d2a4cb7a435b1896ee176c09070db3cd3dd69cb27c43fc12fe4"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 257,
+    "sha256": "80cec83a89e6896a0dcb41a686bebedda13c107b40fa17b9b331f161cedc3af2",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "image/pjpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "päevakord.jpg",
+    "contentId": null,
+    "size": 36654,
+    "sha256": "7f76631594907d2a4cb7a435b1896ee176c09070db3cd3dd69cb27c43fc12fe4"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

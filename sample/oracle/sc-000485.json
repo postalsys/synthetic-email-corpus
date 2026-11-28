@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000485",
+ "expected": {
+  "subject": "Haltavia Günlük Haber Bülteni - 24 Nisan 2016",
+  "from": [
+   {
+    "name": "Lucy Wickwick",
+    "address": "lucy.wickwick@haltavia.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "info@jormuix.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-09-15T11:37:14.000Z",
+  "messageId": "<8237997e.51cm921n.8x41.kloci3abCFCYGA_HZLDX@ostrlinix.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": null,
+  "htmlSha256": "0c77abf72e7ef940080573033fe06f0706286fe8139fee0e8e1aa79080afc668",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/html",
+    "charset": "Windows-1254",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 12358,
+    "sha256": "da2b7deebea3d4aeedacc658c641d79ffe987396b72851e44cbbcc291eed0c43",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

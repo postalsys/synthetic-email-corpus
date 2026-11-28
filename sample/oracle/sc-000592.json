@@ -1,0 +1,58 @@
+{
+ "corpusId": "sc-000592",
+ "expected": {
+  "subject": "Re[2]: что за открытки?",
+  "from": [
+   {
+    "name": "Veltama",
+    "address": "elena_lazanov@veltama.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Анна Мирский",
+    "address": "amirskii@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "amirskii@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "date": "2008-02-18T01:37:16.000Z",
+  "messageId": "<01306674410.08897018851340@veltama.sc.imapkit.com>",
+  "inReplyTo": "<65l20k5u8596573752i3we81qk3u05717n185048bioo@sevvama.example>",
+  "references": [
+   "<uzf060428883551050v4209tn85uyptl5g179m391u9k@sevvama.example>",
+   "<huf32p724377395667f737m7s53k69967mt20288d8a7@sevvama.example>",
+   "<rvn492063648991168s927w18l9m44800f20q26695z1@sevvama.example>",
+   "<611v74348045629289m99d03u9ecg76hc58842oy8e7@sevvama.example>",
+   "<kri353658112980336a8786fi9ij1192381ke9pso49y@sevvama.example>",
+   "<65l20k5u8596573752i3we81qk3u05717n185048bioo@sevvama.example>"
+  ],
+  "textSha256": "789eb5e13fd5a6afc7282849cdb4ee069f5fb2d5b24895fc6ef195520cac273a",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1057,
+    "sha256": "c58b838ebbd0f22a49eb5e5f1d54b224a1c23a1fc977551ddbfbe538b576c87d",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "python": [
+   "subject"
+  ]
+ }
+}

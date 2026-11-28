@@ -1,0 +1,60 @@
+{
+ "corpusId": "sc-000138",
+ "expected": {
+  "subject": "Pickup details for your clay tiles",
+  "from": [
+   {
+    "name": "",
+    "address": "sophie_stanford@lumquiro.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-08-16T20:05:11.000Z",
+  "messageId": "<0820301.7450619401943.PeizBrqv.zklbrtdq@sevtaix.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "c008ef12df93f19641a5ee267198653daddcf66982a2a412a362d9022f2c8729",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "invoice.txt",
+    "contentType": "text/plain",
+    "size": 284,
+    "sha256": "9fec06be9eb876dd5a14fcc895e29362be0520d30ba48184ba97e817be64e669"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 675,
+    "sha256": "47fb7b88d3d4b6d46309729021f3828b6b0aab6a3dcd5b516e1f67bfa9ea2822",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": "attachment",
+    "filename": "invoice.txt",
+    "contentId": null,
+    "size": 284,
+    "sha256": "9fec06be9eb876dd5a14fcc895e29362be0520d30ba48184ba97e817be64e669"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

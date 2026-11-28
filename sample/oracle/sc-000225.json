@@ -1,0 +1,46 @@
+{
+ "corpusId": "sc-000225",
+ "expected": {
+  "subject": "Your Zenninix Desk Lamp Is on Its Way",
+  "from": [
+   {
+    "name": "Zenninix",
+    "address": "thomasdunwell@zenninix.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-12-24T19:14:58.000Z",
+  "messageId": "<1653094.9124906035186.RkgkVcvg.plzek@ulmeia.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": null,
+  "htmlSha256": "98dde281b3f8dfadd80de03bf6d27a7197b2251f16c5841317d231e81cc2a803",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/html",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 984,
+    "sha256": "6dd5462381ef21c6156b8fc151d1537c0111860df22e497a95b54ebea7853293",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "python": [
+   "htmlSha256"
+  ]
+ }
+}

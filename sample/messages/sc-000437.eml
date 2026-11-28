@@ -1,0 +1,264 @@
+X-GM-THRID: 8663435277310581193
+Delivered-To: samuel.standen@veldoon.example
+Received: by 49.21.945.31 with SMTP id o87ji260352pfx;        Sat, 10 Nov
+ 2007 01:46:23 -0700 (PDT)
+Received: by 10.67.30.3 with SMTP id g9pr158683jjn.3771135189855;
+ Sat, 10 Nov 2007 01:46:22 -0700 (PDT)
+Return-Path: <kadri>
+Received: from braquiia.example (braquiia.example [203.0.113.149])
+ by ostrlinix.example with ESMTP id t61zo362031ikl.1801.204.1.171.56.75;
+ Sat, 10 Nov 2007 01:46:22 -0700 (PDT)
+Received-SPF: pass (ixadonix.sc.imapkit.com: best guess record for domain
+ of braquiia.example designates 203.0.113.149 as permitted sender)
+ client-ip=203.0.113.149;
+Authentication-Results: ostrlinix.example; spf=pass varmero.example=
+Received: from lumquiro.example (lumquiro.example [198.51.100.123])	by
+ braquiia.example (Postfix) with ESMTP id df6a1cefdee6	for
+ <mari_silaru@ralmust.sc.imapkit.com>; Sat, 10 Nov 2007 11:46:21 +0300
+ (EEST)
+Received: by lumquiro.example (Postfix)	id 40007fda85f5; Sat, 10 Nov 2007
+ 11:46:21 +0300 (EEST)
+Date: Sat, 10 Nov 2007 11:46:21 +0300 (EEST)
+From: mailer-daemon@lumquiro.example (Kadri Lepste)
+Subject: =?UTF-8?Q?Kiri_tagastati=3A_postkast_on_t=C3=A4is?=
+To: mari_silaru@ralmust.sc.imapkit.com
+MIME-Version: 1.0
+Content-Type: multipart/report;
+ report-type=delivery-status;	boundary="444A572V36Z8.4872393299/ecxu.vnqp.pc"
+Message-Id: <63719231958837.1076980P7857@lumquiro.example>
+
+This is a MIME-unqnvozcpkon message.
+
+--444A572V36Z8.4872393299/ecxu.vnqp.pc
+Content-Description: =?UTF-8?Q?S=C3=BCsteemiteade?=
+Content-Type: text/plain
+
+Teate koostas Lumquiro postiteenus serveris lumquiro.example.
+
+Teie näituseteadet ei saanud saaja postkasti salvestada.
+Tagastatud kirja koopia on lisatud käesolevale teatele.
+
+Küsimuste korral saatke aruanne postiteenuse haldurile.
+
+Palun jätke edastamisel alles allpool toodud veakirjeldus.
+Manuses oleva kirja sisu võite aruandest välja jätta.
+
+			Lumquiro postiteenus
+
+<kallepalaru@ulquiora.example>: server ralmust.sc.imapkit.com vastas: 552 5.2.2
+    <kallepalaru@ulquiora.example>: postkastis pole uue kirja jaoks piisavalt ruumi
+
+--444A572V36Z8.4872393299/ecxu.vnqp.pc
+Content-Description: Saatmisaruanne
+Content-Type: message/delivery-status
+
+Reporting-MTA: dns; lumquiro.example
+X-Postfix-Queue-ID: 272A720A14F2
+X-Postfix-Sender: rfc822; mari_silaru@ralmust.sc.imapkit.com
+Arrival-Date: Sat, 10 Nov 2007 11:45:37 +0300 (EEST)
+
+Final-Recipient: rfc822; kallepalaru@ulquiora.example
+Action: failed
+Status: 5.0.0
+Diagnostic-Code: X-Postfix; host ralmust.sc.imapkit.com[198.51.100.243] said: 554 5.7.1
+    <kallepalaru@ulquiora.example>: Relay access denied (in reply to RCPT TO command)
+
+--444A572V36Z8.4872393299/ecxu.vnqp.pc
+Content-Description: Tagastatud kiri
+Content-Type: message/rfc822
+
+Received: from slulls (telmenix.example [198.51.100.176])	by
+ lumquiro.example (Postfix) with ESMTP id 4b8091e76dab;	Sat, 10 Nov 2007
+ 11:45:37 +0300 (EEST)
+From: "Mari Silaru" <mari_silaru@ralmust.sc.imapkit.com>
+To: <peeter.laamaa34@lumvator.example>, <kadri@lumvator.example>,
+ <priit_tonmae@lumvator.example>,
+ <mlepsalu@veltama.sc.imapkit.com>,	<anu.polsalu@velsenix.example>,
+ <ulle_randkivi@veltama.sc.imapkit.com>,
+ <maarja_randpuu@calradal.sc.imapkit.com>,	<asaaste@sevquiix.sc.imapkit.com>,
+ <priit@sevquiix.sc.imapkit.com>,
+ <helen.lepvere@teltalen.example>,	<kalle@varseon.example>,
+ <jaan.maroja@varseon.example>,
+ <kallepalaru@ulquiora.example>,	<htonaru@velseix.example>,
+ <tkormets@velseix.example>,
+ <siim@velseix.example>,	<peeter.korste89@halnion.example>,
+ <priit.varsepp@zenmeix.sc.imapkit.com>,	<margus.palaru@zenmeix.sc.imapkit.com>,
+ <kkuumaa@teltalen.example>,
+ <maarja@jorvavia.example>,	<mart_kuuste@braravia.example>,
+ <mihkeltonsepp@zendodal.sc.imapkit.com>,
+ <kristel@zendodal.sc.imapkit.com>,	<shalsalu@kelnist.example>,
+ <triin.metslill97@kelnist.example>,
+ <hkorste@marmeex.example>,	<mari@marmeex.example>, <anu@marmeex.example>,
+ <ulle@jorkotor.example>,	<urmas_maroja@jorkotor.example>,
+ <ssaamae@jorkotor.example>,	<kristel_polpuu@tamtaix.sc.imapkit.com>,
+ <tpalaru@tamtaix.sc.imapkit.com>,	<lkormets@tamtaix.sc.imapkit.com>,
+ <priit.laaoja23@tamtaix.sc.imapkit.com>,	<amarmaa@vellion.sc.imapkit.com>,
+ <mari.marsalu@vellion.sc.imapkit.com>
+Subject: =?windows-1257?Q?Ralmusti_n=E4itusesari_toob_paberilinnad_lugemissaalides?=
+ =?windows-1257?Q?se?=
+Date: Sat, 10 Nov 2007 11:45:23 +0300
+Message-ID: <527429m7f939$o8d71373$5ux1u710$@ostrnion.example>
+MIME-Version: 1.0
+Content-Type:
+ multipart/alternative;	boundary="----=_CnfjTidl_963_9772_09W2O822.QF04SJ86"
+X-Mailer: Microsoft Office Outlook 93.5
+Thread-Index: Zbj1YOeYKVUKq7U1KBNYZs4/6sZ3kq==
+Content-Language: et
+
+This is a multipart message in MIME format.
+
+------=_CnfjTidl_963_9772_09W2O822.QF04SJ86
+Content-Type: text/plain;	charset="windows-1257"
+Content-Transfer-Encoding: quoted-printable
+
+Ralmust avab maikuus paberist linnamakettide r=E4ndn=E4ituse, mille ajaka=
+va
+leiab aadressilt zkwo.ralmust.sc.imapkit.com.
+
+N=E4ituse koostaja Mari Silaru s=F5nul on iga makett tehtud m=F5ne kunagi=
+se
+lugemissaali p=F5hiplaani j=E4rgi. Esimesena j=F5uavad publiku ette Veski=
+kaare,
+N=F5elaku ja Sirbioru saalid. =84Sarja Paberilinn
+ette valmistades palusime saalide endistel t=F6=F6tajatel meenutada, kuhu
+paistis =F5htup=E4ike ja kus hoiti pooleliolevaid t=F6id. Just selliseid =
+=FCksikasju
+joonistelt enamasti ei leia,=93 r=E4=E4kis Silaru.
+
+Lisaks saalides =FCles seatud makettidele saab aadressil
+zkwo.ralmust.sc.imapkit.com vaadata ehitamise ajal tehtud fotoseeriat
+(pealkirjaga Paberilinn
+). Iga pildi juurde kuulub l=FChike selgitus kasutatud materjali ja t=F6=
+=F6v=F5tte
+kohta. =84N=E4iteks =FChe saali k=F5rged aknad tundusid esialgu v=E4ga li=
+htsad teha.
+Kui aga tavalise paberi taha lamp panna, kaovad aknaraamide varjud peaaeg=
+u
+=E4ra. Proovisime l=F5puks =F5hukest halli pakkepaberit ning alles siis j=
+=E4i valgus
+selline, nagu saali lugejad seda m=E4letasid. Fotodel on k=F5rvuti nii es=
+imene
+katse kui ka valmis aken, et k=FClastaja saaks erinevust ise m=E4rgata,=
+=93
+selgitas Silaru.
+
+Sarja Paberilinn [https://l.sc.imapkit.com/sc-000437/1] avamisp=E4eval oo=
+tab
+k=FClastajaid ka suur =FChine t=F6=F6laud. Kes soovib ise m=F5ne maja vol=
+tida, saab
+enne tulekut valida sobiva raskusega l=F5ikejoonise Ralmusti
+[https://l.sc.imapkit.com/sc-000437/1] n=E4ituselehelt v=F5i k=FCsida koh=
+apeal
+juhendajalt paberile tr=FCkitud n=E4idist. =84Valmis majad paneme pika la=
+ua
+keskele =FChte ritta. Nii tekib p=E4eva l=F5puks uus t=E4nav,
+
+------=_CnfjTidl_963_9772_09W2O822.QF04SJ86
+Content-Type: text/html;	charset="windows-1257"
+Content-Transfer-Encoding: quoted-printable
+
+<html xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-mi=
+crosoft-com:office:office" xmlns:w=3D"urn:schemas-microsoft-com:office:wo=
+rd" xmlns:m=3D"http://schemas.microsoft.com/office/2004/12/omml" xmlns=3D=
+"http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta http-equiv=3DContent-Type content=3D"text/html; xmyjelu=3Dpijubia-1=
+285">
+<meta name=3DGenerator content=3D"Zxuhoohua Eddj 95 (epatxpbd myakys)">
+<style>
+<!--
+ /* Gezg Rfstkvmrnsi */
+ @font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+ /* Qheuc Wsozgfwzitw */
+ p.CfbMtocmf, li.CfbMtocmf, div.CfbMtocmf
+	{margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:11.0pt;
+	font-family:"Calibri","sans-serif";}
+h3
+	{mso-style-priority:9;
+	mso-style-link:"Heading 3 Char";
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	font-size:13.5pt;
+	font-family:"Times New Roman","serif";}
+a:link, span.LwcOtluqjyfr
+	{mso-style-priority:99;
+	color:blue;
+	text-decoration:underline;}
+a:visited, span.YdrJboyvndcmBsazajfo
+	{mso-style-priority:99;
+	color:purple;
+	text-decoration:underline;}
+span.VbaquTisri21
+	{mso-style-type:personal-compose;
+	font-family:"Calibri","sans-serif";
+	color:windowtext;}
+span.Qdzdquu1Qweo
+	{mso-style-name:"Heading 3 Char";
+	mso-style-priority:9;
+	mso-style-link:"Heading 3";
+	font-family:"Times New Roman","serif";
+	font-weight:bold;}
+span.htud
+	{mso-style-name:ecst;}
+.XxxQclAkjdqkj
+	{mso-style-type:export-only;}
+@page Section1
+	{size:612.0pt 792.0pt;
+	margin:70.85pt 70.85pt 70.85pt 70.85pt;}
+div.Hxeesxk4
+	{page:Section1;}
+-->
+</style>
+<!--[if gte mso 9]><xml>
+ <o:shapedefaults v:ext=3D"edit" spidmax=3D"1649" />
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <o:shapelayout v:ext=3D"edit">
+  <o:idmap v:ext=3D"edit" data=3D"4" />
+ </o:shapelayout></xml><![endif]-->
+</head>
+
+<body lang=3DET link=3Dblue vlink=3Dpurple>
+
+<div class=3DHxeesxk4>
+
+<h3><span style=3D'font-size:12.0pt'>Ralmust avab maikuus paberist linnam=
+akettide r=E4ndn=E4ituse, mille ajakava leiab aadressilt zkwo.ralmust.sc.=
+imapkit.com.</span><span
+style=3D'font-size:12.0pt;font-weight:normal'><br>
+<br>
+N=E4ituse koostaja Mari Silaru s=F5nul on iga makett tehtud m=F5ne kunagi=
+se lugemissaali p=F5hiplaani j=E4rgi. Esimesena j=F5uavad publiku ette Ve=
+skikaare, N=F5elaku ja Sirbioru saalid. =84Sarja <em>Paberilinn</em>
+ette valmistades palusime saalide endistel t=F6=F6tajatel meenutada, kuhu=
+ paistis =F5htup=E4ike ja kus hoiti pooleliolevaid t=F6id. Just selliseid=
+ =FCksikasju joonistelt enamasti ei leia,=93 r=E4=E4kis Silaru.<br>
+Lisaks saalides =FCles seatud makettidele saab aadressil zkwo.ralmust.sc.=
+imapkit.com vaadata ehitamise ajal tehtud fotoseeriat (pealkirjaga <em>Pa=
+berilinn</em>
+). Iga pildi juurde kuulub l=FChike selgitus kasutatud materjali ja t=F6=
+=F6v=F5tte kohta. =84N=E4iteks =FChe saali k=F5rged aknad tundusid esialg=
+u v=E4ga lihtsad teha. Kui aga tavalise paberi taha lamp panna, kaovad ak=
+naraamide varjud peaaegu =E4ra. Proovisime l=F5puks =F5hukest halli pakke=
+paberit ning alles siis j=E4i valgus selline, nagu saali lugejad seda m=
+=E4letasid. Fotodel on k=F5rvuti nii esimene katse kui ka valmis aken, et=
+ k=FClastaja saaks erinevust ise m=E4rgata,=93 selgitas Silaru.<br>
+&nbsp;<br>
+</span><span lang=3DEN-US style=3D'font-size:12.0pt;font-weight:normal'>S=
+arja <a
+href=3D"https://l.sc.imapkit.com/sc-000437/1" target=3D"_blank">Paberilin=
+n</a> avamisp=E4eval ootab k=FClastajaid ka suur =FChine t=F6=F6laud. Kes=
+ soovib ise m=F5ne maja voltida, saab enne tulekut valida sobiva raskuseg=
+a l=F5ikejoonise <a
+href=3D"https://l.sc.imapkit.com/sc-000437/1" target=3D"_blank">Ralmusti<=
+/a> n=E4ituselehelt v=F5i k=FCsida kohapeal juhendajalt paberile tr=FCkit=
+ud n=E4idist. =84Valmis majad paneme pika laua keskele =FChte ritta. Nii =
+tekib p=E4eva l=F5puks uus t=E4nav,=20=
+
+--444A572V36Z8.4872393299/ecxu.vnqp.pc--

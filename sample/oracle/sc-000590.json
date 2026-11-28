@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000590",
+ "expected": {
+  "subject": "Raport monitooringule „Paberlinna meisterdused“",
+  "from": [
+   {
+    "name": "Tammunix",
+    "address": "info@tammunix.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "kalle@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2008-01-01T15:23:12.000Z",
+  "messageId": "<3055954232af5c6f2f05c3e94aa3a06b@peldost.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "590d23bf9188af46051ce5c56d00d013ccf602c667746963e018e0f26bb0a2c3",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "utf-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 2100,
+    "sha256": "a5eef50f0700811fc792ec54b2bce23ea204d991419d1c5dbf01308deb0eb300",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

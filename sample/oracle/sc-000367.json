@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000367",
+ "expected": {
+  "subject": "Ixamenix - news from the seed bench",
+  "from": [
+   {
+    "name": "Ixamenix",
+    "address": "laura@ixamenix.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-03-15T14:16:43.000Z",
+  "messageId": "<97v195o77666$39245876$874wc95a@velrivia.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "f18312c30af17aaa0424156a5e9dc08a6ca2f6d72499bfb85769e6dc7719d4b6",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1502,
+    "sha256": "9a9aead43b503f777acc865f981243c71f3a470ae22fb58949bade6a39a7218c",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

@@ -1,0 +1,76 @@
+{
+ "corpusId": "sc-000413",
+ "expected": {
+  "subject": "Room change",
+  "from": [
+   {
+    "name": "Henry Mormore",
+    "address": "vesyfve954@pelsemo.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-09-07T13:25:47.000Z",
+  "messageId": "<774597e9io13$e3213189$236m650z@lumvaora.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "htmlSha256": "6b9ce1da1ac69494de82264ed50ff64f8361e08cb9304c4aa820b8d36e4a11b6",
+  "attachments": [
+   {
+    "filename": "overview.fdf",
+    "contentType": "application/octet-stream",
+    "size": 8533,
+    "sha256": "39bc3bd1e9c409643f45f43a90805bd41e7725039eeb398bbca02d3711865208"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "windows-1250",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "text/html",
+    "charset": "windows-1250",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 321,
+    "sha256": "84403ba2686af0e63d1f0de23b8d1e74d9679595c8a5748ae7ae017db856fa9b",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/octet-stream",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "overview.fdf",
+    "contentId": null,
+    "size": 8533,
+    "sha256": "39bc3bd1e9c409643f45f43a90805bd41e7725039eeb398bbca02d3711865208"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "postalMime": [
+   "textSha256"
+  ]
+ }
+}

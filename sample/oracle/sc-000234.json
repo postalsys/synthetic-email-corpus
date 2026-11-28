@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000234",
+ "expected": {
+  "subject": "Your pottery workshop spot is held",
+  "from": [
+   {
+    "name": "Fenvaex",
+    "address": "noreply@fenvaex.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-04-21T23:28:38.000Z",
+  "messageId": "<eea453614b1c685dca2e5cf7f2600a9c@uldost.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "e0c001ce7b54762aa52b90566221b8ab6ddde9bf29e830580e87e65328f24f4f",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 233,
+    "sha256": "1e15cb550e221cad17e8fe9ea947a13792f972324e4dbad995df23fea2f272f8",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

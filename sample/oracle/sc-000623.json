@@ -1,0 +1,104 @@
+{
+ "corpusId": "sc-000623",
+ "expected": {
+  "subject": "Премьера в театре бумажных теней Teltator ? ?Шорохи?",
+  "from": [
+   {
+    "name": "Teltator",
+    "address": "ivanlazov@teltator.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "amirskii@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "amirskii@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "date": "2007-12-13T00:04:52.000Z",
+  "messageId": "<5aae2788f84ad2436f69971e47b2ed0f@ixadonix.sc.imapkit.com>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "a2193b6e155110bd11efe7af2eb283e8cdd6eed619bd1a9e4f676177c5a68ee4",
+  "htmlSha256": "7634e1bf3810fa45c6397cff415cdef08a72aeb9de0027405adc9fcd0052a3b5",
+  "attachments": [
+   {
+    "filename": "budget.gif",
+    "contentType": "image/gif",
+    "size": 1221,
+    "sha256": "0081b13a59505178ec74f0d3d70ca6048c15841451e992d0c9b4f3f831f9db19"
+   },
+   {
+    "filename": "budget.jpg",
+    "contentType": "image/jpeg",
+    "size": 2491,
+    "sha256": "c836aa87b405b8ea252c95c10796bdeedfcdf881cebeb316410eb6790b3bceee"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1986,
+    "sha256": "2b09831daddf1408d080323aa123b2bdfb4c238c4084fdd62cd54cc4e54cc3c5",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "text/html",
+    "charset": "UTF-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 4123,
+    "sha256": "4c746daa2457d06d3677c4a54a61b724f17655ea223be3099f3da8f77de015e0",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "image/gif",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "inline",
+    "filename": "budget.gif",
+    "contentId": "<vlhsfaondyzri-bh.vwe>",
+    "size": 1221,
+    "sha256": "0081b13a59505178ec74f0d3d70ca6048c15841451e992d0c9b4f3f831f9db19"
+   },
+   {
+    "path": "2",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "inline",
+    "filename": "budget.jpg",
+    "contentId": "<5191875845518980914>",
+    "size": 2491,
+    "sha256": "c836aa87b405b8ea252c95c10796bdeedfcdf881cebeb316410eb6790b3bceee"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "mailparser": [
+   "attachmentCount"
+  ],
+  "postalMime": [
+   "htmlSha256"
+  ],
+  "python": [
+   "htmlSha256"
+  ]
+ }
+}

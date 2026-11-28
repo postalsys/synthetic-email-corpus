@@ -1,0 +1,118 @@
+X-GM-THRID: 5245944281373343825
+X-Gmail-Labels: calgamo
+Delivered-To: samuel.standen@veldoon.example
+Received: by 10.86.97.6 with SMTP id i8ad450485zgj;        Wed, 18 Mar 2009
+ 14:00:52 -0700 (PDT)
+Received: by 10.86.23.20 with SMTP id 98xv6526576hyk.86.0374164580180;
+ Wed, 18 Mar 2009 12:46:30 -0700 (PDT)
+DomainKey-Status: xxdv (ctji xjjw)
+Received-SPF: softfail (ixadonix.sc.imapkit.com: best guess record for
+ domain of transitioning
+ uqxpyxpt-1vnddcfcerkkljwdzu28wq2z08gseprp=xuwxch=tamkoia.example@zenmeix.sc.imapkit.com
+ does not designate 198.51.100.98 as permitted sender)
+ client-ip=198.51.100.98;
+Received: by 10.86.55.23 with POP3 id u22hl189831zak.9;        Wed, 18 Mar
+ 2009 12:46:29 -0700 (PDT)
+X-Gmail-Fetch-Info: micyp@ralmust.sc.imapkit.com 1
+ mail.telsedal.sc.imapkit.com 110 micyp@ralmust.sc.imapkit.com
+Return-Path:
+ <uqxpyxpt-1vnddcfcerkkljwdzu28wq2z08gseprp=xuwxch=tamkoia.example@zenmeix.sc.imapkit.com>
+X-Original-To: george.corfield@telseex.example
+Delivered-To: george.corfield@telseex.example
+Received: from quinninix.example (quinninix.example [198.51.100.98])	by
+ varganix.example (Postfix) with ESMTP id 8336cb2fb	for
+ <george.corfield@telseex.example>; Sat,  10 Nov 2007 23:33:29 +0200 (EET)
+Received: from quinninix.example (localhost [127.0.0.1])	by
+ quinninix.example (Postfix) with SMTP id 08828b129d5	for
+ <george.corfield@telseex.example>; Sat,  10 Nov 2007 23:33:37 +0200 (EET)
+Received: from localhost (localhost [127.0.0.1])	by jorniia.example
+ (Postfix) with ESMTP id 1d11e2e234	for <george.corfield@telseex.example>;
+ Sat,  10 Nov 2007 23:33:31 +0200 (EET)
+Received: from jorvanix.example (jorvanix.example [192.0.2.123])	by
+ braquiia.example (Postfix) with ESMTP id 862036650250	for
+ <kalle@ralmust.sc.imapkit.com>; Sat,  10 Nov 2007 23:33:32 +0200 (EET)
+Received: by jorvanix.example with SMTP id 2kr9484958hlh.64        for
+ <kalle@ralmust.sc.imapkit.com>; Sat, 10 Nov 2007 13:33:31 -0800 (PST)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=ixadonix.sc.imapkit.com; h=List-Unsubscribe: List-Help: List-Post:
+ List-Id: Sender: Reply-To: To: From: Subject: References: In-Reply-To:
+ Date: Message-ID: Content-Transfer-Encoding: Content-Type: Mime-Version;
+ q=dns/txt; s=sc1; t=1194730401;
+ bh=srKQH3DXpV7NN/iC1iSPXZAgVobl9g+GiWOuJE7A+6E=;
+ b=P9wTZ0ARli/yVGxG1nge3bRETIZxxSmmonhzLce/f4yacomgBwmlLrcogjzvvIyuOvyafRmfW
+ UHgdyfJBMBoMcbnjsXsuxQcJKSo+EnEhmtudczZJBthXcwWHkwwkHoKLaBqrCwro4NgjjxSWkTx
+ IB71mmmuKRHF9WSD0XRhkqnu+Ouh3z0zNlt7GVfUi2xmbgTf2lKsoVPFdVTigFtw0PxeTVQft+s
+ 1iRBmouSMv7qdMVZNbPAWRFUS7wgWN3A0jbbtAfILUAoMCzvk4CernQMzT6OFqXptANRGiGvvIa
+ 9ygDD+5rvBDdrzQgK6TLa8tCcDGAP8Yt8aVlvGcBF06Q==
+DomainKey-Signature: a=rsa-sha1; c=nofws; d=ixadonix.sc.imapkit.com; s=sc1; b=FPNBTKXICTEQTJZGLYXZGOVXFQXADQEY;
+Received: by 07.784.48.68 with SMTP id d61yo020540rtz.4.0935021175937;
+ Sat, 10 Nov 2007 13:33:31 -0800 (PST)
+Received: by 10.107.2.32 with SMTP id m55nq050clp;	Sat, 10 Nov 2007
+ 13:33:22 -0800 (PST)
+X-Sender: vlxjx@ixadonix.sc.imapkit.com
+X-Apparently-To: amirskii@zenmeix.sc.imapkit.com
+Mime-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: base64
+Message-ID: <629a63c8-fca1-b35f-eac5-79a888eb7054@ostrtadal.example>
+Date: Sat, 10 Nov 2007 13:33:21 -0800 (PST)
+Received: by 41.137.464.4 with SMTP id q7sz867011nir.7.3309068764068; Sat,
+ 10  Nov 2007 13:33:21 -0800 (PST)
+In-Reply-To: <79015035.78017159458347@veltama.sc.imapkit.com>
+X-IP: 805.54.217.021
+References: <2220896952.30345410987250@veltama.sc.imapkit.com>
+ <3v06561w8402388505n62jp5aeov1im8666hh6467585@sevvama.example>
+ <b4238d62-3535-5c12-66c4-2343d9ef5f9c@delmemo.example>
+ <79015035.78017159458347@veltama.sc.imapkit.com>
+User-Agent: O7/4.9
+X-HTTP-UserAgent: Cjazjjh/5.0 (N00; T; Eegkg w025; ru; pm:347.7.6.385)
+ Szgsv/27949374 Zkucqo/7.10 (amzkg)
+ Rgyqcjh/736.73.693.112,cdlq(qow),cdlq(qow)
+Subject: =?x-mac-cyrillic?B?UmU6IFJlWzJdOiDHjuHr4Pft++kg7+738uDs8sgg6OvoIO7y6vD7?=
+ =?x-mac-cyrillic?B?8urgIO7yIPLz9+roIDsp?=
+From: Ixadonix <admin@ixadonix.sc.imapkit.com>
+To: Zenmeix <amirskii@zenmeix.sc.imapkit.com>
+Reply-To: amirskii@zenmeix.sc.imapkit.com
+Sender: amirskii@zenmeix.sc.imapkit.com
+Precedence: bulk
+X-Google-Loop: ckixbe
+Mailing-List: list hkvneizc@zenmeix.sc.imapkit.com;	oxrzqze
+ yqkafqdgqfek@zenmeix.sc.imapkit.com
+List-Id: <wpeqcsjslfl.zenmeix.sc.imapkit.com>
+List-Post: <mailto:amirskii@zenmeix.sc.imapkit.com>
+List-Help: <mailto:dmitrii_gladev@zenmeix.sc.imapkit.com>
+List-Unsubscribe:
+ <https://u.sc.imapkit.com/sc-000617/gqmljexbachdwdul>,	<mailto:dmitrii.zoritskii@zenmeix.sc.imapkit.com>
+X-Virus-Scanned: qf qzbenem-rxj dj mdwwemrlp.telsedal.sc.imapkit.com
+X-Spam-Flag: No
+X-Spam-Checker-Version: UohwBnsxeajy 4.6.8 (0399-87-33)
+X-Spam-Level: ****
+X-Spam-Status: No, upnof=4 lunyhcan=5
+X-ZSpamC-Status: aogf=4+0  gii_nwlza=5 siic_sqxel=
+X-ZSpamC-CustomRules: iypta_saso= xucdu_zcu= gfrwy_kckz=
+X-Spam-Tests: NPYX_XSKT87_NGZUNP=9.185, IDIIR_KULX_PPY_WEOLOU=0.207,
+ B_LM=1.233
+
+0JTQsCwg0Log0LrQsNC20LTQvtC5INC+0YLQutGA0YvRgtC60LUgSXhhZG9uaXgg0LTQsNGR0YIg
+0LzQsNGA0LrRgyDRgSDRgtGD0YfQutC+0LkgOikKCk9uIDgg0LzQsNGALCAxNDozNiwg0JvQuNGB
+0YLQuNC6IDxzZXJnZWkuc29rb2xpbjUzQHZlbHRhbWEuc2MuaW1hcGtpdC5jb20+IHdyb3RlOgo+
+INCwINC80LDRgNC60LAg0YLQvtC20LUg0LIg0LrQvtC80L/Qu9C10LrRgtC1Pwo+Cj4g0Js+INCX
+0LDQs9C70Y/QvdC40YLQtSDQvdCwINGP0YDQvNCw0YDQutGDIEl4YWRvbml4OiDRgyDQvdCw0YEg
+0L7RgtC60YDRi9GC0LrQuCDQvtGCINC40LzQtdC90Lgg0LLRi9C00YPQvNCw0L3QvdGL0YUKPiDQ
+mz4g0L7QsdC70LDQutC+0LIuCj4g0Js+INCd0LAg0L7QsdC+0YDQvtGC0LUg0LzQvtC20L3QviDQ
+vdCw0L/QuNGB0LDRgtGMINC/0YDQvtCz0L3QvtC3INC+0YIg0YDRg9C60LgsINCwINC90LAg0LvQ
+uNGG0LXQstC+0Lkg0YHRgtC+0YDQvtC90LUKPiDQmz4g0L3QsNGA0LjRgdC+0LLQsNGC0Ywg0LTQ
+vtC20LTQuNC6LgotLX4tLX4tLS0tLS0tLS1+LS1+LS0tLX4tLS0tLS0tLS0tLS1+LS0tLS0tLX4t
+LX4tLS0tfgrQktGLINC/0L7Qu9GD0YfQuNC70Lgg0Y3RgtC+INC/0LjRgdGM0LzQviwg0L/QvtGB
+0LrQvtC70YzQutGDINC/0L7QtNC/0LjRgdCw0LvQuNGB0Ywg0L3QsCDRgNCw0YHRgdGL0LvQutGD
+IMKr0JHRg9C80LDQttC90YvQtSDRh9GD0LTQtdGB0LDCuyDQsiDQutC70YPQsdC1IEl4YWRvbml4
+Lgog0KfRgtC+0LHRiyDQv9C+0LTQtdC70LjRgtGM0YHRjyDRgdCy0L7QtdC5INC40LTQtdC10Lkg
+0YEg0YPRh9Cw0YHRgtC90LjQutCw0LzQuCDQutC70YPQsdCwLCDQvdCw0L/QuNGI0LjRgtC1INC9
+0LAg0LDQtNGA0LXRgQpwYXZlbF9nbGFkaXRza2lpQHplbm1laXguc2MuaW1hcGtpdC5jb20KINCV
+0YHQu9C4INCS0Ysg0LHQvtC70YzRiNC1INC90LUg0YXQvtGC0LjRgtC1INC/0L7Qu9GD0YfQsNGC
+0Ywg0L/QuNGB0YzQvNCwINC60LvRg9Cx0LAsINGB0L7QvtCx0YnQuNGC0LUg0L7QsSDRjdGC0L7Q
+vCDQv9C+INCw0LTRgNC10YHRgzogZG1pdHJpaS5sYXpvdjY2QHplbm1laXguc2MuaW1hcGtpdC5j
+b20KINCe0YHRgtCw0LvRjNC90YvQtSDQvdCw0YHRgtGA0L7QudC60Lgg0YDQsNGB0YHRi9C70LrQ
+uCDQtNC+0YHRgtGD0L/QvdGLINC90LAg0YHRgtGA0LDQvdC40YbQtSDQutC70YPQsdCwIGh0dHBz
+Oi8vbC5zYy5pbWFwa2l0LmNvbS9zYy0wMDA2MTcvMQotfi0tLS0tLS0tLS1+LS0tLX4tLS0tfi0t
+LS1+LS0tLS0tfi0tLS1+LS0tLS0tfi0tfi0tLQoK

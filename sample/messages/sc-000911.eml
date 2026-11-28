@@ -1,0 +1,726 @@
+X-GM-THRID: 3676075496352891778
+Delivered-To: samuel.standen@veldoon.example
+Received: by 10.86.31.1 with SMTP id e3zx050759lxb;        Thu, 28 Aug 2008
+ 14:40:19 -0700 (PDT)
+Received: by 95.389.53.6 with SMTP id d6rc7604061zpj.94.6200473711403;
+ Thu, 28 Aug 2008 14:40:16 -0700 (PDT)
+Return-Path: <omorford@tamraia.sc.imapkit.com>
+Received: from ralloora.example (ralloora.example [192.0.2.13])        by
+ ostrlinix.example with ESMTP id x60dk94610070xaj.56.2579.85.20.46.02.34;
+ Thu, 28 Aug 2008 14:40:14 -0700 (PDT)
+Received-SPF: error (ixadonix.sc.imapkit.com: error in processing during
+ lookup of omorford@tamraia.sc.imapkit.com: DNS timeout)
+ client-ip=192.0.2.13;
+Authentication-Results: ostrlinix.example; spf=temperror
+ (ixadonix.sc.imapkit.com: error in processing during lookup of
+ omorford@tamraia.sc.imapkit.com: DNS timeout)
+ varmero.example=norvaex.example@tamraia.sc.imapkit.com; dkim=neutral (body
+ hash did not verify) header.i=@ralsero.sc.imapkit.com
+Received: from braseix.example ([198.51.100.56]:81235)	by ralloora.example
+ with esmtp (Exim 4.63)	(envelope-from
+ <omorford@tamraia.sc.imapkit.com>)	id 2CmA5A-5420IX-J6	for
+ info@jormuix.example; Thu, 28 Aug 2008 14:40:12 -0700
+Received: from braseix.example (localhost [127.0.0.1])	by norkoora.example
+ (Postfix) with ESMTP id 79106187060;	Thu, 28 Aug 2008 23:38:53 +0200 (CEST)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=tamraia.sc.imapkit.com; h=Content-Transfer-Encoding: Message-Id:
+ Content-Type: MIME-Version: Date: Subject: To: From: Reply-To; q=dns/txt;
+ s=sc1; t=1219963859; bh=IcWweT6/+fFIFvnyWlDpeq36fM8dkhl5uLU6RqgGRQY=;
+ b=XSFwaQ+rmFN4fM6pex5UW7hQoHBcV2658h6by1RW1yH9C1LlNOgNItySoyPCEInPMXLBZ0gyo
+ /xKj+z1N/L88nvsBALCEKXYBofiQR3xAMUCpSjqgKb8kyAnf6aoof8UOjY9Nv6PmIY3U4ND9nSS
+ 6qWO38ov/oBom1DV3Bp8eZPbXOlBWI3Zyn0J7/6BmFxhL5KQlRi1TJkFfFjnRRDtQDPL+E89pgF
+ 9zcs0HxB8NgvJ8UQGDQh4bF5UOz7xhkxuuSADaeGNVo0m3p40sbq8tryRHYFzL9MGzyO4JcD2WA
+ +Ez+ha8MH1Grpbu1qituAYNMRcsvHwe6pJVXQ6vEginw==
+Received: from braseix.example (localhost [127.0.0.1])	by marmeon.example
+ (Postfix) with ESMTP id Ccfd6287b97;	Thu, 28 Aug 2008 23:38:52 +0200 (CEST)
+Received: from ROB (nornilen.example [203.0.113.68])	by braseix.example
+ (Postfix) with ESMTPA id 1C4d4fa1225;	Thu, 28 Aug 2008 23:38:49 +0200
+ (CEST)
+Reply-To: <omorford@tamraia.sc.imapkit.com>
+From: <omorford@tamraia.sc.imapkit.com>
+To: "Tamraia" <newsletter@tamraia.sc.imapkit.com>
+Subject: HAND BOOKBINDING & DECORATIVE PAPER ARTS
+Date: Fri, 29 Aug 2008 00:50:59 +0200
+MIME-Version: 1.0
+X-Priority: 3 (Normal)
+X-MSMail-Priority: Normal
+X-Mailer: SdtovpYsbhvl GikcscDinky 1.6.6.5073
+Content-Type: text/html;	charset="iso-8859-1";
+Message-Id: <54036248157115.AD930506205@braseix.example>
+X-BVP-OfmmOipwucc-Chzxpwbm: ShysAY luaku ZhjjZKHT
+Content-Transfer-Encoding: quoted-printable
+X-Spam-Status: "upnof=11.9 twfab=IJIQ_5, OTAY_HMDE_YYT, IZYJ_LPWZEDX,
+ SCBZ_IAYC_EH_ODPD_ZHQ,	FHXE_NTRP_HBTZ, LEJCCAQ_MFTSNTN, LH_QRGA_ULQL,
+ BIMT_ITV_AOVR qrinnbq=5.7.5"
+X-Spam-Level: ***********
+
+<HEAD>
+<META http-equiv=3DContent-Type content=3D"text/html; gwukgvz=3Dxpr-1">
+<META content=3D"Zxuhoohua Eddj 95 (epatxpbd myakys)" name=3DGenerator>
+<STYLE>
+<!--
+                      =20
+ font-face
+	{font-family:"Cambria Math";}
+font-face
+	{font-family:Tahoma;}
+font-face
+	{font-family:Verdana;}
+                       =20
+ p.CfbMtocmf, li.CfbMtocmf, div.CfbMtocmf
+	{margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";}
+h1
+	{
+	margin-top:6.0pt;
+	margin-right:0cm;
+	margin-bottom:12.0pt;
+	margin-left:0cm;
+	page-break-after:avoid;
+	font-size:15.0pt;
+	font-family:"Arial","sans-serif";
+	font-weight:bold;}
+h2
+	{
+	margin-top:10.0pt;
+	margin-right:0cm;
+	margin-bottom:3.0pt;
+	margin-left:0cm;
+	page-break-after:avoid;
+	font-size:13.0pt;
+	font-family:"Arial","sans-serif";
+	font-weight:bold;}
+h3
+	{
+	margin-top:10.0pt;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:0cm;
+	margin-bottom:.0001pt;
+	page-break-after:avoid;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";
+	font-weight:bold;}
+h4
+	{
+	margin-top:10.0pt;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:0cm;
+	margin-bottom:.0001pt;
+	page-break-after:avoid;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";
+	font-weight:bold;}
+h5
+	{
+	margin-top:10.0pt;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:0cm;
+	margin-bottom:.0001pt;
+	page-break-after:avoid;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";
+	font-weight:normal;}
+h6
+	{
+	margin-top:10.0pt;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:0cm;
+	margin-bottom:.0001pt;
+	page-break-after:avoid;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";
+	font-weight:normal;
+	font-style:italic;}
+p.QfhJihftxv2, li.QfhJihftxv2, div.QfhJihftxv2
+	{
+	margin-top:10.0pt;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:0cm;
+	margin-bottom:.0001pt;
+	page-break-after:avoid;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";
+	font-style:italic;}
+p.ChlCoufnwq1, li.ChlCoufnwq1, div.ChlCoufnwq1
+	{
+	margin-top:10.0pt;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:0cm;
+	margin-bottom:.0001pt;
+	page-break-after:avoid;
+	font-size:10.0pt;
+	font-family:"Arial","sans-serif";}
+p.SeiXatroev4, li.SeiXatroev4, div.SeiXatroev4
+	{
+	margin-top:10.0pt;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:0cm;
+	margin-bottom:.0001pt;
+	page-break-after:avoid;
+	font-size:10.0pt;
+	font-family:"Arial","sans-serif";
+	font-style:italic;}
+p.CchMqk1, li.CchMqk1, div.CchMqk1
+	{
+	margin-top:6.0pt;
+	margin-right:0cm;
+	margin-bottom:6.0pt;
+	margin-left:0cm;
+	font-size:12.0pt;
+	font-family:"Arial","sans-serif";
+	font-weight:bold;}
+p.VrtVlb2, li.VrtVlb2, div.VrtVlb2
+	{
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:3.0pt;
+	margin-left:1.0cm;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";}
+p.LqtQpg8, li.LqtQpg8, div.LqtQpg8
+	{
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:5.0pt;
+	margin-left:42.55pt;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";}
+p.UxyDdfxqr, li.UxyDdfxqr, div.UxyDdfxqr
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Arial","sans-serif";}
+p.SddOraimf, li.SddOraimf, div.SddOraimf
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Arial","sans-serif";}
+p.LvdWcjedQypz, li.LvdWcjedQypz, div.LvdWcjedQypz
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman","serif";}
+p.VwlYothUakdqj, li.VwlYothUakdqj, div.VwlYothUakdqj
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-indent:0cm;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";}
+p.XmcWvuqFfqlrqPkSfNqeel, li.XmcWvuqFfqlrqPkSfNqeel, div.XmcWvuqFfqlrqPkS=
+fNqeel
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-indent:0cm;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";}
+p.BmsVmnjNvxcxmYfMrUgnqer, li.BmsVmnjNvxcxmYfMrUgnqer, div.BmsVmnjNvxcxmY=
+fMrUgnqer
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-indent:0cm;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";}
+p.YhnVcbrJxcvwyZnYeRpzu, li.YhnVcbrJxcvwyZnYeRpzu, div.YhnVcbrJxcvwyZnYeR=
+pzu
+
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-indent:0cm;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";}
+p.WvlJnbsSesoor4, li.WvlJnbsSesoor4, div.WvlJnbsSesoor4
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-indent:0cm;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";}
+p.FswKxmxNoyism0RxNwYurtr, li.FswKxmxNoyism0RxNwYurtr, div.FswKxmxNoyism0=
+RxNwYurtr
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-indent:0cm;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";}
+p.FenRkwyFcxwry1TwZpSvqwgc, li.FenRkwyFcxwry1TwZpSvqwgc, div.FenRkwyFcxwr=
+y1TwZpSvqwgc
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-indent:0cm;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";}
+p.BhhFfewGaazqb2VsPoFcnh, li.BhhFfewGaazqb2VsPoFcnh, div.BhhFfewGaazqb2Vs=
+PoFcnh
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-indent:0cm;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";}
+p.WjyKwfjQarddn1, li.WjyKwfjQarddn1, div.WjyKwfjQarddn1
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-indent:0cm;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";}
+p.VroXvtjTsbhtz3LkUnCsbmr, li.VroXvtjTsbhtz3LkUnCsbmr, div.VroXvtjTsbhtz3=
+LkUnCsbmr
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-indent:0cm;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";}
+p.RenBtzdQdsbej2FfWbQquktp, li.RenBtzdQdsbej2FfWbQquktp, div.RenBtzdQdsbe=
+j2FfWbQquktp
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-indent:0cm;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";}
+p.NcfNnpvXgyixq9VgYlDqaq, li.NcfNnpvXgyixq9VgYlDqaq, div.NcfNnpvXgyixq9Vg=
+YlDqaq
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-indent:0cm;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";}
+p.HiiNpchd, li.HiiNpchd, div.HiiNpchd
+	{
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:15.0pt;
+	margin-left:0cm;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";
+	letter-spacing:.25pt;
+	font-weight:bold;}
+p.ZizOiteuPlAsFbmid, li.ZizOiteuPlAsFbmid, div.ZizOiteuPlAsFbmid
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";
+	letter-spacing:.25pt;
+	font-weight:bold;}
+p.AomEkcafBbUaGcxisa, li.AomEkcafBbUaGcxisa, div.AomEkcafBbUaGcxisa
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";
+	letter-spacing:.25pt;
+	font-weight:bold;}
+p.CkiFeejqRfFxBfem, li.CkiFeejqRfFxBfem, div.CkiFeejqRfFxBfem
+	{
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:15.0pt;
+	margin-left:0cm;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";
+	letter-spacing:.25pt;
+	font-weight:bold;}
+p.DrhWyseptn, li.DrhWyseptn, div.DrhWyseptn
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";}
+p.SxwKmiuqtcyv, li.SxwKmiuqtcyv, div.SxwKmiuqtcyv
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";}
+p.JdrCaotqepb, li.JdrCaotqepb, div.JdrCaotqepb
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";
+	color:#A5A5A5;
+	letter-spacing:.75pt;}
+a:link, span.LwcOtluqjyfr
+	{
+	color:blue;
+	text-decoration:underline;}
+a:visited, span.YdrJboyvndcmBsazajfo
+	{
+	color:purple;
+	text-decoration:underline;}
+p
+	{
+	margin-right:0cm;
+	margin-left:0cm;
+	font-size:12.0pt;
+	font-family:"Times New Roman","serif";}
+p.PmjFbmkImnqziyjt, li.PmjFbmkImnqziyjt, div.PmjFbmkImnqziyjt
+	{
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	margin-bottom:.0001pt;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";}
+p.BnfCfzlm, li.BnfCfzlm, div.BnfCfzlm
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";
+	color:black;
+	font-style:italic;}
+span.DcbpqxuvlmkophdtXjny
+	{
+	color:black;
+	font-style:italic;}
+p.FokkaullqEINH, li.FokkaullqEINH, div.FokkaullqEINH
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-indent:0cm;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";}
+p.FjvsgzwydDKTN1, li.FjvsgzwydDKTN1, div.FjvsgzwydDKTN1
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-indent:0cm;
+	font-size:11.0pt;
+	font-family:"Arial","sans-serif";}
+span.XbxtnnoNytj
+	{}
+span.BmhqnsvmnOnxx
+	{}
+span.UrbbfqzizOoob
+	{}
+span.TtmqgnmqrPabq
+	{}
+span.CxbyoTequ
+	{
+	font-family:"Arial","sans-serif";
+	letter-spacing:.25pt;
+	font-weight:bold;}
+span.vgvyehkgun9Bzkr
+	{
+	font-family:"Arial","sans-serif";
+	font-weight:bold;}
+span.gqodpvxzuo9Rmhz
+	{
+	font-family:"Arial","sans-serif";
+	font-weight:bold;}
+span.mghukvppgw5Yanf
+	{
+	font-family:"Arial","sans-serif";
+	font-weight:bold;}
+span.cwyidmlyhf1Zanl
+	{
+	font-family:"Arial","sans-serif";
+	font-weight:bold;}
+span.pozoklmstw3Cofk
+	{
+	font-family:"Arial","sans-serif";}
+span.iczwyjqeih1Kykl
+	{
+	font-family:"Arial","sans-serif";
+	font-style:italic;}
+span.citxwyrcuo0Bqyy
+	{
+	font-family:"Arial","sans-serif";
+	font-style:italic;}
+span.dryihgkimy4Qytd
+	{
+	font-family:"Arial","sans-serif";}
+span.jlzqjoqeco7Ytmk
+	{
+	font-family:"Arial","sans-serif";
+	font-style:italic;}
+span.HfxrpjlfjjuhKyvl
+	{}
+span.UgkaowwxgxSohq
+	{
+	font-family:"Arial","sans-serif";
+	color:#A5A5A5;
+	letter-spacing:.75pt;}
+p.Jzzqxkjc, li.Jzzqxkjc, div.Jzzqxkjc
+	{
+	margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Arial","sans-serif";}
+span.O-GnbdSacufmwtwobvo93
+	{
+	font-family:"Arial","sans-serif";
+	color:windowtext;
+	font-weight:normal;
+	font-style:normal;}
+span.zixfz946
+	{
+	color:black;}
+span.jdur011
+	{
+	font-family:"Arial","sans-serif";}
+span.lpeh26
+	{}
+span.E-AyfjAvmatslznnkop08
+	{
+	font-family:"Arial","sans-serif";
+	color:#1F7D22;
+	font-weight:normal;
+	font-style:normal;}
+span.Y-WorvEsjyndxdqcczz78
+	{
+	font-family:"Arial","sans-serif";
+	color:#1F7D22;
+	font-weight:normal;
+	font-style:normal;}
+span.kwic8
+	{}
+span.Q-VvraNklouusavifcx41
+	{
+	font-family:"Arial","sans-serif";
+	color:#1F7D22;
+	font-weight:normal;
+	font-style:normal;}
+span.O-MxywZlpgyajjontul06
+	{
+	font-family:"Arial","sans-serif";
+	color:#1F7D22;
+	font-weight:normal;
+	font-style:normal;}
+span.D-YjudOslrfniqsqvsh21
+	{
+	font-family:"Arial","sans-serif";
+	color:black;
+	font-weight:normal;
+	font-style:normal;}
+MsoChpDefault
+	{
+	font-size:10.0pt;}
+
+div.Hxeesxk4
+	{page:Section1;}
+-->
+</STYLE>
+</HEAD>
+<BODY lang=3DDE-CH vLink=3Dpurple link=3Dblue>
+<DIV class=3DHxeesxk4>
+<P class=3DCfbMtocmf><SPAN style=3D"COLOR: black">&nbsp;</SPAN></P>
+<P class=3DCfbMtocmf><SPAN style=3D"COLOR: black">&nbsp;</SPAN></P>
+<DIV></DIV>
+<P style=3D"MARGIN: 0cm 0cm 0pt; TEXT-INDENT: 19.85pt"><SPAN lang=3DEN-GB=
+=20
+style=3D"FONT-SIZE: 7.5pt; COLOR: #1f7d22; FONT-FAMILY:=20
+'Arial','sans-serif'">S</SPAN><SPAN lang=3DEN-GB style=3D"FONT-SIZE: 7.5p=
+t;=20
+COLOR: #404040; FONT-FAMILY: 'Arial','sans-serif'">hould this invitation =
+be difficult to read, a web edition is available:</SPAN><SPAN lang=3DEN-G=
+B=20
+style=3D"FONT-SIZE: 7.5pt; FONT-FAMILY: 'Arial','sans-serif'"> </SPAN><SP=
+AN=20
+style=3D"FONT-SIZE: 7.5pt; FONT-FAMILY: 'Arial','sans-serif'"><A=20
+href=3D"https://l.sc.imapkit.com/sc-000911/1" target=3D_blank><SPAN=20
+lang=3DEN-GB>https://l.sc.imapkit.com/sc-000911/1</SPAN></A>=20
+</SPAN><SPAN lang=3DEN-GB></SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"COLOR: black">&nbsp;</SPAN><SPAN lang=3DEN-GB></SPAN></P>
+<P class=3DCfbMtocmf><SPAN lang=3DEN-GB style=3D"COLOR:=20
+#1f7d22">&nbsp;</SPAN><SPAN lang=3DEN-GB></SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"COLOR: #404040">Dear Tamraia members,</SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"COLOR: #1f7d22">&nbsp;</SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"COLOR: #404040">It is our pleasure to welcome you to the annual<=
+/SPAN><SPAN lang=3DEN-GB></SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"FONT-SIZE: 5pt; COLOR: black">&nbsp;</SPAN><SPAN lang=3DEN-GB></=
+SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"FONT-SIZE: 5pt; COLOR: black">&nbsp;</SPAN><SPAN lang=3DEN-GB></=
+SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 42.55pt"><B><SPAN lang=3DEN-GB=
+=20
+style=3D"FONT-SIZE: 18pt; COLOR: #13c000">BOOK ARTS ASSEMBLY</SPAN></B><S=
+PAN lang=3DEN-GB></SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 42.55pt"><B><SPAN lang=3DEN-GB=
+=20
+style=3D"FONT-SIZE: 13pt; COLOR: #13c000">September 8 ?</SPAN></B><B><SPA=
+N=20
+lang=3DEN-GB style=3D"FONT-SIZE: 13pt; COLOR: #1f7d22"> </SPAN></B><B><SP=
+AN=20
+lang=3DEN-GB style=3D"FONT-SIZE: 13pt; COLOR: #13c000">11, 2027 at Reedme=
+re Craft Hall</SPAN></B><SPAN lang=3DEN-GB></SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"COLOR: #404040">&nbsp;</SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"COLOR: #404040">This year's visiting instructors will lead pract=
+ical sessions on </SPAN><B><SPAN lang=3DEN-GB style=3D"COLOR: #13c000">Ha=
+nd Binding</SPAN></B><SPAN lang=3DEN-GB style=3D"COLOR: #404040"> and=20
+</SPAN><B><SPAN lang=3DEN-GB style=3D"COLOR: #13c000">Decorative Paper Ma=
+rbling</SPAN></B><B><SPAN lang=3DEN-GB style=3D"COLOR: #1f7d22">=20
+</SPAN></B><SPAN lang=3DEN-GB style=3D"COLOR: #404040">and include: </SPA=
+N></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><B><SPAN lang=3DEN-GB=
+=20
+style=3D"COLOR: #404040">N. Vellwick</SPAN></B><SPAN lang=3DEN-GB=20
+style=3D"COLOR: #404040"> (Alderfold Mill), <B>R. Selwin-Tarrow</B>=20
+(Quill Loft), <B>E. Norvel</B> (Rushleaf Press), <B>J. Pellorn</B> (Cress=
+ Mill),=20
+<B>K. Velrow</B> (Spindle Loft), <B>T. Marrivet</B> (Reed Bench), <B>D. T=
+histlemere</B> (Leafwheel Studio), <B>A. Fenwickle</B> (Briarbind Press) =
+and others. At the workshop tables you can try each stage of making a not=
+ebook, from folding the first sheet to fitting a marbled cover.</SPAN></P=
+>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"COLOR: #404040">&nbsp;</SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN class=3DLwcOtlu=
+qjyfr><A=20
+href=3D"https://l.sc.imapkit.com/sc-000911/2"=20
+target=3D_blank><SPAN lang=3DEN-GB>Kellford tutor</SPAN></A></SPAN><A=20
+href=3D"/exchweb/bin/redir.asp?URL=3Dhttps://l.sc.imapkit.com/ihimtwxrbpl=
+dhxcswxikep"=20
+target=3D_blank><SPAN lang=3DEN-GB> roster</SPAN></A><SPAN lang=3DEN-GB=
+=20
+style=3D"COLOR: #404040"></SPAN></P>
+<P class=3DCfbMtocmf style=3D"TEXT-INDENT: 19.85pt"><SPAN class=3DLwcOtlu=
+qjyfr><A=20
+href=3D"https://l.sc.imapkit.com/sc-000911/3"=20
+target=3D_blank><SPAN lang=3DEN-GB>Get the timetable</SPAN></A> </SPAN><S=
+PAN lang=3DEN-GB></SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB>&n=
+bsp;</SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 42.55pt"><B><SPAN lang=3DEN-GB=
+=20
+style=3D"FONT-SIZE: 13pt; COLOR: #1f7d22">&nbsp;</SPAN></B></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 42.55pt"><B><SPAN lang=3DEN-GB=
+=20
+style=3D"FONT-SIZE: 13pt; COLOR: #1f7d22">&nbsp;</SPAN></B></P>
+<P class=3DCfbMtocmf style=3D"TEXT-INDENT: 19.85pt"><B><SPAN lang=3DEN-GB=
+=20
+style=3D"FONT-SIZE: 12pt; COLOR: #404040">BENCH BOOKING </SPAN></B><SPAN=
+=20
+style=3D"COLOR: #1f7d22"></SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"COLOR: #1f7d22">A</SPAN><SPAN lang=3DEN-GB style=3D"COLOR: #4040=
+40">s seating at the workshop tables is limited, please reserve a place o=
+nline. </SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"COLOR: #404040">Assembly guests may request a</SPAN><SPAN lang=
+=3DEN-GB>=20
+<B><SPAN style=3D"COLOR: #13c000">practice packet </SPAN></B><SPAN=20
+style=3D"COLOR: #404040">with their bench booking</SPAN><B><SPAN=20
+style=3D"COLOR: #13c000"> <SPAN class=3Dkwic8>until 23<SUP>rd</SUP> Augus=
+t, 2027</SPAN></SPAN></B><SPAN style=3D"COLOR: #13c000">!</SPAN></SPAN></=
+P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"FONT-SIZE: 5pt; COLOR: black">&nbsp;</SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"COLOR: #404040">For workshop times, tutor biographies, booking d=
+etails and directions to the hall, please visit: </SPAN></P>
+<P class=3DCfbMtocmf style=3D"TEXT-INDENT: 19.85pt"><SPAN class=3DLwcOtlu=
+qjyfr><A=20
+href=3D"https://l.sc.imapkit.com/sc-000911/4" target=3D_blank><SPAN=20
+lang=3DEN-GB>www.tamraia.sc.imapkit.com</SPAN></A> </SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"FONT-SIZE: 5pt; COLOR: black">&nbsp;</SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"COLOR: black">&nbsp;</SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"COLOR: #404040">For assistance with workshop arrangements, pleas=
+e call the assembly desk: +372 5550 2841 </SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"COLOR: #404040">or write to: judith.balzien @ lumnion.example. <=
+/SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"COLOR: #404040">&nbsp;</SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"COLOR: #404040">We hope to welcome you at Reedmere Craft Hall!</=
+SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"COLOR: #404040">&nbsp;</SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"COLOR: #404040">Kind regards,</SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><B><SPAN lang=3DEN-GB=
+=20
+style=3D"FONT-SIZE: 8pt; COLOR: #595959">&nbsp;</SPAN></B></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"COLOR: #404040">Maren Quillbeck</SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"COLOR: #404040">Assembly Convenor</SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"COLOR: #404040">Director of Workshop Programmes</SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"COLOR: #404040">&nbsp;</SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"FONT-SIZE: 8pt; COLOR: #595959">________________________________=
+</SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"FONT-SIZE: 8pt; COLOR: #595959">Tamraia Craft Institute</SPAN></=
+P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB=20
+style=3D"FONT-SIZE: 8pt; COLOR: #595959">Book Arts Workshop</SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN style=3D"FONT-S=
+IZE:=20
+8pt; COLOR: #595959">42 Decklefold Lane</SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN style=3D"FONT-S=
+IZE:=20
+8pt; COLOR: #595959">RM-482 Reedmere</SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN style=3D"FONT-S=
+IZE:=20
+8pt; COLOR: #595959">Alder Reach</SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN style=3D"FONT-S=
+IZE:=20
+8pt; COLOR: #595959">&nbsp;</SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-US=20
+style=3D"FONT-SIZE: 8pt; COLOR: #595959">T +372 5550 2841</SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-US=20
+style=3D"FONT-SIZE: 8pt; COLOR: #595959">F +372 5550 2842</SPAN><SPAN=20
+lang=3DEN-US style=3D"COLOR: #595959"><BR></SPAN><SPAN lang=3DEN-GB style=
+=3D"COLOR:=20
+black"><BR><BR></SPAN><SPAN lang=3DEN-GB style=3D"FONT-SIZE: 7.5pt">Shoul=
+d this invitation be difficult to read, a web edition is available: </SPA=
+N><SPAN=20
+style=3D"FONT-SIZE: 7.5pt"><A=20
+href=3D"https://l.sc.imapkit.com/sc-000911/1" target=3D_blank><SPAN=20
+lang=3DEN-GB>https://l.sc.imapkit.com/sc-000911/1</SPAN></A></SPAN><SPAN=
+=20
+lang=3DEN-GB style=3D"FONT-SIZE: 7.5pt"><BR>Kindly n</SPAN><SPAN=20
+class=3Dzixfz946><SPAN lang=3DEN-GB style=3D"FONT-SIZE: 7.5pt; FONT-FAMIL=
+Y:=20
+'Verdana','sans-serif'">ote that enquiries should go to the assembly desk=
+ via=20
+</SPAN></SPAN><SPAN lang=3DEN-GB style=3D"FONT-SIZE: 7.5pt; FONT-FAMILY:=
+=20
+'Verdana','sans-serif'"><A href=3D"mailto:jmorwick@lumnion.example"=20
+target=3D_blank>WRITE US</A><BR><SPAN class=3Dzixfz946>To stop receiving =
+workshop invitations, choose</SPAN>&nbsp;</SPAN><SPAN style=3D"FONT-SIZE:=
+ 7pt;=20
+FONT-FAMILY: 'Verdana','sans-serif'"><A=20
+href=3D"https://l.sc.imapkit.com/sc-000911/5" target=3D_blank><SPAN=20
+lang=3DEN-GB style=3D"FONT-SIZE: 7.5pt">LEAVE LIST</SPAN></A></SPAN></P>
+<P class=3DCfbMtocmf style=3D"MARGIN-LEFT: 19.85pt"><SPAN lang=3DEN-GB>&n=
+bsp;</SPAN></P></DIV></BODY>

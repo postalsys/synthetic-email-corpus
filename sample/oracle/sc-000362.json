@@ -1,0 +1,47 @@
+{
+ "corpusId": "sc-000362",
+ "expected": {
+  "subject": "The Tamsemo Field Notes — 09.17.28",
+  "from": [
+   {
+    "name": "Tamsemo",
+    "address": "newsletter@tamsemo.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "newsletter@tamsemo.sc.imapkit.com"
+   }
+  ],
+  "date": "2007-07-25T23:09:53.000Z",
+  "messageId": "<56691011.636226784389683713224.WsxyEigp.yldr@fentaia.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": null,
+  "htmlSha256": "ecb267e89618dfb4d95bbee4a1c1ae2241d3aaa947b6c662f45bff4c45ff6703",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/html",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 17257,
+    "sha256": "38a748c99590312c124a62b4d8acb209d7db4923fde27609ee2c07bf652b5c52",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

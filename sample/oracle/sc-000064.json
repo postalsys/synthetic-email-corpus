@@ -1,0 +1,60 @@
+{
+ "corpusId": "sc-000064",
+ "expected": {
+  "subject": "Veldooni pilvelammaste kleepsupidu 8. mail",
+  "from": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "tiiu.marmaa@telgavia.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-11-09T12:15:25.000Z",
+  "messageId": "<0o52040b9855174564j25z0c40dw@sevvama.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "aff85fac062136b15da47b78f853c66da4b51cb8ebfea078c96a48c05003c61d",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "summary.txt",
+    "contentType": "text/plain",
+    "size": 1770,
+    "sha256": "7a996e6ee207a76e5116c41404a882665dd94871a61bfedfb0109b385095cb3a"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 44,
+    "sha256": "34d19f15101938fb9d7d3d9783bceb2fa6c1902baea46eb9d7623ad16b776e2f",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "summary.txt",
+    "contentId": null,
+    "size": 1770,
+    "sha256": "7a996e6ee207a76e5116c41404a882665dd94871a61bfedfb0109b385095cb3a"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

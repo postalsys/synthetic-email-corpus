@@ -1,0 +1,54 @@
+{
+ "corpusId": "sc-000160",
+ "expected": {
+  "subject": "Tule Ixalivia pilvelinde voltima!",
+  "from": [
+   {
+    "name": "Ixalivia",
+    "address": "support@ixalivia.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-12-22T11:08:04.000Z",
+  "messageId": "<811307052256.m0KKv6oa229188@calseon.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "0504bf830a466ea11a42ab4e24febc63b753694df5985dbd06cfec255d8c5108",
+  "htmlSha256": "bd37d5f54666cd364d0d54105dad0bd90eeff56788e4e579a3cc1157aff5be87",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "binary",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 1341,
+    "sha256": "3580895be1b63ea5aa0b83c42b30b8e0a356762ac7cd34f77e289ccfc95043c0",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "UTF-8",
+    "transferEncoding": "binary",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 1486,
+    "sha256": "4a64e2266e66d0a76847d1054bb0564afc8d409e431e177f79d1448c99a2add9",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

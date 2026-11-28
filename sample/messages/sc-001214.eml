@@ -1,0 +1,115 @@
+X-GM-THRID: 3632748658743771148
+X-Gmail-Labels: calgamo
+Delivered-To: samuel.standen@veldoon.example
+Received: by 10.86.97.6 with SMTP id c2gk97586jtu;        Sat, 18 Jul 2009
+ 05:35:57 -0700 (PDT)
+Received: by 10.86.71.8 with SMTP id l4me8751018xbt.66.7258090089901;
+ Sat, 18 Jul 2009 05:35:49 -0700 (PDT)
+Received-SPF: softfail (ixadonix.sc.imapkit.com: best guess record for
+ domain of transitioning unknown does not designate 198.51.100.5 as
+ permitted sender) client-ip=198.51.100.5;
+Received: by 10.86.7.16 with POP3 id 62pe259561kql.04;        Sat, 18 Jul
+ 2009 05:35:49 -0700 (PDT)
+X-Gmail-Fetch-Info: micyp@ralmust.sc.imapkit.com 1
+ mail.telsedal.sc.imapkit.com 110 micyp@ralmust.sc.imapkit.com
+Return-Path: <kadri>
+X-Original-To: george.corfield@telseex.example
+Delivered-To: george.corfield@telseex.example
+Received: from marmeex.example (marmeex.example [198.51.100.5])	by
+ varganix.example (Postfix) with ESMTP id 864077734f1	for
+ <george.corfield@telseex.example>; Mon,  11 May 2009 21:47:21 +0300 (EEST)
+Received: from marmeex.example (localhost [127.0.0.1])	by marmeex.example
+ (Postfix) with SMTP id 62583021e60	for <george.corfield@telseex.example>;
+ Mon,  11 May 2009 21:48:09 +0300 (EEST)
+Received: from localhost (localhost [127.0.0.1])	by jorniia.example
+ (Postfix) with ESMTP id 9e8d749033cC	for
+ <george.corfield@telseex.example>; Mon,  11 May 2009 21:47:20 +0300 (EEST)
+Received: from braquiia.example ([203.0.113.149]) by localhost (vocmrgokt2
+ [198.51.100.238]) (amavisd-new, port 25) with ESMTP id 75534-23 for
+ <george.corfield@telseex.example>; Mon,  11 May 2009 21:47:19 +0300 (EEST)
+Received: from zenlomo.example (zenlomo.example [198.51.100.242])	by
+ braquiia.example (Postfix) with ESMTP id 1d2f765012e	for
+ <kalle@ralmust.sc.imapkit.com>; Mon,  11 May 2009 21:47:19 +0300 (EEST)
+Received: by zenlomo.example (Postfix)	id 4412c572F779; Mon,  11 May 2009
+ 21:47:19 +0300 (EEST)
+Date: Mon,  11 May 2009 21:47:19 +0300 (EEST)
+From: mailer-daemon@zenlomo.example (Chloe Fairley)
+Subject: Delivery Notice: Sample Message Returned
+To: kalle@ralmust.sc.imapkit.com
+Auto-Submitted: auto-replied
+MIME-Version: 1.0
+Content-Type: multipart/report;
+ report-type=delivery-status;	boundary="8089H6C5Y4Y3.9131047948/dx.npl.uc"
+Message-Id: <59174123971399.Q61407W4A4O3@zenlomo.example>
+X-Virus-Scanned: qf qzbenem-rxj dj mdwwemrlp.telsedal.sc.imapkit.com
+X-Spam-Flag: No
+X-Spam-Checker-Version: UohwBnsxeajy 7.7.5 (7922-48-97)
+X-Spam-Level: 
+X-Spam-Status: No, upnof=-10.5 lunyhcan=5
+X-ZSpamC-Status: aogf=-10.5+0  gii_nwlza=5 siic_sqxel=
+X-ZSpamC-CustomRules: iypta_saso= xucdu_zcu= gfrwy_kckz=
+X-Spam-Tests: PQH=4.556, YYBRU_14=-7.413, ZQRUPO_MMRD_LQ_AD=7.617,
+ BNSS_QE_TTMNJ_HJ=-8
+
+This is a MIME-unqnvozcpkon message.
+
+--8089H6C5Y4Y3.9131047948/dx.npl.uc
+Content-Description: Mail notice
+Content-Type: text/plain; charset=us-ascii
+
+This is an automated notice from the Zenlomo mail service.
+
+Your preview of the Paper Puff sticker sale was not delivered.
+The test mailbox is closed, so the preview is attached below.
+
+If you were only checking the layout, no action is needed.
+
+If you report this test result, please keep the summary below.
+Kellwick can leave out the attached copy of the sticker sale preview.
+
+                   Zenlomo mail service
+
+<hannah.quenwick14@zenlomo.example> (preview alias <tiiu@kavquiro.sc.imapkit.com>): sample mailbox
+    closed
+
+--8089H6C5Y4Y3.9131047948/dx.npl.uc
+Content-Description: Test delivery summary
+Content-Type: message/delivery-status
+
+Reporting-MTA: dns; zenlomo.example
+X-Postfix-Queue-ID: d4815b7c0b8e
+X-Postfix-Sender: rfc822; kalle@ralmust.sc.imapkit.com
+Arrival-Date: Mon,  11 May 2009 21:31:19 +0300 (EEST)
+
+Final-Recipient: rfc822; hannah.quenwick14@zenlomo.example
+Original-Recipient: rfc822;tiiu@kavquiro.sc.imapkit.com
+Action: failed
+Status: 5.2.0
+Diagnostic-Code: x-unix; can't create user output file
+
+--8089H6C5Y4Y3.9131047948/dx.npl.uc
+Content-Description: Returned Preview Headers
+Content-Type: text/rfc822-headers
+
+Received: from lumquiro.example (lumquiro.example [198.51.100.123])
+	by zenlomo.example (Postfix) with ESMTP id d4815b7c0b8e
+	for <tiiu@kavquiro.sc.imapkit.com>; Mon,  11 May 2009 21:31:19 +0300 (EEST)
+Received: from [203.0.113.34] (203.0.113.125.hvg.ulmuvia.example [198.51.100.117])
+	by lumquiro.example (Postfix) with ESMTP id D97E5eeC1328;
+	Mon,  11 May 2009 21:31:17 +0300 (EEST)
+Cc: "tiiu@kavquiro.sc.imapkit.com" <tiiu@kavquiro.sc.imapkit.com>,
+ Irina K <mihkel_halsalu@teltator.sc.imapkit.com>,
+ Kristjan Metsmaa <piret.varmaa90@telsedal.sc.imapkit.com>,
+ Erkki Kõraru <mart@telsedal.sc.imapkit.com>
+Message-Id: <20f61b11-a4ba-c39d-3f34-62dbca628a45@ralmust.sc.imapkit.com>
+From: Andris Tõnkivi <kalle@ralmust.sc.imapkit.com>
+To: Meelika Põlpuu <peeter.laamae@telsedal.sc.imapkit.com>
+In-Reply-To: <8181f38c50f3fc33d09db7360ff744e3b3bb77abef@halganix.example>
+Content-Type: multipart/mixed; boundary=Mhmaw-Rnoz-3-869017760
+Subject: =?BPNPWTZ-3848?X?Nj:_VZ_dvzkoontcegyaxv_a=P4=N3?=
+Mime-Version: 1.0 (Apple Message framework v930.3)
+Date: Mon, 11 May 2009 21:31:17 +0300
+References: <c706373ee75540e6c671071ba4cb51a34c09c32972@halganix.example> <2994a0f147bf6d0227dbf407bd2c904cc6eb54bc4d@halganix.example> <6fa039adbea152078311a0320dece5cc88790cae98@halganix.example> <4831.70.517.539.350.1564065750.tqtgocof@zenlomo.example> <1364.25.024.303.586.5112801221.fvocmaaa@zenlomo.example> <026l8a753920884626e560w2ii0x58270841135322k1@sevvama.example> <4720.917.434.9.63.0633320133.xzwfnqen@zenlomo.example> <901m8v984685306522km0lh6wmvf9h679h9y10915q0@sevvama.example> <8719.22.042.341.151.7524509957.xxppxppg@zenlomo.example> <19p3rmr3.81826@ralmust.sc.imapkit.com> <069s8b180659015988x239x9c1ztuj3a16301r1a238b@sevvama.example> <32zl0191.7458347@ralmust.sc.imapkit.com> <4038.392.383.5.11.2888644714.azovqvgs@zenlomo.example> <8181f38c50f3fc33d09db7360ff744e3b3bb77abef@halganix.example>
+X-Mailer: Apple Mail (2.930.3)
+
+--8089H6C5Y4Y3.9131047948/dx.npl.uc--

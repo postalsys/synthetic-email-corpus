@@ -1,0 +1,47 @@
+{
+ "corpusId": "sc-000038",
+ "expected": {
+  "subject": "Proovitükk: kaja",
+  "from": [
+   {
+    "name": "",
+    "address": "samuel.morden@tamdoro.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "samuel.morden@tamdoro.example"
+   }
+  ],
+  "date": "2005-07-02T20:12:47.000Z",
+  "messageId": "<IGveMbTf8uoZ.uaFXcxqi@kavdonix.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "d093c9d384bcb18380b48f31ef92a7fbf7527b2ade7bbc7f458dda17d07d1c54",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 2638,
+    "sha256": "94cb87aa1aae3ded8424d3700fb6f4912d9880fbb9b88ec1e0e5142adea818e7",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

@@ -1,0 +1,106 @@
+{
+ "corpusId": "sc-000437",
+ "expected": {
+  "subject": "Kiri tagastati: postkast on täis",
+  "from": [
+   {
+    "name": "",
+    "address": "mailer-daemon@lumquiro.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "mari_silaru@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-11-10T08:46:21.000Z",
+  "messageId": "<63719231958837.1076980P7857@lumquiro.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "a9336c604d8b6717fd550823e895a017f80ceb876b15e77e4a198d7ca6e5d828",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": null,
+    "contentType": "message/delivery-status",
+    "size": 452,
+    "sha256": "db7193197e23aa7601cf001eb07b9b96b0660dae56bc9266e82770afb9de2fe5"
+   },
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 1547,
+    "sha256": "92d3ffbaf7d9b99e802c368a0d6256a7fdde18c90438cb04f5c8d3ff61ebd96c"
+   },
+   {
+    "filename": null,
+    "contentType": "text/html",
+    "size": 3697,
+    "sha256": "275f3b36cdc21131a57150e6323c033b992dc5a0fa05cf7fc389ea477007eec1"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 558,
+    "sha256": "b0efef8b25ba1a542311f20a5bba338a2af5cd314f2bbe8a498ddd97d98cdc60",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "message/delivery-status",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 452,
+    "sha256": "db7193197e23aa7601cf001eb07b9b96b0660dae56bc9266e82770afb9de2fe5"
+   },
+   {
+    "path": "2.m.0",
+    "contentType": "text/plain",
+    "charset": "windows-1257",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1547,
+    "sha256": "92d3ffbaf7d9b99e802c368a0d6256a7fdde18c90438cb04f5c8d3ff61ebd96c"
+   },
+   {
+    "path": "2.m.1",
+    "contentType": "text/html",
+    "charset": "windows-1257",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 3697,
+    "sha256": "275f3b36cdc21131a57150e6323c033b992dc5a0fa05cf7fc389ea477007eec1"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "mailparser": [
+   "attachmentCount"
+  ],
+  "postalMime": [
+   "attachmentCount",
+   "textSha256"
+  ],
+  "python": [
+   "attachmentCount",
+   "textSha256"
+  ]
+ }
+}

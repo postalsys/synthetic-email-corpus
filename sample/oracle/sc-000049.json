@@ -1,0 +1,99 @@
+{
+ "corpusId": "sc-000049",
+ "expected": {
+  "subject": "Teltatori uniste asjade laat",
+  "from": [
+   {
+    "name": "Toomas Tõnsalu",
+    "address": "toomas.tonsalu@teltator.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "Toomas Tõnsalu",
+    "address": "toomas.tonsalu@teltator.sc.imapkit.com"
+   }
+  ],
+  "date": "2005-10-27T10:42:07.000Z",
+  "messageId": "<17d696b3072ac8f130ee4bdef3@sevvama.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "5f888a634c2a407ed0b3c9d7a2ef3a4020e0242aeffd8dfb2efcac90276f020c",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "eelarve.doc",
+    "contentType": "application/msword",
+    "size": 71168,
+    "sha256": "3c6b7e0be60e903bf8b1bc44dad925160ee4bf6a5f48ead79698c3d962cc13dc"
+   },
+   {
+    "filename": "leping.rtf",
+    "contentType": "application/rtf",
+    "size": 8692,
+    "sha256": "f06a0167f9944a680f1445c05e0159767ae7c36d7894e4f3536f620504194fb0"
+   },
+   {
+    "filename": "esitlus.doc",
+    "contentType": "application/msword",
+    "size": 25600,
+    "sha256": "0a55160acedada674d79c857a62599f1d82640665a34d2f2d4e35903d1d946b6"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "WINDOWS-1252",
+    "transferEncoding": "base64",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 651,
+    "sha256": "cb0b87a3095fa6b80215d5670bed9efb674aeb0aeafff5b643089c5370138838",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/msword",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "eelarve.doc",
+    "contentId": null,
+    "size": 71168,
+    "sha256": "3c6b7e0be60e903bf8b1bc44dad925160ee4bf6a5f48ead79698c3d962cc13dc"
+   },
+   {
+    "path": "2",
+    "contentType": "application/rtf",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "leping.rtf",
+    "contentId": null,
+    "size": 8692,
+    "sha256": "f06a0167f9944a680f1445c05e0159767ae7c36d7894e4f3536f620504194fb0"
+   },
+   {
+    "path": "3",
+    "contentType": "application/msword",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "esitlus.doc",
+    "contentId": null,
+    "size": 25600,
+    "sha256": "0a55160acedada674d79c857a62599f1d82640665a34d2f2d4e35903d1d946b6"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

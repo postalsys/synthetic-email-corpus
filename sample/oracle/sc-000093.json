@@ -1,0 +1,65 @@
+{
+ "corpusId": "sc-000093",
+ "expected": {
+  "subject": "braquitor.example: Kutse",
+  "from": [
+   {
+    "name": "Braquitor",
+    "address": "chloe@braquitor.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "chloe@braquitor.example"
+   }
+  ],
+  "date": "2006-04-01T20:03:47.000Z",
+  "messageId": "<0d35f2395b77158aa7e14d6ce2b1d8e2@ixalitor.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": null,
+  "htmlSha256": "2abafd01c6432224c1bb2c4bdeb80ca8c2d59cb9b8956de56f73821ef4cbeaba",
+  "attachments": [
+   {
+    "filename": "overview_3457.pdf",
+    "contentType": "application/octet-stream",
+    "size": 1507,
+    "sha256": "fdf9b6be294130a6045e04dea95ce9ad038eafcfaa2fde4b0ade8c064147d1ce"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 907,
+    "sha256": "86c374c8e755596f33b1535e7a08e5ed9c45d79c59f8baa71e6708d5dd82af44",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/octet-stream",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "overview_3457.pdf",
+    "contentId": null,
+    "size": 1507,
+    "sha256": "fdf9b6be294130a6045e04dea95ce9ad038eafcfaa2fde4b0ade8c064147d1ce"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

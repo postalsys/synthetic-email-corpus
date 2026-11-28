@@ -1,0 +1,359 @@
+X-GM-THRID: 8214455379517907301
+X-Gmail-Labels: calgamo
+Delivered-To: samuel.standen@veldoon.example
+Received: by 10.86.97.6 with SMTP id i0sy382799pet;        Thu, 16 Apr 2009
+ 13:11:04 -0700 (PDT)
+Received: by 10.86.1.18 with SMTP id 33td6929663imy.77.5468063919775;
+ Thu, 16 Apr 2009 12:20:18 -0700 (PDT)
+DomainKey-Status: xxdv (ctji xjjw)
+Received-SPF: softfail (ixadonix.sc.imapkit.com: best guess record for
+ domain of transitioning
+ uqxpyxpt-1vnddcfcerkkljwdzu28wq2z08gseprp=xuwxch=tamkoia.example@zenmeix.sc.imapkit.com
+ does not designate 198.51.100.5 as permitted sender)
+ client-ip=198.51.100.5;
+Received: by 10.86.55.23 with POP3 id u22hl189831zak.9;        Thu, 16 Apr
+ 2009 12:20:16 -0700 (PDT)
+X-Gmail-Fetch-Info: micyp@ralmust.sc.imapkit.com 1
+ mail.telsedal.sc.imapkit.com 110 micyp@ralmust.sc.imapkit.com
+Return-Path:
+ <uqxpyxpt-1vnddcfcerkkljwdzu28wq2z08gseprp=xuwxch=tamkoia.example@zenmeix.sc.imapkit.com>
+X-Original-To: george.corfield@telseex.example
+Delivered-To: george.corfield@telseex.example
+Received: from marmeex.example (marmeex.example [198.51.100.5])	by
+ varganix.example (Postfix) with ESMTP id 4a377a6Cf	for
+ <george.corfield@telseex.example>; Thu,  13 Dec 2007 02:05:01 +0200 (EET)
+Received: from marmeex.example (localhost [127.0.0.1])	by marmeex.example
+ (Postfix) with SMTP id 21461ddD49e	for <george.corfield@telseex.example>;
+ Thu,  13 Dec 2007 02:05:13 +0200 (EET)
+Received: from localhost (localhost [127.0.0.1])	by jormuex.example
+ (Postfix) with ESMTP id ca34f9c3E2	for <george.corfield@telseex.example>;
+ Thu,  13 Dec 2007 02:05:04 +0200 (EET)
+Received: from normuia.example (normuia.example [198.51.100.99])	by
+ braquiia.example (Postfix) with ESMTP id 0be8596afd7f	for
+ <kalle@ralmust.sc.imapkit.com>; Thu,  13 Dec 2007 02:05:05 +0200 (EET)
+Received: by normuia.example with SMTP id z62jg6757318wbe.36        for
+ <kalle@ralmust.sc.imapkit.com>; Wed, 12 Dec 2007 16:05:03 -0800 (PST)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=teltator.sc.imapkit.com; h=List-Unsubscribe: List-Help: List-Post:
+ List-Id: Sender: To: From: Subject: Reply-To: Date: Message-ID:
+ Content-Type: Mime-Version; q=dns/txt; s=sc1; t=1197504292;
+ bh=8zqzQAzPY/Il6AFFqNZfFAR3xRl3uM1lqQCGXlLcB9s=;
+ b=LRGFbC5n++lcGqS+7OAWvKOP0y0zC2tIycXmhY1mR3L6mkOHL/+tjck6MKGzMMlGER8Hy+Mfl
+ Ze8TGczXw8KUV6jKxXUmUDuC8YMFsk1mIEyUaF+5FSwIqLyDxi3Gd9F3qajlSgnqD6/7qWnNOJ1
+ Z0WvlCSxOoD/oSur5YxAMKHnBmGnyDf6iyTKAgkYMlFtTANF9+LBY0dwqKeDo1iO/uEjjhATDSN
+ ZW0zG9yFhS9tCfvEyRijyXqILscnVrrsVgFPuAReUk8kIIB7EEug+xw96aAmj9YYXgkjo+uNBg7
+ zYfV8vHcK/V2EXMe/HH8QOl09jHYajj1kF27ezUm07LA==
+DomainKey-Signature: a=rsa-sha1; c=nofws; d=teltator.sc.imapkit.com; s=sc1; b=RMHUOKOJOTYRODGZVOOIBBZYUPVLZEMR;
+Received: by 75.127.81.7 with SMTP id l1de214336fwf.92.0765390466733;
+ Wed, 12 Dec 2007 16:05:03 -0800 (PST)
+Received: by 21.033.438.68 with SMTP id k90af799uvy;	Wed, 12 Dec 2007
+ 16:04:54 -0800 (PST)
+X-Sender: znboejzat@teltator.sc.imapkit.com
+X-Apparently-To: amirskii@zenmeix.sc.imapkit.com
+Received: by 32.63.965.2 with SMTP id w5ev71087720dhv.4.9057552092394; Wed,
+ 12 Dec 2007 16:04:53 -0800 (PST)
+Received: from kavdodal.example (kavdodal.example [192.0.2.32]) by
+ ostrlinix.example with ESMTP id f13ma321355fpg.9.2160.914.9.0.11.10; Wed,
+ 12 Dec 2007 16:04:53 -0800 (PST)
+Received-SPF: pass (ixadonix.sc.imapkit.com: domain of
+ ivanlazov@teltator.sc.imapkit.com designates 192.0.2.32 as permitted
+ sender) client-ip=192.0.2.32;
+Authentication-Results: ostrlinix.example; spf=pass
+ (ixadonix.sc.imapkit.com: domain of ivanlazov@teltator.sc.imapkit.com
+ designates 192.0.2.32 as permitted sender)
+ varmero.example=nurgeldy@teltator.sc.imapkit.com
+Received: by kavdodal.example with SMTP id b75zo072099rac.3 for
+ <amirskii@zenmeix.sc.imapkit.com>; Wed, 12 Dec 2007 16:04:52 -0800 (PST)
+Mime-Version: 1.0
+Content-Type: multipart/related;
+ boundary="87946ef7eba51a16e18bea0a407a7c102"
+Message-ID: <5aae2788f84ad2436f69971e47b2ed0f@ixadonix.sc.imapkit.com>
+Date: Wed, 12 Dec 2007 16:04:52 -0800
+Reply-To: amirskii@zenmeix.sc.imapkit.com
+Received: by 68.497.69.2 with SMTP id j9ow4349838ykz.25.5037634598181; Wed,
+ 12  Dec 2007 16:04:52 -0800 (PST)
+Subject: =?KOI8-R?B?8NLFzdjF0sEg1yDUxcHU0sUgwtXNwdbO2cgg1MXOxcogVGVsdGF0b3IgPyA/?=
+ =?KOI8-R?B?+8/Sz8jJPw==?=
+From: Teltator <ivanlazov@teltator.sc.imapkit.com>
+To: amirskii@zenmeix.sc.imapkit.com
+Sender: amirskii@zenmeix.sc.imapkit.com
+Precedence: bulk
+X-Google-Loop: ckixbe
+Mailing-List: list hkvneizc@zenmeix.sc.imapkit.com;	oxrzqze
+ yqkafqdgqfek@zenmeix.sc.imapkit.com
+List-Id: <wpeqcsjslfl.zenmeix.sc.imapkit.com>
+List-Post: <mailto:amirskii@zenmeix.sc.imapkit.com>
+List-Help: <mailto:dmitrii_gladev@zenmeix.sc.imapkit.com>
+List-Unsubscribe:
+ <https://u.sc.imapkit.com/sc-000623/gqmljexbachdwdul>,	<mailto:dmitrii.zoritskii@zenmeix.sc.imapkit.com>
+X-Virus-Scanned: qf qzbenem-rxj dj mdwwemrlp.telsedal.sc.imapkit.com
+X-Spam-Flag: No
+X-Spam-Checker-Version: UohwBnsxeajy 2.1.1 (0174-94-03)
+X-Spam-Level: 
+X-Spam-Status: No, upnof=-2 lunyhcan=5
+X-ZSpamC-Status: aogf=-2+0  gii_nwlza=5 siic_sqxel=
+X-ZSpamC-CustomRules: iypta_saso= xucdu_zcu= gfrwy_kckz=
+X-Spam-Tests: YYBRU_14=-7.413, GGFM_08_50=3.103, IZYJ_LPWZEDX=7.617,
+ GLRN_BNNY30_VU_JGHO=8.864, IDIIR_KULX_PPY_WEOLOU=0,
+ FRVTXNS_PNYBJIW_JUEJR=0.2
+
+
+--87946ef7eba51a16e18bea0a407a7c102
+Content-Type:
+ multipart/alternative;	boundary="576d2559f714567466dee1323e6056d0b"
+
+--576d2559f714567466dee1323e6056d0b
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: base64
+
+0KLQtdCw0YLRgCBUZWx0YXRvciDQv9GA0LjQs9C70LDRiNCw0LXRgiDQktCw0YEg0L3QsCDQvdC+
+0LLRi9C5INC60YPQutC+0LvRjNC90YvQuSDRgdC/0LXQutGC0LDQutC70Yw6IMKr0KjQvtGA0L7R
+hdC4wrsKCsKr0KjQvtGA0L7RhdC4wrsKCtCX0LDQuyDCq9Cb0LjRgdGC0L7QusK7IOKAlAoKMTcu
+MTAuMjAzMQoK0YLQtdCw0YLRgDogVGVsdGF0b3IKCtCSINCz0L7RgNC+0LTQtSDQuNC3INCx0YPQ
+vNCw0LPQuCDQv9GA0L7Qv9Cw0Lsg0LLQtdGC0LXRgC4g0J/QvtC60LAg0YTQvtC90LDRgNGJ0LjQ
+uiDQvtCx0YXQvtC00LjRgiDRg9C70LjRhtGLLCDQt9CwINC60LDQttC00L7QuSDRiNC40YDQvNC+
+0Lkg0L7QttC40LLQsNC10YIg0L3QvtCy0LDRjyDRgtC10L3RjC4g0J/RjNC10YHQsCDQsiDRgtGA
+0ZHRhSDQutCw0YDRgtC40L3QsNGFLgoK0J7RgtC60YDRi9GC0Ywg0L/RgNC+0LPRgNCw0LzQvNC6
+0YMgW2h0dHBzOi8vbC5zYy5pbWFwa2l0LmNvbS9zYy0wMDA2MjMvMV0KCtCf0L7RgdC70YPRiNCw
+0YLRjCDRg9Cy0LXRgNGC0Y7RgNGDIFtodHRwczovL2wuc2MuaW1hcGtpdC5jb20vc2MtMDAwNjIz
+LzNdCgrQotGA0YPQv9C/0LAgVGVsdGF0b3I6CgrQltC00ZHQvCDQktCw0YEg0LIg0L3QsNGI0LXQ
+vCDQsdGD0LzQsNC20L3QvtC8INCz0L7RgNC+0LTQtSEKCtCV0YHQu9C4INC/0YDQvtCz0YDQsNC8
+0LzQutCwINGB0L/QtdC60YLQsNC60LvRjyDQvdC1INC+0YLQutGA0YvQstCw0LXRgtGB0Y8g0LjQ
+tyDQv9C40YHRjNC80LAsINGB0LrQvtC/0LjRgNGD0LnRgtC1INGB0YHRi9C70LrRgyDQsiDQsNC0
+0YDQtdGB0L3Rg9GOINGB0YLRgNC+0LrRgyDQsdGA0LDRg9C30LXRgNCwOgoKaHR0cHM6Ly9sLnNj
+LmltYXBraXQuY29tL3NjLTAwMDYyMy8xIFtodHRwczovL2wuc2MuaW1hcGtpdC5jb20vc2MtMDAw
+NjIzLzFdCgrQp9GC0L7QsdGLINGD0LfQvdCw0LLQsNGC0Ywg0L4g0L/RgNC10LzRjNC10YDQsNGF
+INGC0LXQsNGC0YDQsCDRgtC10L3QtdC5INC4INC30LDRgNCw0L3QtdC1INCy0YvQsdC40YDQsNGC
+0Ywg0YHQv9C10LrRgtCw0LrQu9C4INC00LvRjyDRgdCy0L7QtdCz0L4g0YHQu9C10LTRg9GO0YnQ
+tdCz0L4g0LLQuNC30LjRgtCwLCDQt9Cw0LPQu9GP0L3QuNGC0LUg0LIg0L3QsNGIINCx0LXRgdC/
+0LvQsNGC0L3Ri9C5INC60LDQu9C10L3QtNCw0YDRjCDQv9GA0LXQtNGB0YLQsNCy0LvQtdC90LjQ
+uSBbaHR0cHM6Ly9sLnNjLmltYXBraXQuY29tL3NjLTAwMDYyMy80XS4KCi0tKi0tKi0tLS0tLS0t
+Ki0tLS0qLS0tLS0qLS0tLS0tLS0tLSotLS0tLS0qLS0tLSotLS0KCtCS0Ysg0L/QvtC70YPRh9C4
+0LvQuCDRjdGC0L7RgiDQsNC90L7QvdGBINC60LDQuiDQv9C+0LTQv9C40YHRh9C40Log0YLQtdCw
+0YLRgNCw0LvRjNC90L7QuSDRgNCw0YHRgdGL0LvQutC4IMKr0JfQsCDQsdGD0LzQsNC20L3QvtC5
+INGI0LjRgNC80L7QucK7INC+0YIgVGVsdGF0b3IuCtCn0YLQvtCx0Ysg0L/RgNC10LTQu9C+0LbQ
+uNGC0Ywg0YLQtdC80YMg0LTQu9GPINC90L7QstC+0Lkg0L/QvtGB0YLQsNC90L7QstC60LgsINC9
+0LDQv9C40YjQuNGC0LUg0YDQtdC00LDQutGC0L7RgNGDOgphbWlyc2tpaUB6ZW5tZWl4LnNjLmlt
+YXBraXQuY29tCtCn0YLQvtCx0Ysg0LHQvtC70YzRiNC1INC90LUg0L/QvtC70YPRh9Cw0YLRjCDQ
+vdCw0YjQuCDRgtC10LDRgtGA0LDQu9GM0L3Ri9C1INCw0L3QvtC90YHRiywg0L7RgtC/0YDQsNCy
+0YzRgtC1INC/0LjRgdGM0LzQviDQvdCwINCw0LTRgNC10YE6IGRtaXRyaWkuem9yaXRza2lpQHpl
+bm1laXguc2MuaW1hcGtpdC5jb20K0JDRgNGF0LjQsiDQv9GA0L7Qs9GA0LDQvNC80L7QuiDQuCDR
+gNCw0YHQv9C40YHQsNC90LjQtSDQtNC+0YHRgtGD0L/QvdGLINC90LAg0YHRgtGA0LDQvdC40YbQ
+tSDRgtC10LDRgtGA0LAgaHR0cHM6Ly9sLnNjLmltYXBraXQuY29tL3NjLTAwMDYyMy8yCi0qLS0t
+LS0tLS0qLS0tLS0tKi0tLS0qLS0tLS0qLS0tLS0qLS0tLS0tKi0tLS0tKi0tLS0K
+--576d2559f714567466dee1323e6056d0b
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+<body style=3D"font-family: Arial, Helvetica, sans-serif; background-color:w=
+hite">
+<table border=3D0 cellpadding=3D0 cellspacing=3D0 width=3D"600px">
+<tr>
+<td bgcolor=3D"#E1FFE5" width=3D"10px"></td>
+<td width=3D"*" style=3D"border: 1px solid #ccc; padding: .6em .8em;">
+<div style=3D"padding-bottom: .6em; font-weight: bold; font-size: 12pt; colo=
+r: #333;">=D0=A2=D0=B5=D0=B0=D1=82=D1=80 Teltator =D0=BF=D1=80=D0=B8=D0=B3=
+=D0=BB=D0=B0=D1=88=D0=B0=D0=B5=D1=82 =D0=92=D0=B0=D1=81 =D0=BD=D0=B0 =D0=BD=
+=D0=BE=D0=B2=D1=8B=D0=B9 =D0=BA=D1=83=D0=BA=D0=BE=D0=BB=D1=8C=D0=BD=D1=8B=D0=
+=B9 =D1=81=D0=BF=D0=B5=D0=BA=D1=82=D0=B0=D0=BA=D0=BB=D1=8C: <a href=3D'https=
+://l.sc.imapkit.com/sc-000623/1'>=C2=AB=D0=A8=D0=BE=D1=80=D0=BE=D1=85=D0=B8=
+=C2=BB</a></div>
+<div style=3D"background-color: #F5F5F5; border: 1px solid #CCC; padding: 0.=
+8em;">
+<table cellspacing=3D0 cellpadding=3D0>
+<tr>
+<td valign=3D"top">
+<div style=3D"border: 1px solid #ccc; padding: 7px; background-color: #FFF;"=
+>
+<a href=3D"https://l.sc.imapkit.com/sc-000623/1"><img src=3D"cid:51918758455=
+18980914" style=3D"border: 1px solid #7f7f7f;"></a>
+</div>
+</td>
+<td valign=3D"top" style=3D"padding-left: 0.7em; color: #666;">
+<div style=3D"font-size: 11pt; font-weight: bold; color: #333; padding-botto=
+m: 0.1em">=C2=AB=D0=A8=D0=BE=D1=80=D0=BE=D1=85=D0=B8=C2=BB</div>
+<div id=3D"angspddwixqxh" style=3D"font-size: 10pt; color: #666666; display:=
+ inline">
+=D0=97=D0=B0=D0=BB =C2=AB=D0=9B=D0=B8=D1=81=D1=82=D0=BE=D0=BA=C2=BB =E2=80=
+=94
+</div>
+<div style=3D"display: inline; font-weight: normal; font-size: 10pt; padding=
+-bottom: 0.2em">17.10.2031<br>
+=D1=82=D0=B5=D0=B0=D1=82=D1=80: <b>Teltator</b>
+</div>
+<div style=3D"font-weight: normal; font-size: 10pt; color: #444;">
+=D0=92 =D0=B3=D0=BE=D1=80=D0=BE=D0=B4=D0=B5 =D0=B8=D0=B7 =D0=B1=D1=83=D0=BC=
+=D0=B0=D0=B3=D0=B8 =D0=BF=D1=80=D0=BE=D0=BF=D0=B0=D0=BB =D0=B2=D0=B5=D1=82=
+=D0=B5=D1=80. =D0=9F=D0=BE=D0=BA=D0=B0 =D1=84=D0=BE=D0=BD=D0=B0=D1=80=D1=89=
+=D0=B8=D0=BA =D0=BE=D0=B1=D1=85=D0=BE=D0=B4=D0=B8=D1=82 =D1=83=D0=BB=D0=B8=
+=D1=86=D1=8B, =D0=B7=D0=B0 =D0=BA=D0=B0=D0=B6=D0=B4=D0=BE=D0=B9 =D1=88=D0=B8=
+=D1=80=D0=BC=D0=BE=D0=B9 =D0=BE=D0=B6=D0=B8=D0=B2=D0=B0=D0=B5=D1=82 =D0=BD=
+=D0=BE=D0=B2=D0=B0=D1=8F =D1=82=D0=B5=D0=BD=D1=8C. =D0=9F=D1=8C=D0=B5=D1=81=
+=D0=B0 =D0=B2 =D1=82=D1=80=D1=91=D1=85 =D0=BA=D0=B0=D1=80=D1=82=D0=B8=D0=BD=
+=D0=B0=D1=85.
+</div>
+<div style=3D"border-bottom: 1px dotted #B3B3B3; margin: 0.5em 0 0.3em; padd=
+ing: 0"></div>
+<div style=3D"line-height: 1.3em;"> <a href=3D"https://l.sc.imapkit.com/sc-0=
+00623/1" style=3D"font-size: 10pt; font-weight: bold;"> =D0=9E=D1=82=D0=BA=
+=D1=80=D1=8B=D1=82=D1=8C =D0=BF=D1=80=D0=BE=D0=B3=D1=80=D0=B0=D0=BC=D0=BC=D0=
+=BA=D1=83</a>
+<br/>
+<a href=3D"https://l.sc.imapkit.com/sc-000623/3" style=3D"font-size: 10pt;">=
+=D0=9F=D0=BE=D1=81=D0=BB=D1=83=D1=88=D0=B0=D1=82=D1=8C =D1=83=D0=B2=D0=B5=D1=
+=80=D1=82=D1=8E=D1=80=D1=83</a>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div style=3D"margin: 1em 1em;">
+<div style=3D"font-weight: bold; font-size: 10pt; color: #685000;">=D0=A2=D1=
+=80=D1=83=D0=BF=D0=BF=D0=B0 Teltator:</div>
+<div style=3D"font-weight: normal; font-size: 9pt; color: #333; margin-top: =
+0.2em;">=D0=96=D0=B4=D1=91=D0=BC =D0=92=D0=B0=D1=81 =D0=B2 =D0=BD=D0=B0=D1=
+=88=D0=B5=D0=BC =D0=B1=D1=83=D0=BC=D0=B0=D0=B6=D0=BD=D0=BE=D0=BC =D0=B3=D0=
+=BE=D1=80=D0=BE=D0=B4=D0=B5!</div>
+</div>
+<div style=3D"font-weight: normal; font-size: 8pt; color: #666; margin-top: =
+1em;">
+=D0=95=D1=81=D0=BB=D0=B8 =D0=BF=D1=80=D0=BE=D0=B3=D1=80=D0=B0=D0=BC=D0=BC=D0=
+=BA=D0=B0 =D1=81=D0=BF=D0=B5=D0=BA=D1=82=D0=B0=D0=BA=D0=BB=D1=8F =D0=BD=D0=
+=B5 =D0=BE=D1=82=D0=BA=D1=80=D1=8B=D0=B2=D0=B0=D0=B5=D1=82=D1=81=D1=8F =D0=
+=B8=D0=B7 =D0=BF=D0=B8=D1=81=D1=8C=D0=BC=D0=B0, =D1=81=D0=BA=D0=BE=D0=BF=D0=
+=B8=D1=80=D1=83=D0=B9=D1=82=D0=B5 =D1=81=D1=81=D1=8B=D0=BB=D0=BA=D1=83 =D0=
+=B2 =D0=B0=D0=B4=D1=80=D0=B5=D1=81=D0=BD=D1=83=D1=8E =D1=81=D1=82=D1=80=D0=
+=BE=D0=BA=D1=83 =D0=B1=D1=80=D0=B0=D1=83=D0=B7=D0=B5=D1=80=D0=B0:<br>
+<a href=3D"https://l.sc.imapkit.com/sc-000623/1">https://l.sc.imapkit.com/sc=
+-000623/1</a>
+</div>
+<div style=3D"font-weight: normal; font-size: 8pt; color: #666; margin-top: =
+0.6em;">=D0=A7=D1=82=D0=BE=D0=B1=D1=8B =D1=83=D0=B7=D0=BD=D0=B0=D0=B2=D0=B0=
+=D1=82=D1=8C =D0=BE =D0=BF=D1=80=D0=B5=D0=BC=D1=8C=D0=B5=D1=80=D0=B0=D1=85 =
+=D1=82=D0=B5=D0=B0=D1=82=D1=80=D0=B0 =D1=82=D0=B5=D0=BD=D0=B5=D0=B9 =D0=B8 =
+=D0=B7=D0=B0=D1=80=D0=B0=D0=BD=D0=B5=D0=B5 =D0=B2=D1=8B=D0=B1=D0=B8=D1=80=D0=
+=B0=D1=82=D1=8C =D1=81=D0=BF=D0=B5=D0=BA=D1=82=D0=B0=D0=BA=D0=BB=D0=B8 =D0=
+=B4=D0=BB=D1=8F =D1=81=D0=B2=D0=BE=D0=B5=D0=B3=D0=BE =D1=81=D0=BB=D0=B5=D0=
+=B4=D1=83=D1=8E=D1=89=D0=B5=D0=B3=D0=BE =D0=B2=D0=B8=D0=B7=D0=B8=D1=82=D0=B0=
+, <a href=3D"https://l.sc.imapkit.com/sc-000623/4">=D0=B7=D0=B0=D0=B3=D0=BB=
+=D1=8F=D0=BD=D0=B8=D1=82=D0=B5 =D0=B2 =D0=BD=D0=B0=D1=88 =D0=B1=D0=B5=D1=81=
+=D0=BF=D0=BB=D0=B0=D1=82=D0=BD=D1=8B=D0=B9 =D0=BA=D0=B0=D0=BB=D0=B5=D0=BD=D0=
+=B4=D0=B0=D1=80=D1=8C =D0=BF=D1=80=D0=B5=D0=B4=D1=81=D1=82=D0=B0=D0=B2=D0=BB=
+=D0=B5=D0=BD=D0=B8=D0=B9</a>.</div>
+<div style=3D"text-align: right; padding: 6px;">
+<a href=3D"https://l.sc.imapkit.com/sc-000623/4">
+<img src=3D"cid:vlhsfaondyzri-bh.vwe" border=3D"0" />
+</a>
+</div>
+</td>
+<td bgcolor=3D"#E1FFE5" width=3D"10px"></td>
+</tr>
+</table>
+<br>
+--*--*--------*----*-----*----------*------*----*---<br>
+=D0=92=D1=8B =D0=BF=D0=BE=D0=BB=D1=83=D1=87=D0=B8=D0=BB=D0=B8 =D1=8D=D1=82=
+=D0=BE=D1=82 =D0=B0=D0=BD=D0=BE=D0=BD=D1=81 =D0=BA=D0=B0=D0=BA =D0=BF=D0=BE=
+=D0=B4=D0=BF=D0=B8=D1=81=D1=87=D0=B8=D0=BA =D1=82=D0=B5=D0=B0=D1=82=D1=80=D0=
+=B0=D0=BB=D1=8C=D0=BD=D0=BE=D0=B9 =D1=80=D0=B0=D1=81=D1=81=D1=8B=D0=BB=D0=BA=
+=D0=B8 =C2=AB=D0=97=D0=B0 =D0=B1=D1=83=D0=BC=D0=B0=D0=B6=D0=BD=D0=BE=D0=B9 =
+=D1=88=D0=B8=D1=80=D0=BC=D0=BE=D0=B9=C2=BB =D0=BE=D1=82 Teltator. <br>  =D0=
+=A7=D1=82=D0=BE=D0=B1=D1=8B =D0=BF=D1=80=D0=B5=D0=B4=D0=BB=D0=BE=D0=B6=D0=B8=
+=D1=82=D1=8C =D1=82=D0=B5=D0=BC=D1=83 =D0=B4=D0=BB=D1=8F =D0=BD=D0=BE=D0=B2=
+=D0=BE=D0=B9 =D0=BF=D0=BE=D1=81=D1=82=D0=B0=D0=BD=D0=BE=D0=B2=D0=BA=D0=B8, =
+=D0=BD=D0=B0=D0=BF=D0=B8=D1=88=D0=B8=D1=82=D0=B5 =D1=80=D0=B5=D0=B4=D0=B0=D0=
+=BA=D1=82=D0=BE=D1=80=D1=83: <br> amirskii@zenmeix.sc.imapkit.com <br>  =D0=
+=A7=D1=82=D0=BE=D0=B1=D1=8B =D0=B1=D0=BE=D0=BB=D1=8C=D1=88=D0=B5 =D0=BD=D0=
+=B5 =D0=BF=D0=BE=D0=BB=D1=83=D1=87=D0=B0=D1=82=D1=8C =D0=BD=D0=B0=D1=88=D0=
+=B8 =D1=82=D0=B5=D0=B0=D1=82=D1=80=D0=B0=D0=BB=D1=8C=D0=BD=D1=8B=D0=B5 =D0=
+=B0=D0=BD=D0=BE=D0=BD=D1=81=D1=8B, =D0=BE=D1=82=D0=BF=D1=80=D0=B0=D0=B2=D1=
+=8C=D1=82=D0=B5 =D0=BF=D0=B8=D1=81=D1=8C=D0=BC=D0=BE =D0=BD=D0=B0 =D0=B0=D0=
+=B4=D1=80=D0=B5=D1=81: dmitrii.zoritskii@zenmeix.sc.imapkit.com <br>  =D0=90=
+=D1=80=D1=85=D0=B8=D0=B2 =D0=BF=D1=80=D0=BE=D0=B3=D1=80=D0=B0=D0=BC=D0=BC=D0=
+=BE=D0=BA =D0=B8 =D1=80=D0=B0=D1=81=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=B8=D0=
+=B5 =D0=B4=D0=BE=D1=81=D1=82=D1=83=D0=BF=D0=BD=D1=8B =D0=BD=D0=B0 =D1=81=D1=
+=82=D1=80=D0=B0=D0=BD=D0=B8=D1=86=D0=B5 =D1=82=D0=B5=D0=B0=D1=82=D1=80=D0=B0=
+ https://l.sc.imapkit.com/sc-000623/2 <br> -*--------*------*----*-----*----=
+-*------*-----*----<br>
+</body><br>
+
+--576d2559f714567466dee1323e6056d0b--
+
+--87946ef7eba51a16e18bea0a407a7c102
+Content-Type: image/gif
+Content-Transfer-Encoding: base64
+Content-Disposition: inline;	filename="budget.gif"
+Content-ID: <vlhsfaondyzri-bh.vwe>
+
+R0lGODlhzgAfAPUAADwtS3QrgHkNA3oUBnoYB3ocCXskDXspD3wtEXw0FH06Fn0+GH1EGn5MHn5P
+IH5UIX9bJX9hJ4BiJ4BlKYBrLIFyLoF2MIF7MoKDNoKHOIOLOYOTPYSYP4ScQYShQ6vSS74GAwAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH/C05FVFNDQVBFMi4wAwEAAAAh+QQA
+AAAAACwAAAAAzgAfAAAI/gAFCBxIsKDBgwESKgxAoKHDhxAjGphIsaLFiwcyatzIsSOCjyBDihyJ
+QIHJkyhRLljwoaXLlzBfMphJk0GDmzhz6tzpoKfPn0CDOoBwsKjRgQuTRlx6sanTjlCjHiBJdWTK
+qydXagXAlWvMrzBt7hw7VqjZoBDSqk17tG3EpAslOp1bUardjFXzfsSKVavfBTS7CgZLmGzZs4h7
+rl28uO3ApRDhJqVL965dvXr5Xv27sqZnwYMJfyWbODHj06iLQl5NQPJCyhMtX8ZMVXNKzoA9664J
+OrTolzdLI2YMorhxEKgjKFcuQQDr5xVdK2wqOyrt2raz4t7NXXeD3l1//sMU/hO12uPoiy9nLqG9
+++cQ6UpPWB3qdezZFWzvzn/mWPBeideSaeadlt6BILin4HuQwXaRdPVNdZ9I+ZmEW279cWeYTgAK
+6BJQBYYYAYIIKjjBiSc65OBTGUFo3YQUVrhfhrttaKMD4Hn4QYjmrccciQiiKOSJK1J0F1wcwRhS
+hfpxRmN3Nhp2lmA9ecijWj4u6B6QQQ5JZGURbqQkSExe+GSNUZJGnlAQ/NbjelrGKQGXXaJYwZ11
+hanRmGTK6OSZnqWp5pogokYYllnKGaeQdCJ456N36inhmGX+CWhNgvJEaKFXnpaoogt6OWSjBz5q
+wakWWMZnSX5aeqlY/pnmtCmnna7lYwSghirqrieSmh6qwCa5aqV/vUpTrDrNWl6ti92aq668Rvuo
+r+gBiyqfxPpl7LHI4qSsYsw2C+ez7kVrLqToVkDtcdaeSlu22m7brbffDhUuouOSa+656aaL6rrG
+tYsBSfB2Ju+8DdRr770QOEtue/vy2q+/7f4LsAUYZKwxBgVjaCzCCX/LML7sPRyxxBNDWvHKpwK8
+8cZ9zfgqyAqP3PCn+p7sZcoqs+yztdS+rHEGTRZ78Lw124zzszrvzPOdP0ddccZBY5DB1Vhn4PHM
+CCfN8NK5Nu3001KXfarQG5Oa9doZAEpzvUqDDarYQj4Ntdllo6230sZAss02f13DHfdyD0NM94l2
+V4B33ns37nd6fmO9weQbcIu04F/nm/PhEyS+eNSNOx756GtTbrrpyHp9r8Mmc+755z+HvjfptGdw
++u24b6j66poz7brdsMcuO9q104778bdzoLysmPNOeOGcIw588CsPT3zxoyOv/eTKd89BB+B3oOzg
+z7d++OvUT239y9hHvv323n8f/vzhl2bzzeVvTjf66Vu7Pvvt89v7kBc/+hmQfh7wAFpGxjrf/Y5s
+/fPf/4YWQLYN8Hjxk98BD5jADnYwIAA7
+--87946ef7eba51a16e18bea0a407a7c102
+Content-Type: image/jpeg
+Content-Transfer-Encoding: base64
+Content-Disposition: inline;	filename="budget.jpg"
+Content-ID: <5191875845518980914>
+
+/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcU
+FhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSgBBwcHCggKEwoKEygaFhooKCgoKCgoKCgo
+KCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKP/AABEIAJAAYAMBEQACEQED
+EQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAE
+EQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZH
+SElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1
+tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAA
+AAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGh
+scEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlq
+c3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV
+1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APf2NfkSR0ETGrSAiY1okMiY1okM
+iY1okBCxq0hnCeM9fdpZdOtG2ovyzSA/e9VHt6/l9f0LhjIoqMcdiFdvWK7eb8+q6W13tb6jJ8tS
+isTV36Lt5/5ff6cdX3B9GFAG94a1p7KVLac7rV2wCT/qye/09fz+vzWfZLHFweIpK1RL/wACS6ev
+b7n0t42aZasRF1afxr8f+D2+707VjX56kfIETGrSGdqxr5lIwIWNaJDImNaJDImNWkBExrRIZExr
+RIZ41PK880ksp3SSMWY4xkk5NfudKlGjCNOCsopJeiP0eEI04qEdloR1oWFABQB6RYytLYW0khy7
+xKzHHUkCvyTGUo0sTUpwVkpNL0TPz7EwUK04R2Ta/EcxrFIxO1Y18ykYkTGrSAiY1okMiY1okMiY
+1aQETGtEhnlOu2R0/VJ4Nu2Pduj642Hpyevp9Qa/Y8oxqxuEhWvd2s9t1vttfdeTR99gcQsTQjUv
+r19ev+foZ9ekdgUAS2sD3NxHDEMu5wPb3+lY4ivDDUpVqmyV/wCvN9PMyrVY0YOpPZHoiIsUSRxj
+CIAqj0Ar8mnOVWbqT1bd36s/P5zdSTnLd6jWNNIR2rGvmEjAiY1okMiY1okBCxq0hkTGtEhkTGtE
+gMzWtNg1S28qb5XXlJAOUP8Ah7V6uV5lVy6r7SnqnuujX+fZ9PS6fZgsZUwlTnht1Xf+ujOJuvDm
+owZKxrMoXcTG2fwwcEn8K+/w/EmAraOTi721X6q6S9WfU0s4wtTd8r81/ldfiR22g6hPtPk+UjZ+
+aQ7cfUdf0rTEZ/gaF1z8zXRa/jt+P4l1s2wtK65rtdtfx2/E6fSdKh0yNtp8yZvvSEY49AOwr4zM
+82q5jJXXLFbL9X3f5L53+Zx2YTxjV9Irp+pcY15iRwkTGtEgO1Y18ykYkTGrSAiY1okMiY1okMiY
+1aQETGtEhkLGtEhkbGtEgIWNWkMiY1okBExrRIZExq0hnasa+ZSMCJjWiQyJjVpARMa0SGQsa0SG
+RMa0SAiY1aQyJjWiQyJjWiQETGtEhkTGrSGRMa0SA7VjXzKRgQsatIZExrRIZExrRICJjVpDImNa
+JDImNaJARMatIZCxrRIZExrRICJjWiQyJjVpAdqxr5lIxImNaJDImNWkBExrRIZCxrRIZGxrRICF
+jVpDImNaJARMa0SGRMatIZExrRICJjWiQztWNfMJGBExrRIZCxrRIZExrRICJjVpDImNaJDImNaJ
+ARMa0SGRMatIZExrRICFjWiQyJjVpAdqxr5lIxImNaJARMatIZExrRIZExrRICJjVpDIWNaJDImN
+aJARMa0SGRMatICJjWiQyJjWiQztWNfMJGBExrRIZCxrRIZGxrRICFjVpDImNaJARMa0SGRMatIZ
+ExrRICJjWiQyCRwo5rRI2o0J1naJAZCewqz045dC2rdzuGNfMpHgkTGtEgImNWkMiY1okMiY1okB
+ExrRIZExq0hiw28txny1yAcEngCr2OLF5hQwmlWWvbr/AF62LI0lio3TAH0C5p89jxp8SRUvcp3X
+m7fo/wAxkmjNtOyYFuwK4FUqndDhxLFy9+nZeTv+i/Mxr2xurclpozsz94cj/wCt+NbxnGWx9tle
+bYHFRVPDz97s9He3nvtra9vQp1oeydyxr5pI+RImNaJDImNaJARMatIZCxrRIZExrRIC1Y2gmBkl
+zs6AdM1R4GcZrLDP2NH4ur7eXr69PXTUAAAAAAHQCg+PlJyblJ3bFoEFACMoZSrAFSMEHoaCoTlC
+SlF2a2ZzmuaYIQ1zbgCLPzp/d9x7e3+R00ql/dZ+i8NcQSxTWDxLvPo+9uj80uvXrrvtsa8RI3I2
+NaJAQsatIZExrRICJjWiQxIkMsqxr1Y/lVowxWIjhqMqsun9L72bqqFUKvAAwKD85nOVSTnLd6i0
+EBQAUAFADZEWSNkcZVgQR6g0J21NKVWVGpGrB2cWmvVFVjXnpH6URMa0SGRMa0SAiY1okMiY1aQy
+xpQDXZJ6qpI/lVPY8PiCco4VJdWk/wAX+aNikfFBQAUAFABQAUAUGNcSR+nETGrSGQsa0SGRMa0S
+AiY1okMsaVJtvQMZ3Aj6d/6U5LQ8bPqXPhHK/wALT/T9TcqD4cKACgAoAKACgDMY1yJH6eRMa0SA
+iY1okMiY1aQyJjWiQEYco6spwynIPvWiRM4RqRcJbPQ6W1nW4hWRCOeo9D6VhJWdj85xeFnharpT
+6bea7/16E1I5goAKACgCW1ga4nWNAeep9B61th6Eq9RQj/w3mXTg5y5UYjGuFI/TCJjWiQyJjVpD
+ImNaJAQsa0SGRMatIDf8Grb3Fxc20zFJnUNGcjHGcj36g/ga7MPhqeIvCbs+n9f1seFnuF9tTjPt
+f8f+GNi5tZrZsSoQOzDkH8a4a+Fq4d++vn0Pjp0pU/iRBXOZhQBPbWs1y2IkJHdjwB+NdFDC1cQ/
+cXz6GkKUqnwo37CyS0U4O6Q9WIxx6V9Jg8FDCrTVvqejRoqkvM//2Q==
+--87946ef7eba51a16e18bea0a407a7c102--

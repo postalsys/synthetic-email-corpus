@@ -1,0 +1,73 @@
+X-GM-THRID: 2354955226630209801
+X-Gmail-Labels: Postkast,Avatud,ralniro sevmust
+Delivered-To: samuel.standen@veldoon.example
+Received: by 10.76.9.101 with SMTP id p5ixv473630tou;        Fri, 11 Jan
+ 2013 15:33:08 -0700 (PDT)
+Received: by 61.67.309.08 with SMTP id ws8sj72318201uxq.69.2230629468051;
+ Fri, 11 Jan 2013 15:33:06 -0700 (PDT)
+Return-Path: <postmaster@ulliora.example>
+Received: from pelloora.example (kelsero.example. [198.51.100.15])
+ by ostrlinix.example with ESMTP id
+ d19pd21015749lwn.263.3165.81.09.66.45.37;        Fri, 11 Jan 2013 15:33:06
+ -0700 (PDT)
+Received-SPF: pass (ixadonix.sc.imapkit.com: domain of
+ postmaster@ulliora.example designates 198.51.100.15 as permitted sender)
+ client-ip=198.51.100.15;
+Authentication-Results: ostrlinix.example; spf=pass
+ (ixadonix.sc.imapkit.com: domain of postmaster@ulliora.example designates
+ 198.51.100.15 as permitted sender)
+ varmero.example=postmaster@ulliora.example
+Received: from mailteam (m515-865.484.internal [192.0.2.236])	by
+ pelloora.example (Postfix) with ESMTP id a0c8a9e62a	for
+ <samuel.standen@veldoon.example>; Sat, 12 Jan 2013 06:33:04 +0800 (CST)
+Content-Transfer-Encoding: 7bit
+Date: Sat, 12 Jan 2013 06:33:04 +0800 (CST)
+From: postmaster@ulliora.example
+To: samuel.standen@veldoon.example
+Message-ID:
+ <5389178361.888290.4297138005577.MtbkGvqw.zooxtzr@kelgadal.example>
+In-Reply-To:
+ <719759599.500644.9531415645304.FnaeOsan.rffeirg@kelgadal.example>
+References:
+ <719759599.500644.9531415645304.FnaeOsan.rffeirg@kelgadal.example>
+Subject: =?UTF-8?B?5oqV6YCS5aSx6LSl?=
+MIME-Version: 1.0
+Content-Type: multipart/mixed;
+ 	boundary="----=_Jkwl_537370_8828157861.0647654600205"
+
+------=_Jkwl_537370_8828157861.0647654600205
+Content-Type: text/html;charset=GBK
+Content-Transfer-Encoding: quoted-printable
+
+<table style=3D"width:621px" align=3D"center" cellspacing=3D"0" border=3D"0=
+">
+=09<tr>
+=09=09<td background=3D"https://img.sc.imapkit.com/v1/sc-003263/1.jpg" styl=
+e=3D"height:74px"></td>
+=09</tr>
+=09<tr>
+=09=09<td background=3D"https://img.sc.imapkit.com/v1/sc-003263/2.jpg" styl=
+e=3D"height:74px;padding:30px 30px 30px 60px;font-size:14px;line-height:2">
+=09=09=09<h1 style=3D"font-size:14px;font-weight:bold">=C4=FA=BA=C3=A3=ACsa=
+muel.standen@veldoon.example</h1>
+=09=09=09<p style=3D"text-indent:2em"><h3><font color=3D"red">=BA=DC=B1=A7=
+=C7=B8=A3=AC=C4=FA=B5=C4=D3=CA=BC=FE=CE=B4=C4=DC=CB=CD=B4=EF=A1=A3</h3></fo=
+nt></p>
+=09=09=09
+=09=09=09
+=09=09=09<div style=3D"margin-top:20px">=CD=CB=D0=C5=D4=AD=D2=F2=A3=BA=CA=
+=D5=BC=FE=D3=CA=CF=E4=A3=A8/@ulliora.example=A3=A9=B5=C4=B4=E6=B4=A2=BF=D5=
+=BC=E4=D2=D1=C2=FA=A3=AC=D4=DD=CA=B1=CE=DE=B7=A8=BD=D3=CA=D5=D0=C2=D3=CA=BC=
+=FE=A1=A3=C7=EB=C9=D4=BA=F3=D6=D8=B7=A2=A1=A3</div>
+
+=09=09=09
+=09=09=09<div style=3D"margin-top:20px;text-align:right;padding-right:10px"=
+>Ulliora</div>
+=09=09</td>
+=09</tr>
+=09<tr>
+=09=09<td background=3D"https://img.sc.imapkit.com/v1/sc-003263/3.jpg" styl=
+e=3D"height:40px"></td>
+=09</tr>
+</table>
+------=_Jkwl_537370_8828157861.0647654600205--

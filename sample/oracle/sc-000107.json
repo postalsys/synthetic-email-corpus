@@ -1,0 +1,65 @@
+{
+ "corpusId": "sc-000107",
+ "expected": {
+  "subject": "Braquitor: Pilvelaada kutse",
+  "from": [
+   {
+    "name": "Braquitor",
+    "address": "chloe@braquitor.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "chloe@braquitor.example"
+   }
+  ],
+  "date": "2006-03-16T09:32:43.000Z",
+  "messageId": "<6dfffc2ac0e025f2e9bce64be7bb4a72@ixalitor.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": null,
+  "htmlSha256": "0203360405d3baa639ebb213a40ead440b8cb7cb30b234aceeb07b4f5f0c3740",
+  "attachments": [
+   {
+    "filename": "overview_3457.pdf",
+    "contentType": "application/octet-stream",
+    "size": 1502,
+    "sha256": "d1c9ab2eb1ad892e38051e2e9a39cb7a46d9a7ea74264a51b0d25d5b45769167"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 378,
+    "sha256": "9711f7515595637e3023038069e37611cf54bb8a5262b5f2a601a5e934b8f130",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/octet-stream",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "overview_3457.pdf",
+    "contentId": null,
+    "size": 1502,
+    "sha256": "d1c9ab2eb1ad892e38051e2e9a39cb7a46d9a7ea74264a51b0d25d5b45769167"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

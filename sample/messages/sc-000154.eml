@@ -1,0 +1,44 @@
+X-GM-THRID: 5270581826638832642
+X-Gmail-Received: c9c5b9c91ec373199cd5d4487fd46bd45993f5b3
+Delivered-To: samuel.standen@veldoon.example
+Received: by 98.58.045.14 with SMTP id a44vi30789kzw;        Fri, 14 Jul
+ 2006 02:05:09 -0700 (PDT)
+Received: by 14.22.653.2 with SMTP id l7oq6410562mmw;        Fri, 14 Jul
+ 2006 02:05:08 -0700 (PDT)
+Return-Path: <info@sevloia.sc.imapkit.com>
+Received: from kelnimo.example (kelnimo.example [203.0.113.120])        by
+ kavrator.example with ESMTP id q9dj2087100uro.9877.593.52.292.28.02;
+ Fri, 14 Jul 2006 02:05:08 -0700 (PDT)
+Received-SPF: neutral (teltator.sc.imapkit.com: 203.0.113.120 is neither
+ permitted nor denied by best guess record for domain of
+ info@sevloia.sc.imapkit.com)
+Received: from internal by kelnimo.example;	for
+ <samuel.standen@veldoon.example>; Fri, 14 Jul 2006 12:05:07 +0300
+Date: Fri, 14 Jul 2006 12:05:07 +0300
+Message-Id: <541741482518.w8H0d8cU346217@brariix.example>
+From: info@sevloia.sc.imapkit.com
+To: samuel.standen@veldoon.example
+Subject: =?UTF-8?Q?Keraamikat=C3=B6=C3=B6toa_broneering?=
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="--xzto474497237535395840592"
+X-Scanned-By: TNVXOqdxgs 2.52 on 775.5.2.679
+Received-SPF: Pass (client IP white listed); receiver=ostrkomo.example;
+ client-ip=192.0.2.188; envelope-from=<info@sevloia.sc.imapkit.com>
+Received-SPF: Pass (client IP white listed); receiver=ostrkomo.example;
+ client-ip=192.0.2.188; helo=
+
+This is a multi-part message in MIME format.
+----xzto474497237535395840592
+Content-Type: text/plain; charset="ISO8859-1"
+Content-Transfer-Encoding: binary
+
+Teie koht Sevloia töötoas on kinnitatud
+
+Töötuba : Savikausi vormimine
+Algus : 16. mai kell 14.00
+Asukoht : Pärlikoja savituba
+Lisamärkus: 
+Kestus : kaks tundi
+ 
+
+----xzto474497237535395840592--

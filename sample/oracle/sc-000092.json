@@ -1,0 +1,54 @@
+{
+ "corpusId": "sc-000092",
+ "expected": {
+  "subject": "Braquitori savitöötoa kinnitus",
+  "from": [
+   {
+    "name": "Kalle Tõnvere",
+    "address": "info@braquitor.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "info@braquitor.example"
+   }
+  ],
+  "date": "2006-04-15T19:09:21.000Z",
+  "messageId": "<107fb67ff8c1e3da53133fac546661c1@ixalitor.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": null,
+  "htmlSha256": "62e191ab04976af35756c97c5e0a15c29e537cacaf014657e3ad03af05ad5016",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1875,
+    "sha256": "84057e5d65559656ab6e994a7bbf206cf2117ab3f53c3069421281f5da86f5ac",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "postalMime": [
+   "textSha256"
+  ],
+  "python": [
+   "textSha256"
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "corpusId": "sc-000119",
+ "expected": {
+  "subject": "***SPAM*** [Sortaex] Meet the Pocket Parade sticker pack!",
+  "from": [
+   {
+    "name": "Sortaex",
+    "address": "samuel_fairmore@sortaex.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-01-04T15:42:52.000Z",
+  "messageId": "<9195322283.786958.84513.tarhqwbmnu@sevtaia.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "18214e898f8f236481140c4cb58543d2199f8aae53292ea648a57d0875e052aa",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 494,
+    "sha256": "722221cc15ca804112c339f679f1c1d198acc4b05c31317e6a4a74ff55ce143b"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "8bit",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 1016,
+    "sha256": "dcbfc67c47896c909d0293ae6370710d56330aa9ea240de4dd9ef58f95a21149",
+    "body": true
+   },
+   {
+    "path": "1.m",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 494,
+    "sha256": "722221cc15ca804112c339f679f1c1d198acc4b05c31317e6a4a74ff55ce143b"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "mailparser": [
+   "attachmentCount"
+  ],
+  "postalMime": [
+   "attachmentCount",
+   "textSha256"
+  ],
+  "python": [
+   "textSha256"
+  ]
+ }
+}

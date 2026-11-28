@@ -1,0 +1,126 @@
+X-GM-THRID: 8253383555603033659
+X-Gmail-Received: c206c9aebfbebdb712dfd184a3a5a35f31865b77
+Delivered-To: samuel.standen@veldoon.example
+Received: by 70.67.595.8 with SMTP id e5hz92512upn;        Thu, 23 Feb 2006
+ 09:09:01 -0800 (PST)
+Received: by 70.28.753.28 with SMTP id a86ih388225awg;        Thu, 23 Feb
+ 2006 09:09:01 -0800 (PST)
+Return-Path: <anu.lepmets80@ulkoora.sc.imapkit.com>
+Received: from lumlidal.example (lumlidal.example [203.0.113.112])
+ by kavrator.example with ESMTP id j38xt1022268zzt.5189.040.55.210.28.80;
+ Thu, 23 Feb 2006 09:09:01 -0800 (PST)
+Received-SPF: pass (teltator.sc.imapkit.com: best guess record for domain
+ of anu.lepmets80@ulkoora.sc.imapkit.com designates 203.0.113.112 as
+ permitted sender)
+Received: (qmail 72466 invoked by uid 1010); 23 Feb 2006 17:08:59 -0000
+Received: from 198.51.100.194 by lumlidal.example (envelope-from
+ <anu.lepmets80@ulkoora.sc.imapkit.com>, uid 89) with qmail-scanner-1.24
+ (clamdscan: 0.80/550. spamassassin: 3.0.0.   Clear:RC:1(198.51.100.194):.
+ Processed in 0.199556 secs); 23 Feb 2006 17:08:59 -0000
+Received: from unknown (HELO cthzptica887) (198.51.100.194)  by
+ lumlidal.example with (RC4-MD5 encrypted) SMTP; 23 Feb 2006 17:08:59 -0000
+Message-ID: <04x471i02081$h00134z6$9759b6g7@tamlion.example>
+From: =?iso-8859-1?Q?Anu_Lepmets?= <anu.lepmets80@ulkoora.sc.imapkit.com>
+To: <samuel.standen@veldoon.example>
+Subject: =?UTF-8?Q?T=C3=B6=C3=B6tuba?=
+Date: Thu, 23 Feb 2006 19:08:59 +0200
+MIME-Version: 1.0
+Content-Type:
+ multipart/signed;	boundary="----=_RrpuKhry_896_901R_86Y44404.92R2M6O7";	protocol="application/x-pkcs7-signature";	micalg=SHA1
+X-Priority: 3
+X-MSMail-Priority: Normal
+X-Mailer: Microsoft Outlook Express 9.69.8520.7285
+X-MimeOLE: Produced By Microsoft MimeOLE V6.00.2900.2180
+
+This is a multi-part message in MIME format.
+
+------=_RrpuKhry_896_901R_86Y44404.92R2M6O7
+Content-Type:
+ multipart/alternative;	boundary="----=_KzerEvlj_767_78J1_78T55442.41S9B1D8"
+
+
+------=_KzerEvlj_767_78J1_78T55442.41S9B1D8
+Content-Type: text/plain;	charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+Tere, Samuel!
+
+Ootame Sind k=F6itekunsti t=F6=F6tuppa neljap=E4eval, 12. m=E4rtsil kel=
+l 16.00 (Paberikoja saal, teine korrus).
+
+Heade soovidega,
+
+Anu Lepmets
+T=F6=F6tubade korraldaja
+Ulkoora Loomestuudio
+Halmets +372 5550 6724
+------=_KzerEvlj_767_78J1_78T55442.41S9B1D8
+Content-Type: text/html;	charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML><HEAD>
+<META http-equiv=3DContent-Type content=3D"text/html; pcirori=3Dmdh-655=
+6-5">
+<META content=3D"LFCISH 4.10.3537.5983" name=3DGENERATOR>
+<STYLE></STYLE>
+</HEAD>
+<BODY bgColor=3D#ffffff>
+<DIV><FONT face=3DArial size=3D2>
+<DIV><FONT face=3DArial size=3D2>Tere, Samuel!</FONT></DIV>
+<DIV><FONT face=3DArial size=3D2></FONT>&nbsp;</DIV>
+<DIV>Ootame Sind k=F6itekunsti t=F6=F6tuppa neljap=E4eval, 12. m=E4rtsi=
+l kell 16.00 (Paberikoja saal, teine korrus).</DIV>
+<DIV><BR>Heade soovidega,<BR><BR>Anu Lepmets<BR>T=F6=F6tubade korraldaj=
+a<BR>Ulkoora Loomestuudio <BR>Halmets +372 5550 6724</DIV></FONT></DIV>=
+</BODY></HTML>
+
+------=_KzerEvlj_767_78J1_78T55442.41S9B1D8--
+
+------=_RrpuKhry_896_901R_86Y44404.92R2M6O7
+Content-Type: application/x-pkcs7-signature;	name="contract-4542.p7s"
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment;	filename="contract-4542.p7s"
+
+MIIIxAYJKoZIhvcNAQcCoIIItTCCCLECAQExCzAJBgUrDgMCGgUAMAsGCSqGSIb3DQEHAaCCBrYw
+ggOMMIICdKADAgECAggJJvpUMs/ZMTANBgkqhkiG9w0BAQsFADBEMSEwHwYDVQQDExhTeW50aGV0
+aWMgQ29ycHVzIFRlc3QgQ0ExHzAdBgNVBAoTFlN5bnRoZXRpYyBFbWFpbCBDb3JwdXMwIBcNMDAw
+MTAxMDAwMDAwWhgPMjA5OTAxMDEwMDAwMDBaMGQxLTArBgNVBAMTJGFudS5sZXBtZXRzODBAdWxr
+b29yYS5zYy5pbWFwa2l0LmNvbTEzMDEGCSqGSIb3DQEJARMkYW51LmxlcG1ldHM4MEB1bGtvb3Jh
+LnNjLmltYXBraXQuY29tMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwA77JgKIM57D
+JvRlent5oVh+mxHUeqoj2SbYdLLMBImpPU9k9fdx3HsChRr+rDA3L870CZR9Pawck5MM1oE45ktj
+gpXNi+3o6a3fVPtVZmglvaY2X/ravqYwCeJJrh1XG0SgKi1yZWj8uLTySIYtZHg5e1WWcaE6jqH2
+XRroHGQNTrOEbPob03qfRfuk9J7WijdKlBbvZ2aw4Kv6JQzImO60MRfn2+cbjZjNtj1lYUaEZ3AN
+jbJ9D5iWCjO+LHmTY79rkOtNT96Jl1IwPYIPsGIVdH9/976HSklDzk++wAxYU7KqPww6mvLyCh80
+qzgsVHU1lfyrUiF09RX60KYBxQIDAQABo2AwXjAJBgNVHRMEAjAAMAsGA1UdDwQEAwIFoDAvBgNV
+HREEKDAmgSRhbnUubGVwbWV0czgwQHVsa29vcmEuc2MuaW1hcGtpdC5jb20wEwYDVR0lBAwwCgYI
+KwYBBQUHAwQwDQYJKoZIhvcNAQELBQADggEBAEyQV80lPpDRGKabEuIOt6t8NMPSdH67lVweBivX
+Kmx22cvdhfBxBwF2MgLp/vBKTsbRDz6zocTAAGQW8FNwtrw5APU9C64MPsrkW2myiNwLDrN7WJb+
+0uYzJBpMmSgLHj889U7vEPo88adbCwCmQnixBQ6+mwupKy1hKsbBScrhLIXcbbkXLYBRmIlJjliY
+Ynua3dSXnO7/hNR4PkQr8gJ/swXJA6gjQexCByp2gwjRw9s+v/Or4g8SwIcjMCH2rNxfUM2cKkgJ
+2NLHAyXdQ2DMk5qROX51D7svvPquckj9CC5od1Kcr0LvdR3c/0r5omxNquBx0eaJBIPF5IaMrlow
+ggMiMIICCqADAgECAgEBMA0GCSqGSIb3DQEBCwUAMEQxITAfBgNVBAMTGFN5bnRoZXRpYyBDb3Jw
+dXMgVGVzdCBDQTEfMB0GA1UEChMWU3ludGhldGljIEVtYWlsIENvcnB1czAgFw0wMDAxMDEwMDAw
+MDBaGA8yMDk5MDEwMTAwMDAwMFowRDEhMB8GA1UEAxMYU3ludGhldGljIENvcnB1cyBUZXN0IENB
+MR8wHQYDVQQKExZTeW50aGV0aWMgRW1haWwgQ29ycHVzMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8A
+MIIBCgKCAQEA4xikxz6nibcfEjacgcudn8ijuZJWEYPJVlm2kFsA/305cfFUAtIIstAXd0Qy/yWU
+lc9wqyAlowfP43iUElZy1JyRwN72rqlmDNdWuJFjm4ncI+iVVcjk9lgkjIIazGZk4GEzdEfqMNUW
+tzuPiQ5803i74Qna1fsI+jCmUG94w95Ut3f1pPKYvSUgfNMgbBCNPGJijGSQg62Mkf3S+11oHuFq
+4feEFQRlaSHC+MUqb8e4CreHayBwPQfQO8KbajK/jNE+xtZjDsTJR7fcCqoGVj4ZSA0DhdKUoRRL
+P7wm+D3Mv1zLoXpOvxcVj9pgnWjK3zKEoxY4ryv7nNxX/EoYtwIDAQABox0wGzAMBgNVHRMEBTAD
+AQH/MAsGA1UdDwQEAwIChDANBgkqhkiG9w0BAQsFAAOCAQEA25xyd+Sl3DSudcZglGKVq9y5oPiI
+Q3efd+/ximBDjfHLW2+SU6LsCM/x2FfYy9J6U4zxj7u47dnA5Mw0haSa1x+jkSMFBJXwYjXGiOu2
+4uDhrwAav2FSw4CpKsm3soMdVR/opnJrjLZxHiLfV5HmrQzp9mIEBswpG230Qm2Wgp1ZSsxQhHRx
+DbO7Ntj9JA0lax/AXAYBIjCDV/3Fa/quSTsS3Ajn/FTVapjgowLGu2qUEqU8VMqOQZmSZk0gfUR3
+YLIo6U/drafV/i/uxFltnjC/PTzUfAjuLIeZ0gOowTsNDxiIns8Oph8r8kKDLleEw9vy5z2YPiTp
+/t8v6tcEozGCAdYwggHSAgEBMFAwRDEhMB8GA1UEAxMYU3ludGhldGljIENvcnB1cyBUZXN0IENB
+MR8wHQYDVQQKExZTeW50aGV0aWMgRW1haWwgQ29ycHVzAggJJvpUMs/ZMTAJBgUrDgMCGgUAoF0w
+GAYJKoZIhvcNAQkDMQsGCSqGSIb3DQEHATAjBgkqhkiG9w0BCQQxFgQUuf3iEtAG7y4zDU0Hm4/7
+sT7kDkMwHAYJKoZIhvcNAQkFMQ8XDTIwMDEwMTAwMDAwMFowDQYJKoZIhvcNAQEBBQAEggEAPzCl
+0tK4GjEDyV6ZcucidibgpDLmdenwKr8gFU5aCAzOETKWIVxicRnjPQkiVnrwBBi82JNphNs2Rs7o
+fRGEws1Q3YufY3TKRvUeUZ6mt50jbdqTjaqEZieuRrn7iM5Mr7tq/1l1k8LZ6x7GLBzXSEVrn+iX
+ISq7T5YR+8HR9WSwEuE6z3ri3NjXWF+eoMrbdD7GBQWk72GYTILMiVqEnn5chpvfCN/AgaYmrrfz
+NWasU3LWDyGKLVTRbpAfheYYpwHjpqaVswsm3D4PCinJUGqIRS0b/wGNmxnrLR2+iYo/CO2IG1em
+ucmqj0xK4/hSRZ3dfnPP5kv1bCs0ydwePw==
+
+------=_RrpuKhry_896_901R_86Y44404.92R2M6O7--

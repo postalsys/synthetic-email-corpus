@@ -1,0 +1,65 @@
+{
+ "corpusId": "sc-000313",
+ "expected": {
+  "subject": "Lumtavia alert: paper lantern preview",
+  "from": [
+   {
+    "name": "Lumtavia",
+    "address": "support@lumtavia.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [
+   {
+    "name": "",
+    "address": "laura.wickden24@lumtavia.example"
+   }
+  ],
+  "replyTo": [],
+  "date": "2007-06-05T07:16:50.000Z",
+  "messageId": "<0102097905.574779.13609.dsykqrnfhq@sevtaia.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "60f3c9378d1941c1452fd5967f11efae10b5a88b4c7dc787787947f8a92901e0",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "photo.txt",
+    "contentType": "text/plain",
+    "size": 6000,
+    "sha256": "c2f954d5dc463c92a2f133196cd4784bd348f0c8151bc4ef1237a1ca5abc161c"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1336,
+    "sha256": "3120cab80a63e87a143afa09738def08d8e863046b9b2c5bc477ffa905639f8a",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "photo.txt",
+    "contentId": null,
+    "size": 6000,
+    "sha256": "c2f954d5dc463c92a2f133196cd4784bd348f0c8151bc4ef1237a1ca5abc161c"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

@@ -1,0 +1,74 @@
+{
+ "corpusId": "sc-000031",
+ "expected": {
+  "subject": "Uudiseid meie väikesest nukuteatrist",
+  "from": [
+   {
+    "name": "Mihkel Kõrmäe",
+    "address": "mihkel.kormae97@jorseia.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   },
+   {
+    "name": "Tiiu Tõnsepp",
+    "address": "ttonsepp@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Siim Kõraru",
+    "address": "siim.koraru@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "Margus Kuumaa",
+    "address": "margus@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Tiiu Lepmets",
+    "address": "tiiulepmets@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Tiiu Palste",
+    "address": "tiiu_palste@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Kalle Palvere",
+    "address": "kalle.palvere@mardolen.example"
+   },
+   {
+    "name": "Priit Haloja",
+    "address": "priit@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Priit Kaloja",
+    "address": "priit_kaloja@ostrloora.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-03-24T13:25:03.000Z",
+  "messageId": "<19212601764483.87E3637Y27@sevkoro.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "e02ca18dad7f9161d83d6995df894d15ec8dc99da852dff319d03394fe086c0e",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 3521,
+    "sha256": "ba1f8b2127e8c32136da8608035643d06180328434c9fb357e25c5e08ebe012f",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

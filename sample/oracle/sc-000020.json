@@ -1,0 +1,200 @@
+{
+ "corpusId": "sc-000020",
+ "expected": {
+  "subject": "ZENDODAL CRAFT CLUB - PAPER GARDEN KIT",
+  "from": [
+   {
+    "name": "Ruth Gledwick",
+    "address": "ruth@zendodal.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "olivia@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "laura.lindridge85@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "tbradfield@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   },
+   {
+    "name": "",
+    "address": "samuelwickden@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "oliver@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "rachelwickden@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "ruth_fairshaw@ulkoora.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "rachel@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "grace.quenfield24@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "ruth.kellmore21@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "samuel.quenmore@norvadal.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "qtjne.kllqiye.450@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "george.wickwick24@ralseon.example"
+   },
+   {
+    "name": "",
+    "address": "lucy.elmford@lumlidal.example"
+   },
+   {
+    "name": "",
+    "address": "pstanmore@lumquist.example"
+   },
+   {
+    "name": "",
+    "address": "grace@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "rachel.hartford@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "bcjjezjb491@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "henry.stanwick87@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "chloestanford@telniro.example"
+   },
+   {
+    "name": "",
+    "address": "chloe@varseora.example"
+   },
+   {
+    "name": "",
+    "address": "grace_quenwell@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "skellshaw@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "lucy_ashwick@delliora.example"
+   },
+   {
+    "name": "",
+    "address": "afairwick@jorvavia.example"
+   },
+   {
+    "name": "",
+    "address": "laura_wickmore@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "samuelbradley@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "rachelgledshaw@ulralen.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "adam_pellfield@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "lucy.fairden23@ixagaia.example"
+   },
+   {
+    "name": "",
+    "address": "laura_hartwick@zenraix.example"
+   },
+   {
+    "name": "",
+    "address": "emma.thornley37@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "chloemormore@kelravia.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "james.elmden94@jorlost.example"
+   },
+   {
+    "name": "",
+    "address": "ocorridge@fentaex.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-04-16T11:50:02.000Z",
+  "messageId": "<56449033601335.95304.pibcu@ralquiro.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "86033badaace93eeaf1d50c42b1606da13c6c4c077608d339a3aa6714fcb896c",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "scan.doc",
+    "contentType": "application/msword",
+    "size": 53248,
+    "sha256": "ed6cb787a8e00dfb4bb93094cf0593c16be8d29b13740920abe3fef5147b8af8"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": "<>",
+    "size": 358,
+    "sha256": "ce80e3a524e182c734864a333a4d830fd94d71e8aacb863929e3756dfa9c9b66",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/msword",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "scan.doc",
+    "contentId": null,
+    "size": 53248,
+    "sha256": "ed6cb787a8e00dfb4bb93094cf0593c16be8d29b13740920abe3fef5147b8af8"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

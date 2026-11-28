@@ -1,0 +1,54 @@
+{
+ "corpusId": "sc-000559",
+ "expected": {
+  "subject": "БУМАЖНЫЙ ТЕАТР VELTAIA: ОТ ПЕРВОГО ЭСКИЗА ДО ПРЕМЬЕРЫ",
+  "from": [
+   {
+    "name": "БЗ#У\u0003cЩяjЧ<\u001bоЪ§и",
+    "address": "elenasokolitskii@veltaia.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "irinakedov@veltaia.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "aleksei_gladanov@kavliora.example"
+   }
+  ],
+  "date": "2008-03-19T07:53:48.000Z",
+  "messageId": "<79874924634084.7J14345I8949@braquiia.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": null,
+  "htmlSha256": "a64d785efebeab71fdeb001968b1a421bf7abe6dcb0643be7f9e0ac5ec9ef9dd",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/html",
+    "charset": "windows-1251",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 9411,
+    "sha256": "e029bc35dabef17376a7187e0b60ac9a3cdbc86d330837237fe81aaa77367b7d",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "postalMime": [
+   "textSha256"
+  ],
+  "python": [
+   "textSha256"
+  ]
+ }
+}

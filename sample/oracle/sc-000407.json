@@ -1,0 +1,59 @@
+{
+ "corpusId": "sc-000407",
+ "expected": {
+  "subject": "Three tips for your herb shelf",
+  "from": [
+   {
+    "name": "Tamkoix",
+    "address": "service@tamkoix.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "service@tamkoix.example"
+   }
+  ],
+  "date": "2007-07-05T08:58:34.000Z",
+  "messageId": "<0622318.4843157372911.SbsbBkpn.vktbbu@fenrima.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "ab911aa432d7b39758e5c1dea560c770790e79489f6266ea843bc497001c4ec4",
+  "htmlSha256": "ccc6b1cfadc4da28b7ece562aa4c0a6c347e4b30bfbc926993a6c6ad48e74743",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1287,
+    "sha256": "48d2c3a650f7f81fb870571bd230a665eb7b3f282ba0377b038edbf8032a1c86",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 8118,
+    "sha256": "8a4b2ae4dde6bf0796a0bae97ffbde69f356251519e97fd76c576bfb21153674",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

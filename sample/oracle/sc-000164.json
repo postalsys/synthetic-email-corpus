@@ -1,0 +1,54 @@
+{
+ "corpusId": "sc-000164",
+ "expected": {
+  "subject": "Ralsero: töötoa saal on muutunud!",
+  "from": [
+   {
+    "name": "",
+    "address": "ostanmore@ralsero.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-06-18T15:30:31.000Z",
+  "messageId": "<15959994.9881240166463.JqhwZlon.xvkujz@ralsero.sc.imapkit.com>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "fb5ac8af88aeed590d98c10e2ed5f24a42779a60c018e830e573641c15f43f44",
+  "htmlSha256": "0d2445a03e24da2df6e2c5f30335b0c3ae306dad4f5a5eb2a9836917f6ffd91d",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 195,
+    "sha256": "b4a21d7f415e8d4de08ff7cf05d392f164477578d9f0844b11d40728c5544118",
+    "body": true
+   },
+   {
+    "path": "0.1.0",
+    "contentType": "text/html",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 771,
+    "sha256": "685d0a4673cd662b1c846bb94767d24b8d1d5411344c7fc0cacc4d93ac423db2",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

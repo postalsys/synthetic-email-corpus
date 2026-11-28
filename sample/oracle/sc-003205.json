@@ -1,0 +1,60 @@
+{
+ "corpusId": "sc-003205",
+ "expected": {
+  "subject": "Kleeps",
+  "from": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Olivia Pellwick",
+    "address": "olivia.pellwick65@jorloro.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2012-11-30T20:31:15.000Z",
+  "messageId": "<4ebDC2De-5d6C-8756-575f-99bb1Cd18bba@teltator.sc.imapkit.com>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "e035fb5a7b8d4811cf23b47a13dbc14d6173c8e3c02e4f1fcc165504ef263bbc",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "offer-3388.pdf",
+    "contentType": "application/pdf",
+    "size": 11129,
+    "sha256": "cce2c73ee67fc784d514375e91e4c1f895afe4073d4e12882a6052f512e6111a"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 22,
+    "sha256": "cb901f1d53052ef4e67449b9a2ab707f6d00e19964fe9f3fd8cba20844d722db",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/pdf",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "inline",
+    "filename": "offer-3388.pdf",
+    "contentId": null,
+    "size": 11129,
+    "sha256": "cce2c73ee67fc784d514375e91e4c1f895afe4073d4e12882a6052f512e6111a"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

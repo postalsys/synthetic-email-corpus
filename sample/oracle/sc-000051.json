@@ -1,0 +1,82 @@
+{
+ "corpusId": "sc-000051",
+ "expected": {
+  "subject": "Teltatori kleepsud",
+  "from": [
+   {
+    "name": "Toomas Tõnsalu",
+    "address": "toomas.tonsalu@teltator.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "Toomas Tõnsalu",
+    "address": "toomas.tonsalu@teltator.sc.imapkit.com"
+   }
+  ],
+  "date": "2005-10-03T10:18:26.000Z",
+  "messageId": "<b340ae60ddbf36e6adfc7cf14a@sevvama.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "4446e20fbfb5f2811daf212fa6d66ec9befcaa129558649661b74a9b115ca479",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "contract.rtf",
+    "contentType": "application/rtf",
+    "size": 8692,
+    "sha256": "86f6918ea9f1d3d26a5f35c1533232a5a945a6fc29b7d687873bd1f38152d820"
+   },
+   {
+    "filename": "scan.doc",
+    "contentType": "application/msword",
+    "size": 25600,
+    "sha256": "a84e08240de97455137bf53939a2648129ff2d95b76f47d819fffd9573b67427"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 21,
+    "sha256": "7151951927d637a3c50e1b7a01e08353643acfe59bc6fca87f00563f5c6a3345",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/rtf",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "contract.rtf",
+    "contentId": null,
+    "size": 8692,
+    "sha256": "86f6918ea9f1d3d26a5f35c1533232a5a945a6fc29b7d687873bd1f38152d820"
+   },
+   {
+    "path": "2",
+    "contentType": "application/msword",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "scan.doc",
+    "contentId": null,
+    "size": 25600,
+    "sha256": "a84e08240de97455137bf53939a2648129ff2d95b76f47d819fffd9573b67427"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

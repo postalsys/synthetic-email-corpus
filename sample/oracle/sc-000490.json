@@ -1,0 +1,46 @@
+{
+ "corpusId": "sc-000490",
+ "expected": {
+  "subject": "Sel pühapäeval – sügisene käsitöölaat!",
+  "from": [
+   {
+    "name": "",
+    "address": "info@ulkoora.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "mkalmae@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2008-02-12T10:35:47.000Z",
+  "messageId": "<10752631568333.J00741219I9@calmudal.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "352811b067ef8fab6a0a6df04db482c1468722137135f4d83e38f5417ea48b54",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 2016,
+    "sha256": "b299b99fe7fec219792576a5978c07b1f4c5cafeab85daa520d8e7281437fa58",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "python": [
+   "textSha256"
+  ]
+ }
+}

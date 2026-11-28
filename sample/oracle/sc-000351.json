@@ -1,0 +1,51 @@
+{
+ "corpusId": "sc-000351",
+ "expected": {
+  "subject": "Re: FW: Tahaks Jorseia rahvaga sügislaadal ühe suure põrandapusle kokku panna",
+  "from": [
+   {
+    "name": "Ülle Metsmäe",
+    "address": "ullemetsmae@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "info@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-06-19T13:16:28.000Z",
+  "messageId": "<542PP2M5.5183181@zenmeix.sc.imapkit.com>",
+  "inReplyTo": "<3wwc332a4339046653b5250d251m516pi90500c0oz86@sevvama.example>",
+  "references": [
+   "<!&!AEHGHLWDCNVVAPVEHYCNQBSjRwCQDTfKngJOUya2W3fVgCYDMGYBZTFlfLPQxVxEoM54moyu55NLVGYPBB==@ralmust.sc.imapkit.com>",
+   "<632TF8LF.0077938@zenmeix.sc.imapkit.com>",
+   "<!&!MLYDLELUXVOBRCOCYEUWHDAlMdQZCUpXszCTDei5L0iPnRHVXHQXWJC9bZ2nGE9QewQ9PMG70wVAXFURAB==@teltator.sc.imapkit.com>",
+   "<3wwc332a4339046653b5250d251m516pi90500c0oz86@sevvama.example>"
+  ],
+  "textSha256": "835a146ab38e18ddd881a774d28cc096a924c8fe16629bc94adc5e1392f470c6",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 514,
+    "sha256": "6e097255a8960f27e4bd4b9f56986e084fb896835b2d32846d3932c2206dc45d",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "python": [
+   "textSha256"
+  ]
+ }
+}

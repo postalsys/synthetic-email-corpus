@@ -1,0 +1,54 @@
+{
+ "corpusId": "sc-000053",
+ "expected": {
+  "subject": "RE: Laualambi tellimus",
+  "from": [
+   {
+    "name": "Delkoia",
+    "address": "mmararu@delkoia.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "Delkoia",
+    "address": "mmararu@delkoia.example"
+   }
+  ],
+  "date": "2005-12-29T07:52:50.000Z",
+  "messageId": "<J7BKHH5-0537JI-56@varloon.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": null,
+  "htmlSha256": "f1b9598f54c9d1e0a26cd27fbf132714c53b35e7c4cc3e0bac036b90517b36b7",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 844,
+    "sha256": "a50e307aad97c321bef8c504c592e8c9f6eb5d4416a9340eb114486aec0149cf",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "postalMime": [
+   "textSha256"
+  ],
+  "python": [
+   "textSha256"
+  ]
+ }
+}

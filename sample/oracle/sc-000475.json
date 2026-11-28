@@ -1,0 +1,70 @@
+{
+ "corpusId": "sc-000475",
+ "expected": {
+  "subject": "Tamlisti uudised",
+  "from": [
+   {
+    "name": "",
+    "address": "urmas.tonoja37@tamlist.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "info@ralmenix.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-10-16T12:48:14.000Z",
+  "messageId": "<47074b4d63dff4d78195b2c362168eaf@ralrion.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": null,
+  "htmlSha256": "4ab7866322d3599dbd705b830ad3676d0072564f63665b595b5a4f41faec8357",
+  "attachments": [
+   {
+    "filename": "eelarve.png",
+    "contentType": "image/png",
+    "size": 1716,
+    "sha256": "1b782d91e9252361feeffd8faea0c1aa94b5b876dcc203b286c3cb833a539a2c"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 8031,
+    "sha256": "1588b3241935611b09c5316ddc14de747934f5531438ac8955f01ddaa4dda86b",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "image/png",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "inline",
+    "filename": "eelarve.png",
+    "contentId": "<0bc3db19bb9210845dee9f5d54122168>",
+    "size": 1716,
+    "sha256": "1b782d91e9252361feeffd8faea0c1aa94b5b876dcc203b286c3cb833a539a2c"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "mailparser": [
+   "attachmentCount"
+  ],
+  "postalMime": [
+   "htmlSha256"
+  ],
+  "python": [
+   "htmlSha256"
+  ]
+ }
+}

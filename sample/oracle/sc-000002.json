@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000002",
+ "expected": {
+  "subject": "paberivoltimine",
+  "from": [
+   {
+    "name": "Thomas Corfield",
+    "address": "thomascorfield@zentator.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-04-22T19:52:54.000Z",
+  "messageId": "<3699.81.588.09.931.4996992991.qaqridvr@zentator.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "22c98eb1969a36f4eacf232afa400986da0ceb8db737d47a5d0c9648623b1d75",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 94,
+    "sha256": "871ad7ad38bf9c1e576c110dc657ce78b7fb3a28a8aea432f0f3f5324c330fcf",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

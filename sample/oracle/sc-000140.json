@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000140",
+ "expected": {
+  "subject": "Ralsero's glow-in-the-dark cloud stickers are here",
+  "from": [
+   {
+    "name": "Oliver Stanmore",
+    "address": "ostanmore@ralsero.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-03-28T15:34:35.000Z",
+  "messageId": "<545P8X7N.7731179@ralsero.sc.imapkit.com>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "cbe4995c8239da5e355f7d94d65e7cd43da854d34184e11511fa0b92613d6c3c",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 36,
+    "sha256": "cbe4995c8239da5e355f7d94d65e7cd43da854d34184e11511fa0b92613d6c3c",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

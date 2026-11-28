@@ -1,0 +1,54 @@
+{
+ "corpusId": "sc-000115",
+ "expected": {
+  "subject": "Keraamikaringi broneering",
+  "from": [
+   {
+    "name": "Priit Varmaa",
+    "address": "info@sorliora.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-02-14T15:52:27.000Z",
+  "messageId": "<31237529031402.599J60140S@jortadal.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "7c9a33c379d2a1774e5950e310c5d4fc52a0e9ff3a060ed048f21bf537cc1d89",
+  "htmlSha256": "673dce5d305c433c0b85bbf23e803ca1bc99f27b24c0462280abc762eba06c80",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 182,
+    "sha256": "75fb7c49369ceeb4f467080bd7a2ba4efe4086fb86b8057763a42a968e87cc14",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 2277,
+    "sha256": "eb28cf13270e721e63cb85b35d5442ac0631f8db56df161a243116ec3dfb54d7",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

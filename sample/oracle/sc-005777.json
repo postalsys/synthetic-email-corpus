@@ -1,0 +1,45 @@
+{
+ "corpusId": "sc-005777",
+ "expected": {
+  "subject": "Ulralen Delivery Report (Returned)",
+  "from": [
+   {
+    "name": "George Fairshaw",
+    "address": "mailer-daemon@ulralen.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2016-12-26T12:11:07.000Z",
+  "messageId": "<93cadb8ea7d650ce7613d81352f9@ixadonix.sc.imapkit.com>",
+  "inReplyTo": "<766b70e1-93Ed-f802-8e48-7aEa93e193Bf@teltator.sc.imapkit.com>",
+  "references": [
+   "<c44e456b-4bce-fd46-f7c9-681a618810da@jorloro.sc.imapkit.com>",
+   "<766b70e1-93Ed-f802-8e48-7aEa93e193Bf@teltator.sc.imapkit.com>"
+  ],
+  "textSha256": "9d750965057df774a904387a1995e5990c1d9b4e3d99dafce7d17bd8b018d1fe",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 3253,
+    "sha256": "4241df15abfef8cb10eeae156544da7a4f3b657658d8804c6bac01f301a214c0",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

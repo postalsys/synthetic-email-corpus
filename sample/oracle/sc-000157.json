@@ -1,0 +1,72 @@
+{
+ "corpusId": "sc-000157",
+ "expected": {
+  "subject": "Morden at Teltator: the Cloudberry Kite",
+  "from": [
+   {
+    "name": "",
+    "address": "toomas.tonsalu@teltator.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-09-16T17:58:41.000Z",
+  "messageId": "<f7ff97b9c756c966af6555eaaf@teltator.sc.imapkit.com>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "b52a0048101c1a809e6cb8e80d1b5dbd76edc8220d875b4d613888b66e9800f9",
+  "htmlSha256": "7b995240a2472809249c9a01340ef687754a2a53f27f259c24c650778bab2fde",
+  "attachments": [
+   {
+    "filename": "scan-7726.mp3",
+    "contentType": "audio/mpeg",
+    "size": 49058,
+    "sha256": "19b19012fb8db1bb343e78fdbd49eb5c400ff951fd6a9659196b45a0d18d5523"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 179,
+    "sha256": "b52a0048101c1a809e6cb8e80d1b5dbd76edc8220d875b4d613888b66e9800f9",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 195,
+    "sha256": "7b995240a2472809249c9a01340ef687754a2a53f27f259c24c650778bab2fde",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "audio/mpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "scan-7726.mp3",
+    "contentId": null,
+    "size": 49058,
+    "sha256": "19b19012fb8db1bb343e78fdbd49eb5c400ff951fd6a9659196b45a0d18d5523"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

@@ -1,0 +1,82 @@
+{
+ "corpusId": "sc-000043",
+ "expected": {
+  "subject": "Stanshaw",
+  "from": [
+   {
+    "name": "",
+    "address": "samuel.morden@tamdoro.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "samuel.morden@tamdoro.example"
+   }
+  ],
+  "date": "2005-05-21T10:15:13.000Z",
+  "messageId": "<KhJx8bo5rvBF.cwG2vStk@kavdonix.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "a536aad5a36109e17432261b95d06477d769fc5d8130aafe333326c5252e0920",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "Plan-4253 overview.jpg",
+    "contentType": "image/jpeg",
+    "size": 5426,
+    "sha256": "21cd273e46a6305c93d509024cc058cd085f1269e5daa1ab38b59e430af2c03d"
+   },
+   {
+    "filename": "Slides-6172 summary.jpg",
+    "contentType": "image/jpeg",
+    "size": 5175,
+    "sha256": "7fb026e8fc2bd472ad6815b11d1b8e11e9160ba5a48d676739f3db72113b48e7"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 18,
+    "sha256": "a536aad5a36109e17432261b95d06477d769fc5d8130aafe333326c5252e0920",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "Plan-4253 overview.jpg",
+    "contentId": null,
+    "size": 5426,
+    "sha256": "21cd273e46a6305c93d509024cc058cd085f1269e5daa1ab38b59e430af2c03d"
+   },
+   {
+    "path": "2",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "Slides-6172 summary.jpg",
+    "contentId": null,
+    "size": 5175,
+    "sha256": "7fb026e8fc2bd472ad6815b11d1b8e11e9160ba5a48d676739f3db72113b48e7"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

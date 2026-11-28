@@ -1,0 +1,129 @@
+X-GM-THRID: 0820364472408863165
+Delivered-To: samuel.standen@veldoon.example
+Received: by 10.86.31.1 with SMTP id g8qv55936qwr;        Sun, 05 Oct 2008
+ 09:36:24 -0700 (PDT)
+Received: by 99.092.488.88 with SMTP id n41af5461898qil.299.3593196216874;
+ Sun, 05 Oct 2008 09:36:22 -0700 (PDT)
+Return-Path:
+ <zxedieme-atauinlbywd5ykwmotaphh5tfwsszu0s=jujgdq.zmxitga=tenrg.nim@zenmeix.sc.imapkit.com>
+Received: from sorniix.example (sorniix.example [198.51.100.193])        by
+ ostrlinix.example with ESMTP id 7mt86923210ifk.4.5081.685.50.475.942.35;
+ Sun, 05 Oct 2008 09:36:22 -0700 (PDT)
+Received-SPF: pass (ixadonix.sc.imapkit.com: domain of
+ zxedieme-atauinlbywd5ykwmotaphh5tfwsszu0s=jujgdq.zmxitga=tenrg.nim@zenmeix.sc.imapkit.com
+ designates 198.51.100.193 as permitted sender) client-ip=198.51.100.193;
+Authentication-Results: ostrlinix.example; spf=pass
+ (ixadonix.sc.imapkit.com: domain of
+ zxedieme-atauinlbywd5ykwmotaphh5tfwsszu0s=jujgdq.zmxitga=tenrg.nim@zenmeix.sc.imapkit.com
+ designates 198.51.100.193 as permitted sender)
+ gygr.spnc=npturqvq-qjvzspbwlce9zkzvmmevtr2bmdmudg2p=thqfxz.wxbpoms=mcnkn.iuy@zenmeix.sc.imapkit.com;
+ dkim=pass (test mode) header.i=@zenmeix.sc.imapkit.com
+Received: by sorniix.example with SMTP id 0ac047665lid.00        for
+ <samuel.standen@veldoon.example>; Sun, 05 Oct 2008 09:36:20 -0700 (PDT)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=ralmust.sc.imapkit.com; h=List-Unsubscribe: List-Help: List-Post:
+ List-Id: Sender: Reply-To: Content-Transfer-Encoding: Content-Type:
+ Mime-Version: Date: Subject: To: From: Message-ID; q=dns/txt; s=sc1;
+ t=1223224573; bh=kvkndamkDLFXXEiGLZ2ENHvvaiTOgMAg+JSA8J0+Phk=;
+ b=nYGwr2E+VcbUvHwQL3EyH52b4nYRhjohtEFjJzPr1/ylJ1AUXa+fJp77lCiXNxDEFXZT/McC+
+ Ba8YdYRXx9QLL/tcNPMHdYHXh9Y12W6zgRF2ucygZidYWfIVDeU664eExO6F6OHcDN3BJDV4Y6D
+ zNGtx/sSZiqvHIIzaodTziuS03N+3FSJHQWli9uF+ZRlr6AZL/5eOEokKdpDAapJjRW6k+9sBSr
+ GzKIfImepu5PfHOCApI+nlkpk0LUEjpKifAp0m++VMx7cmVVIZ0tIbOmAFoB0KVSvVMsc0O4kAi
+ EJZO8GVmNjQtD2pwzN4eI8chVLFYZwtyIcffZWmhuamQ==
+DomainKey-Signature: a=rsa-sha1; c=nofws; d=ralmust.sc.imapkit.com; s=sc1; b=LBNUSWVEKYLPCTMZPZKSUHYYPUVWNOQQ;
+Received: by 10.817.66.13 with SMTP id y11py889739eiy.95.6665370450680;
+ Sun, 05 Oct 2008 09:36:20 -0700 (PDT)
+Received: by 81.035.07.35 with SMTP id p89hx2izn.8;	Sun, 05 Oct 2008
+ 09:36:19 -0700 (PDT)
+X-Sender: rrpbk.idfvhcy@ralmust.sc.imapkit.com
+X-Apparently-To: mvarkivi@zenmeix.sc.imapkit.com
+Received: by 10.100.4.1 with SMTP id 8cj1422448zhs.11.7185210880709; Sun,
+ 05 Oct 2008 09:36:19 -0700 (PDT)
+Return-Path: <kalle.kalmets@ralmust.sc.imapkit.com>
+Received: from sevgalen.example (sevgalen.example [198.51.100.2]) by
+ ostrlinix.example with ESMTP id 8gq42305161mau.2.9442.441.24.287.031.33;
+ Sun, 05 Oct 2008 09:36:19 -0700 (PDT)
+Received-SPF: neutral (ixadonix.sc.imapkit.com: 198.51.100.2 is neither
+ permitted nor denied by best guess record for domain of
+ kalle.kalmets@ralmust.sc.imapkit.com) client-ip=198.51.100.2;
+Authentication-Results: ostrlinix.example; spf=neutral
+ (ixadonix.sc.imapkit.com: 198.51.100.2 is neither permitted nor denied by
+ best guess record for domain of kalle.kalmets@ralmust.sc.imapkit.com)
+ varmero.example=evali@ralmust.sc.imapkit.com
+Received: from localhost (localhost [127.0.0.1]) by markoro.example
+ (Postfix) with ESMTP id fb3e9a1924d for <mvarkivi@zenmeix.sc.imapkit.com>;
+ Sun, 05 Oct 2008 19:36:18 +0300 (EEST)
+X-Virus-Scanned: Gdavhr qzbenem-rxj dj ulmuvia.example
+Received: from sevgalen.example ([127.0.0.1]) by localhost (markoro.example
+ [127.0.0.1]) (amavisd-new, port 64249) with ESMTP id 7AkxrhQRetit for
+ <mvarkivi@zenmeix.sc.imapkit.com>; Sun, 05 Oct 2008 19:36:16 +0300 (EEST)
+Received: from jortadal.example (Rgtsibnnt9 [192.0.2.113]) by
+ markoro.example (Postfix) with ESMTP id 39958f964d9 for
+ <mvarkivi@zenmeix.sc.imapkit.com>; Sun, 05 Oct 2008 19:36:16 +0300 (EEST)
+Received: from evalylapakas (203.0.113.168.hvg.ulmuvia.example
+ [192.0.2.107]) by jortadal.example (Postfix) with SMTP id f30159A0d7c for
+ <mvarkivi@zenmeix.sc.imapkit.com>; Sun, 05 Oct 2008 19:36:16 +0300 (EEST)
+Message-ID: <392954p8772s$2f4b8z54$4549p4y6@velloon.example>
+From: "Ralmust" <kalle.kalmets@ralmust.sc.imapkit.com>
+To: <mvarkivi@zenmeix.sc.imapkit.com>
+Subject: =?UTF-8?Q?=5Bsavikoda=5D_Fw=3A_laup=C3=A4evase_t=C3=B6=C3=B6toa_savikausi?=
+ =?UTF-8?Q?d?=
+Date: Sun, 05 Oct 2008 19:36:13 +0300
+Mime-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+X-Priority: 3
+X-MSMail-Priority: Normal
+X-Mailer: Microsoft Outlook Express 8.50.3244.9384
+X-MimeOLE: Produced By Microsoft MimeOLE V6.00.2900.3350
+Reply-To: mvarkivi@zenmeix.sc.imapkit.com
+Sender: mvarkivi@zenmeix.sc.imapkit.com
+Precedence: bulk
+X-Google-Loop: ckixbe
+Mailing-List: list fotjeert@zenmeix.sc.imapkit.com;	oxrzqze
+ rvv62+qkirq@zenmeix.sc.imapkit.com
+List-Id: <qff06.zenmeix.sc.imapkit.com>
+List-Post: <mailto:mvarkivi@zenmeix.sc.imapkit.com>
+List-Help: <mailto:jfs42+qzoo@zenmeix.sc.imapkit.com>
+List-Unsubscribe:
+ <https://u.sc.imapkit.com/sc-000837/xkgg87xriigtolcx>,	<mailto:owt66+peikmotbkaf@zenmeix.sc.imapkit.com>
+X-BeenThere-Env: fotjeert@zenmeix.sc.imapkit.com
+X-BeenThere: mvarkivi@zenmeix.sc.imapkit.com
+
+
+
+----- Edastatud kiri -----=20
+Saatja: "Ralmust" <triin@jorquiex.sc.imapkit.com>
+Saaja: "Saviring" <piret_laavere@jorquiex.sc.imapkit.com>
+Saadetud: reede, 16. mai 2025 14:30
+Teema: Re: laup=C3=A4evase t=C3=B6=C3=B6toa savikausid
+
+
+> Tervist!
+>
+> Saviring kirjutas:
+>
+>> Millise riiuli peale v=C3=B5iks laup=C3=A4eval valminud savikausid kuiva=
+ma=20
+>> t=C3=B5sta?
+>
+> Pange need akna k=C3=B5rvale puitriiulile, seal on kaks vaba tasandit.
+>
+> =C3=9Clemine: kausid
+> Alumine: alustassid
+>
+>
+> Ralmust
+>=20
+
+
+--~--~---------~--~----~------------~-------~--~----~
+Kellford kiri j=C3=B5udis sinuni, kuna kuulud Ralmusti postiloendisse "Savi=
+koja laup=C3=A4evad".
+ K=C3=B5igile ringi liikmetele kirjutamiseks saada kiri aadressile mvarkivi=
+@zenmeix.sc.imapkit.com
+ Kui soovid loendist lahkuda, kirjuta aadressile owt66+peikmotbkaf@zenmeix.=
+sc.imapkit.com
+ Loendi muid seadeid saad vaadata meie ringi lehel https://l.sc.imapkit.com=
+/sc-000837/1
+-~----------~----~----~----~------~----~------~--~---

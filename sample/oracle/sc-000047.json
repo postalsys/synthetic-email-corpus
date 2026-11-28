@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000047",
+ "expected": {
+  "subject": "RE: Pilveaed",
+  "from": [
+   {
+    "name": "Priit Halaru",
+    "address": "priit.halaru83@sevkoro.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-07-08T01:37:33.000Z",
+  "messageId": "<telmuvia.example@sevkoro.example>",
+  "inReplyTo": "<a01b6dfdbcc55982f88d7c2102@sevvama.example>",
+  "references": [],
+  "textSha256": "ecbea2be236dc60e4a7a5385064c20f1f5a86966cf00795106ea018c47115f1f",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1243,
+    "sha256": "3480dc6c459667bd33eaa4b846223d15c4cbd39ccbd49001db71c14ae44106c3",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

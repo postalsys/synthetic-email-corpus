@@ -1,0 +1,59 @@
+{
+ "corpusId": "sc-000677",
+ "expected": {
+  "subject": "Paberilaternate päev ? 17.10!",
+  "from": [
+   {
+    "name": "Triin Saaoja",
+    "address": "triin@ulriora.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "info@jormuix.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "triin@ulriora.example"
+   }
+  ],
+  "date": "2007-12-20T07:59:57.000Z",
+  "messageId": "<oq8m5a.ms04ii@jorliora.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "514682e65d642fb737d3ca169b9c1a313ee8aaa43fef2cbe4b2c441ba86665f3",
+  "htmlSha256": "f68cc4d7dedd4a7ba4719915549562420ce545b4f73eb36df110235c256b78d3",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 2496,
+    "sha256": "903ce6aaa084fc9e8631a3a9a6d852353ad5ed397b72daa41b6475abbec2e785",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 14038,
+    "sha256": "337398f791635f5d81ab9f54901534b673c841f325fec013502c7d8c4a2657f3",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

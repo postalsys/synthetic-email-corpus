@@ -1,0 +1,59 @@
+{
+ "corpusId": "sc-000920",
+ "expected": {
+  "subject": "Kutse meisterdama: 15.06",
+  "from": [
+   {
+    "name": "Liis Märmäe",
+    "address": "liis_marmae@norvadal.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "kalle@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "helen.metslill@norvadal.sc.imapkit.com"
+   }
+  ],
+  "date": "2008-08-06T12:41:08.000Z",
+  "messageId": "<z4vjzq.3y6wsy@jorliora.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "5e2be77e17e26960de8aa0d7a9653020640e1f70dcc2b3cb666ad7cfa10c608f",
+  "htmlSha256": "3d1a82cee710918a6fbf46159c78fdb1d60268618dc10cbf4f0cd046204c566d",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1700,
+    "sha256": "78a873ea0c347c6ab81d23a17bcb8ab5a9701ff915dc02bea3ec6c28c4eb9678",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "UTF-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 5784,
+    "sha256": "840ad80a5da2f69875d6e08db9a6bb920fdd7ef53cd8333c3f00eb6564886384",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

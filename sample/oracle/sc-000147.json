@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000147",
+ "expected": {
+  "subject": "Sormeora Paper Parade: A Preview of the Moonberry Fair",
+  "from": [
+   {
+    "name": "Sormeora",
+    "address": "oliver.ashden@sormeora.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-07-29T16:51:11.000Z",
+  "messageId": "<96i49a08j55d8e$607o40v5$535428qy@norradal.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "ae7ee3b242e33deb95b9572810582a663040566fd1adfb58c7759cf2b06818b9",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1253,
+    "sha256": "1445e699c76c2e716e9415ff912bb2464d14f339607e07f07fdba1995e724bd0",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

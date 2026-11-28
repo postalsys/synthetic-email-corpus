@@ -1,0 +1,59 @@
+{
+ "corpusId": "sc-001027",
+ "expected": {
+  "subject": "Sevquiix – Tiiu Tõnoja kutsub sind liituma aiaringiga „Aknalaua rohenurk“",
+  "from": [
+   {
+    "name": "Tiiu Tõnoja",
+    "address": "4804289692526919876@sevquiix.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Andres Varmäe",
+    "address": "noreply-orkut@ixadonix.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "Helen Metsaru",
+    "address": "helen.metsaru49@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "date": "2009-03-31T22:59:09.000Z",
+  "messageId": "<6904680928.2.5545002208131967536.2.26634126242293133799@sevquiix.sc.imapkit.com>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "1ccd98571cd3189b825d3d251800e4fcb9adde7fede7ab13a05f692f88759938",
+  "htmlSha256": "0545ebaf91d3b9d20a0201fcef9b163871c6f5d9cb48822a14f62c08726c584e",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "windows-1252",
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1025,
+    "sha256": "478755a1139b0fc60a9c71e3a6e17e3e4ec614ef132c09b995de328842cac182",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "UTF-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 3320,
+    "sha256": "d67b6e60fdfcce595a9893a430de36950ced5aa6f50e660bbf9192e7add25a8a",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

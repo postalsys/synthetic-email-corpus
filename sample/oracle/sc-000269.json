@@ -1,0 +1,54 @@
+{
+ "corpusId": "sc-000269",
+ "expected": {
+  "subject": "Small Cap Watch: Closing Alert",
+  "from": [
+   {
+    "name": "Emma Gledwick",
+    "address": "emma.gledwick@tamquiro.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "kati_vararu@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-02-08T10:09:37.000Z",
+  "messageId": "<08s1052z$2c566pw4$2k217hph@brakomo.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "dbb343ad472df8c92624a213b18e73a2e929869023a0425933c5d840b8ccd9c3",
+  "htmlSha256": "acfc4dec169d4c46b9d5cf1028b3e9af000acbfc43dbf6eb2a91e0a2dd074406",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "windows-1250",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1823,
+    "sha256": "612cfd3c422d5b57e482e7f2aca635845a1ff3c366deaf2ebd3381cf8e9ce4a2",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "windows-1250",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 8744,
+    "sha256": "197708a28ca8db5167ba05c1de47f2272520108f2e231dbf61d82548ab7d5022",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

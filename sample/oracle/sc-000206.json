@@ -1,0 +1,65 @@
+{
+ "corpusId": "sc-000206",
+ "expected": {
+  "subject": "Fwd: RE: paberitöö komplekt",
+  "from": [
+   {
+    "name": "Anu Põlvere",
+    "address": "apolvere@ralmust.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-10-10T08:20:46.000Z",
+  "messageId": "<58216855316582.3848X38DS@lumtama.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "eeea748e0cb1422cb115a7288209163159f6d0dee95d3f351e394b0f58e4c168",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 2632,
+    "sha256": "a9dbca665f00dd94a3b9d2ef9b5cdc5cc82314838d2334fe89b5fbea223592b6"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 34,
+    "sha256": "112dbcc60c0219bbb48932c688b138bc839d32cead114cc7eda96718dacdc583",
+    "body": true
+   },
+   {
+    "path": "1.m",
+    "contentType": "text/plain",
+    "charset": "iso-8859-15",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 2632,
+    "sha256": "a9dbca665f00dd94a3b9d2ef9b5cdc5cc82314838d2334fe89b5fbea223592b6"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "postalMime": [
+   "attachmentCount",
+   "textSha256"
+  ]
+ }
+}

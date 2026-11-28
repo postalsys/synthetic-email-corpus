@@ -1,0 +1,56 @@
+X-GM-THRID: 0403564389323615525
+X-Gmail-Labels: Saadetud
+Received: by 10.86.9.5 with HTTP; Sun, 18 May 2008 13:08:54 -0700 (PDT)
+Message-ID: <4l81504x3387017921b6788ketuh1t79on2ccihk85ev@sevvama.example>
+Date: Sun, 18 May 2008 23:08:54 +0300
+From: "Samuel Standen" <samuel.standen@veldoon.example>
+To: kalle@ralmust.sc.imapkit.com
+Subject: Re: card layout
+In-Reply-To: <9e66689p2952398545n1022dr32oo7039931r604758m@sevvama.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=ISO-8859-1
+Content-Transfer-Encoding: 7bit
+Content-Disposition: inline
+References: <8v71837n5340635219r51m7g36uht0r6gcfw3762196j@sevvama.example>	
+ <9e66689p2952398545n1022dr32oo7039931r604758m@sevvama.example>
+Delivered-To: samuel.standen@veldoon.example
+
+To make a sheet of seed cards, open the Veldoon layout window and pick
+Morden Sheet. ??????? up the four fields on the left as follows:
+- Paper: plain
+- Columns: two
+- Rows: four
+- Border: thin
+
+Click on Preview. You'll see eight empty boxes but there won't be
+any space marked out for the notes yet.
+
+Go back to the layout window and click inside the first box. Then pick
+Add Sample Text from the little card menu.
+
+Replace the sample lines in the box with the headings you want to print:
+
+Seed variety
+Sowing date
+Bed number
+Field notes
+
+Select the box and click Repeat Across Sheet. When the preview comes
+up again, check the bottom row too - sometimes the last line gets cut
+off.
+
+If you want to leave a bit more room for writing, go back into the
+layout window and select all four headings. Find the Line Gap field and
+change it to Wide.
+
+To keep the layout for next time, choose Save Sheet and give it a
+name you'll recognize.
+
+
+2011/4/9 Samuel Standen <samuel.standen@veldoon.example>:
+> https://l.sc.imapkit.com/sc-000785/1
+>
+> 2011/4/9 Samuel Standen <samuel.standen@veldoon.example>:
+>> veldoon seed cards
+>>
+>

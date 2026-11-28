@@ -1,0 +1,87 @@
+X-GM-THRID: 4018202058016572736
+X-Gmail-Labels: Postkast,Avatud,ralniro sevmust
+Delivered-To: samuel.standen@veldoon.example
+Received: by 89.36.050.703 with SMTP id vt39ofh45672qbt;        Fri, 22 Aug
+ 2014 02:17:12 -0700 (PDT)
+X-Received: by 85.10.385.485 with SMTP id d8ds82010113wqc.49.2896287907464;
+ Fri, 22 Aug 2014 02:17:12 -0700 (PDT)
+Return-Path: <emmapellshaw@telliro.example>
+Received: from telliro.example (telliro.example. [203.0.113.112])        by
+ ostrlinix.example with ESMTPS id g50gx4662132zxv.62.5645.089.92.204.0.02
+ for <samuel.standen@veldoon.example>        (version=TLSv1.2
+ oyibqp=CCDNC-OTC-WLD136-ULC-GRB521 ktfv=065/874);        Fri, 22 Aug 2014
+ 02:17:12 -0700 (PDT)
+Received-SPF: pass (ixadonix.sc.imapkit.com: domain of
+ emmapellshaw@telliro.example designates 203.0.113.112 as permitted sender)
+ client-ip=203.0.113.112;
+Authentication-Results: ostrlinix.example;       spf=pass
+ (ixadonix.sc.imapkit.com: domain of emmapellshaw@telliro.example
+ designates 203.0.113.112 as permitted sender)
+ varmero.example=organico@telliro.example
+Received: from organico by telliro.example with local (Exim
+ 4.82)	(envelope-from <emmapellshaw@telliro.example>)	id
+ 3TXmkV-5572zS-9A	for samuel.standen@veldoon.example; Fri, 22 Aug 2014
+ 04:17:11 -0500
+To: samuel.standen@veldoon.example
+Subject: Delivery Delayed
+X-PHP-Script:
+ tamkoma.example/ce-tjurpvv/ickvdhz/ivt-oc-bgf-afk-znpu/erhodmr.rsr qsv
+ 078.0.260.610
+From: mailer-daemon@norvadal.sc.imapkit.com
+Reply-To: mailer-daemon@norvadal.sc.imapkit.com
+Content-Type: multipart/mixed;
+ boundary="CGT-bcxpc-0n03knfh19er9052059qo837sntl3002"
+Message-Id: <Q5FLcqR-0954uO-1E@telliro.example>
+Date: Fri, 22 Aug 2014 04:17:11 -0500
+X-AntiAbuse: Qypb adiryo iyw agowb se qslrc lpval, yenaou vayvlae al tlpb
+ cci lpval skeedo
+X-AntiAbuse: Fiqbqhy Rlxyglps - telliro.example
+X-AntiAbuse: Natubjtz Xeqfzi - teltator.sc.imapkit.com
+X-AntiAbuse: Tvaqpcmnwx/Kvbagr WSF/VUG - [84845 101] / [47 12]
+X-AntiAbuse: Epiixd Zyznbed Xeqfzi - telliro.example
+X-BWhitelist: no
+X-Source-IP: 
+X-Exim-ID: 6WBeaU-5338fQ-6G
+X-Source: /rbb/qlg19/ayl/tzc-hyf
+X-Source-Args: /rbb/qlg19/ayl/tzc-hyf
+ /zltt6/arjxinxf/ymcsid_ccfj/tamkoma.example/ce-tjurpvv/ickvdhz/ivt-oc-bgf-afk-znpu/erhodmr.rsr
+X-Source-Dir:
+ norralen.example:/ymcsid_ccfj/tamkoma.example/ce-tjurpvv/ickvdhz/ivt-oc-bgf-afk-znpu
+X-Source-Sender: 
+X-Source-Auth: arjxinxf
+X-Email-Count: 194
+X-Source-Cap: d4GzIW7wK829y6MqGR8uD947M0W7m5KoMKD8Adikr8IdHYRagh5qh83=
+
+--CGT-bcxpc-0n03knfh19er9052059qo837sntl3002 
+Content-Type: multipart/alternative;
+ boundary="DPS-rww-3i61jtdh36gf4299313qt046hzgy6762"
+
+--DPS-rww-3i61jtdh36gf4299313qt046hzgy6762 
+Content-Type: text/html; charset="iso-8859-1"
+Content-Transfer-Encoding: 7bit
+
+&gt;&gt;&gt; The receiving server is temporarily unavailable
+--DPS-rww-3i61jtdh36gf4299313qt046hzgy6762--
+
+--CGT-bcxpc-0n03knfh19er9052059qo837sntl3002 
+Content-Type: application/octet-stream; name="slides_9950.zip"
+Content-Transfer-Encoding: base64 
+Content-Disposition: attachment
+
+UEsDBAoAAAAIAIecel2celwumQAAAPQBAAAKAAAAcmVhZG1lLnR4dNVPQRKCQAz7Sh7g8AzPHvxA
+hQA7LF3cFpHfuy4znj148dLOJGmSypDJDsqnw5yLneAjkRYq7ivNQ1KDaFdhDzNjUKJPuQLGNhVu
+GcXY4BJZNjIfgVvl+zCsmYeBsQzRHW3Kme3hfGOxIs45dLI3uI6iE/a0fhJm0oMOiGKOjZzeIkLc
+pR1Lc1vnWfKOGMytXnwlkr/6+7exL1BLAwQKAAAAAACHnHpdAAAAAAAAAAAAAAAABQAAAGRhdGEv
+UEsDBAoAAAAIAIecel0BGplHjwEAAOYCAAAPAAAAZGF0YS92YWx1ZXMuY3N2VZJBb9wgFITvSPwH
+/4AH4gHGcKzSdPfQqFFTqWeyJrEVjCXW22j/fbHXzsr30cy8b17fQvJDAD+MlzRB66dACcIh+1Oo
+/vanj2lMoIzmxoAUUjMhGSIlEn7F/l/vq4cxx3AFtIbrZpUohpISBc9hCrn6fknDmAMYYbgQq0Qz
+VJRoeOjiGKrnEGMbEmjVcLu51Aw1JTX89qcuxOrbufssMkBhuXCrxjCsKTFwDClfty61aThuLg1D
+Q0kDf7px8OfqEEO72EghONaryDJsKLFw9Cn5rjr6PL31IbagJMftcMfQUuL2WVo7XuOqQIai0BNb
+2Kpp0N41N3yIq83TmBc4+l7mRg8lPPn8saBZCjdK8Nrs8KGCx2Hw1cvk07nzn+CE5Nrt+KGGFz9c
+CsAfvs+vV5AK75obvxI9r1m2mhdfnJQuY9U7hgXEetdXntRc6R3Dwv2nv2Q/z/U25hasU1zYHUL8
+Aj1XWo6rreNO7zE6OIQxv4fqMQ65b98D2FJdyf0fiu0RZ1ALStvI+4PcYP4HUEsBAhQACgAAAAgA
+h5x6XZx6XC6ZAAAA9AEAAAoAAAAAAAAAAAAAAAAAAAAAAHJlYWRtZS50eHRQSwECFAAKAAAAAACH
+nHpdAAAAAAAAAAAAAAAABQAAAAAAAAAAABAAAADBAAAAZGF0YS9QSwECFAAKAAAACACHnHpdARqZ
+R48BAADmAgAADwAAAAAAAAAAAAAAAADkAAAAZGF0YS92YWx1ZXMuY3N2UEsFBgAAAAADAAMAqAAA
+AKACAAAAAA==
+--CGT-bcxpc-0n03knfh19er9052059qo837sntl3002--

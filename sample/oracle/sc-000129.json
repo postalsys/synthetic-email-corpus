@@ -1,0 +1,71 @@
+{
+ "corpusId": "sc-000129",
+ "expected": {
+  "subject": "***SPAM*** [Sortaex] Pocket Kite Weekend Special",
+  "from": [
+   {
+    "name": "",
+    "address": "samuel_fairmore@sortaex.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-05-31T16:21:07.000Z",
+  "messageId": "<1365423024.939978.34812.cwyqruztzc@sevtaia.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "598f47f85b238ddd3307f47a912ea3f466758ca2c40cca6462e20ca626d7bb5c",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 127,
+    "sha256": "79c7dc7457884379cf12b30e0bcc7bb5eb2ad079da807d243409e4e5d3fcf0fc"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "8bit",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 800,
+    "sha256": "13746e68386bc946ef6c0413246deee0df7831ccaa4eb0c1cccccbc026019a09",
+    "body": true
+   },
+   {
+    "path": "1.m",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 127,
+    "sha256": "79c7dc7457884379cf12b30e0bcc7bb5eb2ad079da807d243409e4e5d3fcf0fc"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "mailparser": [
+   "attachmentCount"
+  ],
+  "postalMime": [
+   "attachmentCount",
+   "textSha256"
+  ],
+  "python": [
+   "textSha256"
+  ]
+ }
+}

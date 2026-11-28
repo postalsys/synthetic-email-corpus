@@ -1,0 +1,67 @@
+X-GM-THRID: 9827025571521054492
+Delivered-To: samuel.standen@veldoon.example
+Received: by 33.41.899.7 with SMTP id d0yl258403rzk;        Fri, 22 Dec
+ 2006 01:00:34 -0800 (PST)
+Received: by 62.97.121.7 with SMTP id g3yj29999477olj.7876038773924;
+ Fri, 22 Dec 2006 01:00:34 -0800 (PST)
+Return-Path: <hfairden@braquitor.example>
+Received: from calvaix.example (telsest.example [203.0.113.148])        by
+ ostrlinix.example with ESMTP id d11yo56027577whz.8441.872.37.919.89.75;
+ Fri, 22 Dec 2006 01:00:34 -0800 (PST)
+Received-SPF: unknown  (ixadonix.sc.imapkit.com: domain of
+ hfairden@braquitor.example uses a mechanism not recognized by this client)
+Received: from ekoduin by calvaix.example with local (Exim
+ 4.63)	(envelope-from <hfairden@braquitor.example>)	id 3SHs0G-6460x1-QH	for
+ samuel.standen@veldoon.example; Fri, 22 Dec 2006 11:00:24 +0200
+To: samuel.standen@veldoon.example
+Subject: Your Braquitor Workshop Supply List
+X-Mailer: Ebcpsh YajlvmuUdpwd n7.49.34
+X-Priority: 3
+Date: Fri, 22 Dec 2006 11:00:24 +0200
+From: "Braquitor" <hfairden@braquitor.example>
+Reply-To: hfairden@braquitor.example
+Content-Type:
+ multipart/alternative;	boundary="=_2171b9i90nl0c91c12h57ve716c8pg9e"
+Message-ID: <knovov.jb1kh6@ralloora.example>
+X-AntiAbuse: Qypb adiryo iyw agowb se qslrc lpval, yenaou vayvlae al tlpb
+ cci lpval skeedo
+X-AntiAbuse: Fiqbqhy Rlxyglps - calvaix.example
+X-AntiAbuse: Natubjtz Xeqfzi - teltator.sc.imapkit.com
+X-AntiAbuse: Tvaqpcmnwx/Kvbagr WSF/VUG - [51034 654] / [47 12]
+X-AntiAbuse: Epiixd Zyznbed Xeqfzi - braquitor.example
+X-Source: /wvf/ayl/fah
+X-Source-Args: /wvf/ayl/fah qmchj.xpr
+X-Source-Dir: sevquiix.example:/ymcsid_ccfj
+
+--=_2171b9i90nl0c91c12h57ve716c8pg9e
+Content-Type: text/plain; charset="ISO-8859-15"
+Content-Transfer-Encoding: 8bit
+
+Dear Samuel Standen,
+
+The supply list for your collage workshop is attached. Paper and glue will be provided; please bring your own scissors.
+
+List sent to: samuel.standen@veldoon.example
+
+Room: Fern Studio
+
+We look forward to seeing you at the workshop.
+
+Braquitor
+--=_2171b9i90nl0c91c12h57ve716c8pg9e
+Content-Type: text/html; charset="ISO-8859-15"
+Content-Transfer-Encoding: quoted-printable
+
+<font face=3D"Verdana, Arial, Helvetica" size=3D"2">
+Dear Samuel Standen,<BR>
+The supply list for your collage workshop is attached. Paper and glue will =
+be provided; please bring your own scissors.<BR>
+<BR>
+List sent to: samuel.standen@veldoon.example<BR>
+Room: Fern Studio<BR>
+<BR>
+We look forward to seeing you at the workshop.<BR>
+<BR>
+Braquitor
+</font>
+--=_2171b9i90nl0c91c12h57ve716c8pg9e--

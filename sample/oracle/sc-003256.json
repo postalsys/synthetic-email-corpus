@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-003256",
+ "expected": {
+  "subject": "纸艺试刊",
+  "from": [
+   {
+    "name": "",
+    "address": "postmaster@ulliora.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2012-10-10T01:31:12.000Z",
+  "messageId": "<5776194233.795359.4560571244343.VzroJdio.pifjxry@kelgadal.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": null,
+  "htmlSha256": "cc6019e38da7c46260b9280756ea870fa72eb90816c8c556961d48737777595e",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/html",
+    "charset": "GBK",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 873,
+    "sha256": "a250ba6f8623a55b9366b0a399b996dc76ee74565cae732c62ea4ce6ffdabd38",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

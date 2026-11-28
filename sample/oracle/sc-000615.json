@@ -1,0 +1,54 @@
+{
+ "corpusId": "sc-000615",
+ "expected": {
+  "subject": "Re[2]: «Шорохи» — кто хочет поиграть со звуком? ;)",
+  "from": [
+   {
+    "name": "Veltama",
+    "address": "elena_lazanov@veltama.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "љ=кЁD\u0013Ёbм÷ћ3",
+    "address": "amirskii@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "amirskii@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "date": "2007-12-18T21:09:05.000Z",
+  "messageId": "<1771631759.72889953981067@veltama.sc.imapkit.com>",
+  "inReplyTo": "<6h577g928810797092a56r21p6a2rfcv6lj5uzy5048@sevvama.example>",
+  "references": [
+   "<2220896952.30345410987250@veltama.sc.imapkit.com>",
+   "<6h577g928810797092a56r21p6a2rfcv6lj5uzy5048@sevvama.example>"
+  ],
+  "textSha256": "7c78e8b03223eae312a7f460088d671713fd02aaac830181db7915e365610404",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1572,
+    "sha256": "90b3bbde7e93ff6db3612e23b2fe00bf4884d0f79075a38fab5244a49938debb",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "python": [
+   "subject"
+  ]
+ }
+}

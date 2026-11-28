@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000372",
+ "expected": {
+  "subject": "Read receipt for: Friday pottery studio setup",
+  "from": [
+   {
+    "name": "Jorseia",
+    "address": "kalle_polmets@jorseia.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-02-07T16:23:02.000Z",
+  "messageId": "<58606200113091.62V8D226JD@tamniex.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "1bee67b8c82d108162b174346637499dbe7c45e8ae14da834987fa59ae0df853",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 310,
+    "sha256": "baf107ca0ca21d721e75a0e78c297e48997bb0faf589d83d90e00666cc776b70",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

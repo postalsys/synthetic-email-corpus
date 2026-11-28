@@ -1,0 +1,77 @@
+X-GM-THRID: 9970605639345475695
+Delivered-To: samuel.standen@veldoon.example
+Received: by 24.863.188.08 with SMTP id b49nx409383qmw;        Mon, 30 Jul
+ 2007 05:30:16 -0700 (PDT)
+Received: by 63.282.084.35 with SMTP id j46qe0551134hcs.4176853048168;
+ Mon, 30 Jul 2007 05:30:16 -0700 (PDT)
+Return-Path: <khaloja@teltator.sc.imapkit.com>
+Received: from pelmuora.example (pelmuora.example [198.51.100.17])
+ by ostrlinix.example with ESMTP id m2dy10116822hqa.4840.498.99.932.152.87;
+ Mon, 30 Jul 2007 05:30:16 -0700 (PDT)
+Received-SPF: neutral (ixadonix.sc.imapkit.com: 198.51.100.17 is neither
+ permitted nor denied by domain of khaloja@teltator.sc.imapkit.com)
+DomainKey-Status: xxdv (ctji xjjw)
+Received: from ralliora.example ([198.51.100.35]:86440)	by pelmuora.example
+ with esmtp (Exim 4.63)	(envelope-from
+ <khaloja@teltator.sc.imapkit.com>)	id 6H8gw4-7748o8-BQ	for
+ kati_vararu@ralmust.sc.imapkit.com; Mon, 30 Jul 2007 05:30:15 -0700
+Received: by ralliora.example with SMTP id g93qb8264746kqb        for
+ <kati_vararu@ralmust.sc.imapkit.com>; Mon, 30 Jul 2007 05:30:12 -0700 (PDT)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=teltator.sc.imapkit.com; h=Content-Type: MIME-Version: Subject: To:
+ From: Date: Message-ID; q=dns/txt; s=sc1; t=1185798612;
+ bh=9ZuH/Cg4jY6ILFddmt8nx36jwRJXAQCY5tWT4m0UA0g=;
+ b=jAZBCiHpuj1AHI753pyenLbdXFS0EkRpq1Ri6TtwB/BKZ4/pLzd8TmmfRjv5VqmBXJe/AUBwC
+ R3/4Ya1ezJjsmP5IHu7thBH3+I8JNKmRIJaL26mZFsE+rivWEVOrYY6iOwosCxfEp0gQMsVoq2P
+ dMqJ+Sj6sAWLWCNc0XHL9JVyV3Oy069Et4glH0mqeQDCiCo6TRP/sKdjYuBS9TiIg4KdhelZn3x
+ IZs7aMxWRw4ZVwYWXVt9aK16XDhehc+9r8YLJEW5LZLT3zEkgXIrER3+pl+noqQH2Xodia6GwAH
+ iXVmQbQjpnzd7Hg0/P2o4YYnb4G8wOONJUNOyAieEk2Q==
+DomainKey-Signature: a=rsa-sha1; c=nofws; d=teltator.sc.imapkit.com; s=sc1; b=TUOTOGEBEYPLITOCOYJYQRVTITUASPBS;
+Received: by 68.497.69.2 with SMTP id z2so8255809bpw.3392023890475;
+ Mon, 30 Jul 2007 05:30:12 -0700 (PDT)
+Received: by 74.974.63.5 with HTTP; Mon, 30 Jul 2007 05:30:12 -0700 (PDT)
+Message-ID: <59q189968928443557r156jp3w7v569956ew744q0w1h@sevvama.example>
+Date: Mon, 30 Jul 2007 15:30:12 +0300
+From: "Kalle Haloja" <khaloja@teltator.sc.imapkit.com>
+To: kati_vararu@ralmust.sc.imapkit.com
+Subject: =?UTF-8?Q?Teltatori_t=C3=B6=C3=B6toa_laudade_paigutus?=
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ 	boundary="----=_Viqy_96605_60830420.9542027413562"
+X-Spam-Status: upnof=1.9 twfab=RTMZ_70_84, IZYJ_LPWZEDX qrinnbq=5.7.5
+X-Spam-Level: *
+
+------=_Viqy_96605_60830420.9542027413562
+Content-Type: text/plain; charset=ISO-8859-1; format=flowed
+Content-Transfer-Encoding: quoted-printable
+Content-Disposition: inline
+
+Eile saviringis m=E4rkasin, et Teltatori
+[https://l.sc.imapkit.com/sc-000395/1] t=F6=F6toas on lauad n=FC=FCd akna a=
+ll rivis.
+Tagumise laua =E4=E4rest ei p=E4=E4se riiuli juurde ilma teisi segamata.
+P=E4rast tundi j=E4ime teistega arutama, kuidas j=E4rgmisel korral kausse k=
+uivama
+viia, kui k=F5igil on veel t=F6=F6 pooleli. Kas selline paigutus on m=F5eld=
+ud
+n=E4ituse ajaks v=F5i j=E4=E4vadki lauad akna alla?
+
+--------------------------
+Kalle Haloja
+www.haltaora.example [https://l.sc.imapkit.com/sc-000395/2]
+
+------=_Viqy_96605_60830420.9542027413562
+Content-Type: text/html; charset=ISO-8859-1
+Content-Transfer-Encoding: quoted-printable
+Content-Disposition: inline
+
+Eile saviringis m=E4rkasin, et <a href=3D"https://l.sc.imapkit.com/sc-00039=
+5/1">Teltatori</a> t=F6=F6toas on lauad n=FC=FCd akna all rivis. Tagumise l=
+aua =E4=E4rest ei p=E4=E4se riiuli juurde ilma teisi segamata. <br>P=E4rast=
+ tundi j=E4ime teistega arutama, kuidas j=E4rgmisel korral kausse kuivama v=
+iia, kui k=F5igil on veel t=F6=F6 pooleli. Kas selline paigutus on m=F5eldu=
+d n=E4ituse ajaks v=F5i j=E4=E4vadki lauad akna alla?
+<br><br>--------------------------<br>Kalle Haloja<br><a href=3D"https://l.=
+sc.imapkit.com/sc-000395/2">www.haltaora.example</a>
+
+------=_Viqy_96605_60830420.9542027413562--

@@ -1,0 +1,72 @@
+{
+ "corpusId": "sc-005996",
+ "expected": {
+  "subject": "Teltator delivery report (Rejected)",
+  "from": [
+   {
+    "name": "Thomas Corridge",
+    "address": "mailer-daemon@teltator.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2017-03-12T10:07:21.000Z",
+  "messageId": "<34d6b55f-875f-fef2-411b-8fa329902c15@teltator.sc.imapkit.com>",
+  "inReplyTo": "<c3909115-bcef-4097-4e1a-593c27d59773@teltator.sc.imapkit.com>",
+  "references": [
+   "<c3909115-bcef-4097-4e1a-593c27d59773@teltator.sc.imapkit.com>"
+  ],
+  "textSha256": "e965120c4442d4bb38fca0607edcc34a8b2d5360ad65010372ad939f3e16a66e",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": null,
+    "contentType": "message/delivery-status",
+    "size": 388,
+    "sha256": "df4159ef7284f9958bc295efacb1d86e77b64ce23a270cfb636c2915fe7d86e5"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 186,
+    "sha256": "eb7e61ee6ea1fc5535f7f3a5e04c82932a2bd53130f6c4002c556bc4b3554cf0",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "message/delivery-status",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 388,
+    "sha256": "df4159ef7284f9958bc295efacb1d86e77b64ce23a270cfb636c2915fe7d86e5"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "mailparser": [
+   "attachmentCount"
+  ],
+  "postalMime": [
+   "textSha256"
+  ],
+  "python": [
+   "textSha256"
+  ]
+ }
+}

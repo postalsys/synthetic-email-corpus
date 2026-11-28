@@ -1,0 +1,60 @@
+{
+ "corpusId": "sc-000189",
+ "expected": {
+  "subject": "Preview: Felt Fern Kit",
+  "from": [
+   {
+    "name": "Adam Gledwick",
+    "address": "agledwick@tamvanix.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-07-11T14:02:52.000Z",
+  "messageId": "<959910a1i0q8$s84as417$0327c7l8@ostrkoon.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "939b90c0ad151f70c9d85c3e044e19811891743a6539f089b88786d6c6b697dd",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "scan-9237.jpg",
+    "contentType": "image/jpeg",
+    "size": 11619,
+    "sha256": "6a83ccadff41af437c90e4a284896b7a7eccc290f94b9241baba22b155e4db20"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 293,
+    "sha256": "555f9c58b81b533a7581dd86ad47614ff56741423dd49f558c925b53968084be",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "scan-9237.jpg",
+    "contentId": null,
+    "size": 11619,
+    "sha256": "6a83ccadff41af437c90e4a284896b7a7eccc290f94b9241baba22b155e4db20"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

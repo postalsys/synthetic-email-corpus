@@ -1,0 +1,107 @@
+{
+ "corpusId": "sc-000625",
+ "expected": {
+  "subject": "Re: Новинка в бумажной лавке Teltator — театр теней «Луноходик»",
+  "from": [
+   {
+    "name": "�{�t���?\r�c��Ct䃇����",
+    "address": "irina_gladin@teltator.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "amirskii@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "amirskii@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "date": "2008-01-27T06:26:27.000Z",
+  "messageId": "<b03m0s987515494189x06fzc1wgukyg8cunxz2yu454s@sevvama.example>",
+  "inReplyTo": "<5aae2788f84ad2436f69971e47b2ed0f@ixadonix.sc.imapkit.com>",
+  "references": [
+   "<5aae2788f84ad2436f69971e47b2ed0f@ixadonix.sc.imapkit.com>"
+  ],
+  "textSha256": "0d8470d73fab6e95813dc5fdf925d4d5e51e73104e5f5d8667e339613c34f3c5",
+  "htmlSha256": "422eceb650695c60f3b6793279ff73001c989ea1d3b3527f74ffe735aabe9495",
+  "attachments": [
+   {
+    "filename": "budget.jpg",
+    "contentType": "image/jpeg",
+    "size": 3504,
+    "sha256": "09091ec9e2dee72acfac53e97b1fa630129d54ea00571be04801ea960345e6a0"
+   },
+   {
+    "filename": "budget.gif",
+    "contentType": "image/gif",
+    "size": 981,
+    "sha256": "49513e3357dbc236e9c82604dcaf79ae77c5be8b702dac74ef143bdb0a9549d0"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 2203,
+    "sha256": "73be0b315837285027e8775f2f19dd64ad530a85513e9ec34a24aaaaadabedb0",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "text/html",
+    "charset": "UTF-8",
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 4859,
+    "sha256": "6f1d4cd46e57f70bfaa774d224ab103c477e67fb5028c7c0a8342d35b207460e",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "inline",
+    "filename": "budget.jpg",
+    "contentId": "<5191875845518980914>",
+    "size": 3504,
+    "sha256": "09091ec9e2dee72acfac53e97b1fa630129d54ea00571be04801ea960345e6a0"
+   },
+   {
+    "path": "2",
+    "contentType": "image/gif",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "inline",
+    "filename": "budget.gif",
+    "contentId": "<vlhsfaondyzri-bh.vwe>",
+    "size": 981,
+    "sha256": "49513e3357dbc236e9c82604dcaf79ae77c5be8b702dac74ef143bdb0a9549d0"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "mailparser": [
+   "attachmentCount"
+  ],
+  "postalMime": [
+   "htmlSha256"
+  ],
+  "python": [
+   "from",
+   "htmlSha256"
+  ]
+ }
+}

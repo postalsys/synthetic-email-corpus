@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000067",
+ "expected": {
+  "subject": "Morden at Ixadoon: the Moon Moth Paper Parade",
+  "from": [
+   {
+    "name": "Hannah Morford",
+    "address": "gtkk-kq995e85bpo-w0w34e@ixadoon.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-03-29T11:08:36.000Z",
+  "messageId": "<6609a9790959c81854b055250abcea87@marloma.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "a17b3c2449b9722d95c055b27b388bab96c4da3bba6ece62fe93d58ea6709e6d",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 268,
+    "sha256": "a2bf80ee3306dd781731f1373bdc0c31d31db2ee64b3ad2bbb768acde8a5567b",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

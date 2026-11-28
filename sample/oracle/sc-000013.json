@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000013",
+ "expected": {
+  "subject": "RE: Captions",
+  "from": [
+   {
+    "name": "Ruth Gledwick",
+    "address": "ruth@zendodal.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-02-16T22:16:31.000Z",
+  "messageId": "<153q35q35771$z65y7kn9$i31l3995@bramust.example>",
+  "inReplyTo": "<93812045efbb25e4564f13cd86@sevvama.example>",
+  "references": [],
+  "textSha256": "585ffa58d7a2c38747aac5d94ad9315b9668c2fb5ebcf0ffa214d3c0aa9b9e15",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1086,
+    "sha256": "d836f0951246185c0cfaae6c8ec7167e784f01bc68acdde3ebd86ecf24560e78",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

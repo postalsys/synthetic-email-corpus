@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000018",
+ "expected": {
+  "subject": "Fwd: Üks isevärki lauamäng",
+  "from": [
+   {
+    "name": "Ruth Fairby",
+    "address": "ruth.fairby96@jorseia.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-05-13T22:48:12.000Z",
+  "messageId": "<98369864187664.02K5O052R0@sevkoro.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "2d6b8e21ed162f1a3c66fa7394b25bba77f7563e8a4f1a5053ec8735c4ebedd5",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 2172,
+    "sha256": "0d2d94b0de24604473f799ecf9ee9a16a55336a8501fd42c06bb6744a60ec7fe",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

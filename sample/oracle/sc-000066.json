@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000066",
+ "expected": {
+  "subject": "Pakk on saabunud",
+  "from": [
+   {
+    "name": "",
+    "address": "info@sevloia.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-04-01T09:07:26.000Z",
+  "messageId": "<636162917092.aH78aT3L336427@brariix.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "9d06fc411616d8fe26dec7923bf9211b7d3836c632c79df0690674da207290df",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO8859-1",
+    "transferEncoding": "binary",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 126,
+    "sha256": "fd9127e95b06cbf9f5b3fc61253ab3dfb65c13905fbca634258a9ad608f53dab",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

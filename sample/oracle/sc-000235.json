@@ -1,0 +1,59 @@
+{
+ "corpusId": "sc-000235",
+ "expected": {
+  "subject": "Your Braquitor Workshop Supply List",
+  "from": [
+   {
+    "name": "Braquitor",
+    "address": "hfairden@braquitor.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "hfairden@braquitor.example"
+   }
+  ],
+  "date": "2006-12-22T09:00:24.000Z",
+  "messageId": "<knovov.jb1kh6@ralloora.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "5fc3f2a98995e08cfb7c4f84798bc10fdbcf9ba8fecca76b943ec78702bef969",
+  "htmlSha256": "a85b4dbd417bc44ad955a0cf24459f9cc713eaf54cf6f1fd13b6d40268adcb99",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-15",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 275,
+    "sha256": "6cf45017271c0521b0cb1aa7d3db014cf1177325d9256f958faff0c2cbd3012f",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "ISO-8859-15",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 362,
+    "sha256": "bf46c1a73fc802fe6789b13df5c7cd77e862b91c285ca73728c414c5465f7ac2",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

@@ -1,0 +1,65 @@
+{
+ "corpusId": "sc-000050",
+ "expected": {
+  "subject": "Teltatori pilvelaat",
+  "from": [
+   {
+    "name": "Toomas Tõnsalu",
+    "address": "toomas.tonsalu@teltator.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "Toomas Tõnsalu",
+    "address": "toomas.tonsalu@teltator.sc.imapkit.com"
+   }
+  ],
+  "date": "2006-01-12T10:41:55.000Z",
+  "messageId": "<14654df0d55c14b0244dd084ee@sevvama.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "d3a70d6be134dfbf6d75a1d132c0869a2802549a1b127de6fc91b776f3665619",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "eelarve.doc",
+    "contentType": "application/msword",
+    "size": 71168,
+    "sha256": "6293d9dd6d509349b171ddaa2351f794a4a18176ca1ec8305a383b86c2010fe0"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "WINDOWS-1252",
+    "transferEncoding": "base64",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 640,
+    "sha256": "3d9bacdb8dbcac831011255c4e4f69ded1855b09de3ee2bc6dbf1d45349c777a",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/msword",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "eelarve.doc",
+    "contentId": null,
+    "size": 71168,
+    "sha256": "6293d9dd6d509349b171ddaa2351f794a4a18176ca1ec8305a383b86c2010fe0"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

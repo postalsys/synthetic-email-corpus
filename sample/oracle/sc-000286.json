@@ -1,0 +1,167 @@
+{
+ "corpusId": "sc-000286",
+ "expected": {
+  "subject": "Quinquidal: lauamängud",
+  "from": [
+   {
+    "name": "Mihkel Silmäe",
+    "address": "msilmae@quinquidal.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Mihkel Silmäe",
+    "address": "msilmae@quinquidal.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-06-06T16:08:58.000Z",
+  "messageId": "<b7fda34b77efa172e562ccccBaf5F69dd1b298@ixaliora.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "7b708f887fe74adf26874a5114d5704edd5801706aff97f22b77834fc7d3ff68",
+  "htmlSha256": "b1a61a7952c833f22ff45d24e6af02d889f494a4d7381c85612f0d4aee459398",
+  "attachments": [
+   {
+    "filename": "esitlus-1710.gif",
+    "contentType": "image/gif",
+    "size": 1506,
+    "sha256": "e558e1626628b6835a50caa4e165e3d8d402c500a44274cda2aed966b97a307d"
+   },
+   {
+    "filename": "eelarve-7749.gif",
+    "contentType": "image/gif",
+    "size": 95,
+    "sha256": "231b5b0279ed50739d155011fc35f9d2cb4558da8d30d379693d3d81ea731d09"
+   },
+   {
+    "filename": "arve-2295.gif",
+    "contentType": "image/gif",
+    "size": 1308,
+    "sha256": "64eddfd670ad19d3aecd0cad111e1795d83bf122b3c2ea731b500e57402d8ecf"
+   },
+   {
+    "filename": "protokoll-6696.gif",
+    "contentType": "image/gif",
+    "size": 116,
+    "sha256": "99955c41d4c2091ad2e5a49e941e80d039c9d95cb15f4ea56d51a786c2fb6324"
+   },
+   {
+    "filename": "eelarve-6315.gif",
+    "contentType": "image/gif",
+    "size": 64,
+    "sha256": "d050afc72d4f14274a5545313533d6cfec59f609cfed7b6e0a1c814925372832"
+   },
+   {
+    "filename": "pakkumine-6337.gif",
+    "contentType": "image/gif",
+    "size": 1956,
+    "sha256": "d02c77a097455a261a7cccee0ac56095a4d180af727f11fd3769413154136ba2"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "windows-1257",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1532,
+    "sha256": "7a27e08abcfdc6e2a16be7cf06cf8017c5d30ec4218ca40919840ab2301bd33d",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "text/html",
+    "charset": "windows-1257",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 24670,
+    "sha256": "92058cf8bfc3fc2ccbd2fdcb127ad2587eebe1bc901a90329adb5499f500b0cf",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "image/gif",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": "esitlus-1710.gif",
+    "contentId": "<ysfcz301.tal@kellimo.example>",
+    "size": 1506,
+    "sha256": "e558e1626628b6835a50caa4e165e3d8d402c500a44274cda2aed966b97a307d"
+   },
+   {
+    "path": "2",
+    "contentType": "image/gif",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": "eelarve-7749.gif",
+    "contentId": "<zafpt619.qmm@kellimo.example>",
+    "size": 95,
+    "sha256": "231b5b0279ed50739d155011fc35f9d2cb4558da8d30d379693d3d81ea731d09"
+   },
+   {
+    "path": "3",
+    "contentType": "image/gif",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": "arve-2295.gif",
+    "contentId": "<xshdg542.lyy@kellimo.example>",
+    "size": 1308,
+    "sha256": "64eddfd670ad19d3aecd0cad111e1795d83bf122b3c2ea731b500e57402d8ecf"
+   },
+   {
+    "path": "4",
+    "contentType": "image/gif",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": "protokoll-6696.gif",
+    "contentId": "<websj481.tuv@kellimo.example>",
+    "size": 116,
+    "sha256": "99955c41d4c2091ad2e5a49e941e80d039c9d95cb15f4ea56d51a786c2fb6324"
+   },
+   {
+    "path": "5",
+    "contentType": "image/gif",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": "eelarve-6315.gif",
+    "contentId": "<nmfbf664.wcq@kellimo.example>",
+    "size": 64,
+    "sha256": "d050afc72d4f14274a5545313533d6cfec59f609cfed7b6e0a1c814925372832"
+   },
+   {
+    "path": "6",
+    "contentType": "image/gif",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": "pakkumine-6337.gif",
+    "contentId": "<tmlgi751.dud@kellimo.example>",
+    "size": 1956,
+    "sha256": "d02c77a097455a261a7cccee0ac56095a4d180af727f11fd3769413154136ba2"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "mailparser": [
+   "attachmentCount"
+  ],
+  "postalMime": [
+   "htmlSha256"
+  ],
+  "python": [
+   "htmlSha256"
+  ]
+ }
+}

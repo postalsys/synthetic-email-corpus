@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000021",
+ "expected": {
+  "subject": "Paberikomplekt on kättesaamiseks valmis",
+  "from": [
+   {
+    "name": "Sorliora",
+    "address": "info@sorliora.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-04-14T12:09:14.000Z",
+  "messageId": "<95413747735783.99ZW0172K6H@ostrnilen.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "950887537bd31bf560be055f3e48acc11c46e54c6343662ca6776e60037a827c",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 391,
+    "sha256": "b608ba923a4264c1b551685df2bd13c54e1097e9dc8175a64c19e3285f122d98",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

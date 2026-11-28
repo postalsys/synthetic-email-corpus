@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000454",
+ "expected": {
+  "subject": "Varselen Workshop News",
+  "from": [
+   {
+    "name": "Mark Fairshaw",
+    "address": "info@varselen.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Ralmust",
+    "address": "olivia_morwell@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-07-15T14:28:09.000Z",
+  "messageId": "<4896366b2e5191cb41ab5797c2453851@varselen.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "88990ce86bf2c7b352e32034464c9b11b28f6e6bf9f784a37073edb5d535e0c8",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 3300,
+    "sha256": "68534f7d55523cf3c48d82cd45c28a4b104945bc66e2c09360173f104f9084b3",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

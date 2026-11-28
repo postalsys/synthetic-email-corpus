@@ -1,0 +1,44 @@
+{
+ "corpusId": "sc-003263",
+ "expected": {
+  "subject": "投递失败",
+  "from": [
+   {
+    "name": "",
+    "address": "postmaster@ulliora.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2013-01-11T22:33:04.000Z",
+  "messageId": "<5389178361.888290.4297138005577.MtbkGvqw.zooxtzr@kelgadal.example>",
+  "inReplyTo": "<719759599.500644.9531415645304.FnaeOsan.rffeirg@kelgadal.example>",
+  "references": [
+   "<719759599.500644.9531415645304.FnaeOsan.rffeirg@kelgadal.example>"
+  ],
+  "textSha256": null,
+  "htmlSha256": "04d4e3728f336ecb37e3c437a9e7150e9ba145e623f7e24244a0cfe4af740b05",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/html",
+    "charset": "GBK",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 874,
+    "sha256": "29943b158e52f22097daec9eab07c3fb6a1b1e793859b65857947e4f6ec4b852",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

@@ -1,0 +1,73 @@
+{
+ "corpusId": "sc-000036",
+ "expected": {
+  "subject": "Branimo paberilinnade näitus",
+  "from": [
+   {
+    "name": "Jaan Halmaa",
+    "address": "jaan@branimo.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [
+   {
+    "name": "Kadri Palmets",
+    "address": "kadri.palmets32@branimo.example"
+   },
+   {
+    "name": "Liis Varste",
+    "address": "liis_varste@branimo.example"
+   },
+   {
+    "name": "Kristel Lepmaa",
+    "address": "klepmaa@branimo.example"
+   }
+  ],
+  "replyTo": [],
+  "date": "2005-05-24T14:34:50.000Z",
+  "messageId": "<c90d655b88ee765893aab796f067131B2630c3@varlima.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "e4b65d711de72baaa80ea6fdc8d66138adbd250ccfba025367b21147a5b92dc7",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "arve.pdf",
+    "contentType": "application/octet-stream",
+    "size": 1494,
+    "sha256": "1e610f27ca4e1cc4cd14438a9c48b933c1c30d994fdae16fa93d63f180f8d65f"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-4",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1477,
+    "sha256": "9474be87f682ae78b2506a20aa52e4ebc8c16fe1097c8b612b6300c666727297",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/octet-stream",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "arve.pdf",
+    "contentId": null,
+    "size": 1494,
+    "sha256": "1e610f27ca4e1cc4cd14438a9c48b933c1c30d994fdae16fa93d63f180f8d65f"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

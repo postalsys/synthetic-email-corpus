@@ -1,0 +1,56 @@
+{
+ "corpusId": "sc-000617",
+ "expected": {
+  "subject": "Re: Re[2]: «Облачный почтамт» или открытка от тучки ;)",
+  "from": [
+   {
+    "name": "Ixadonix",
+    "address": "admin@ixadonix.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Zenmeix",
+    "address": "amirskii@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "amirskii@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "date": "2007-11-10T21:33:21.000Z",
+  "messageId": "<629a63c8-fca1-b35f-eac5-79a888eb7054@ostrtadal.example>",
+  "inReplyTo": "<79015035.78017159458347@veltama.sc.imapkit.com>",
+  "references": [
+   "<2220896952.30345410987250@veltama.sc.imapkit.com>",
+   "<3v06561w8402388505n62jp5aeov1im8666hh6467585@sevvama.example>",
+   "<b4238d62-3535-5c12-66c4-2343d9ef5f9c@delmemo.example>",
+   "<79015035.78017159458347@veltama.sc.imapkit.com>"
+  ],
+  "textSha256": "f7c1a542a1e76da9b5a42417a39e74f21a2a2d0407c36ae06875e627debe0b20",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1284,
+    "sha256": "54107beaee0418064aded26b6d661a638a4044b538412af6bca2efb39ff51621",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "python": [
+   "subject"
+  ]
+ }
+}

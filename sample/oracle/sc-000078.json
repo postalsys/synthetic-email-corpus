@@ -1,0 +1,62 @@
+{
+ "corpusId": "sc-000078",
+ "expected": {
+  "subject": "Fwd: Teavitus: näidiste väljastuspunkti muudatus",
+  "from": [
+   {
+    "name": "Toomas Tõnsalu",
+    "address": "toomas.tonsalu@teltator.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-12-02T12:18:47.000Z",
+  "messageId": "<0hzz075b9300229476i3flv6160i@sevvama.example>",
+  "inReplyTo": "<3459650664.13dm412n79848@nortaon.example>",
+  "references": [
+   "<3459650664.13dm412n79848@nortaon.example>"
+  ],
+  "textSha256": "6c64f15587854882237b60d167ef62ea3df200d313c08251acd6d98d1b41fc14",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "protokoll",
+    "contentType": "text/html",
+    "size": 1965,
+    "sha256": "649108f24a62561bb4a5fcb4b1548395b436afbbf24914cd87d1d5ab72f6710b"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 1110,
+    "sha256": "f47bb473b0cd342a5273d9a3e8ae8396017aac2f01a77616430840fbee2d3f1a",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": "attachment",
+    "filename": "protokoll",
+    "contentId": null,
+    "size": 1965,
+    "sha256": "649108f24a62561bb4a5fcb4b1548395b436afbbf24914cd87d1d5ab72f6710b"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

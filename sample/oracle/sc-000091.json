@@ -1,0 +1,81 @@
+{
+ "corpusId": "sc-000091",
+ "expected": {
+  "subject": "Paberlohed",
+  "from": [
+   {
+    "name": "Peter Elmfield",
+    "address": "peterelmfield@ixanion.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "Ülle Silaru",
+    "address": "kdxpzrzhek-13863558028-1488135--7219950935-1c@sevquiix.sc.imapkit.com"
+   }
+  ],
+  "date": "2006-05-02T13:39:30.000Z",
+  "messageId": "<4799054025.53479.001078.nawzNvorum@sevquiix.sc.imapkit.com>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "b89f54af36495315469efe3150dc18f1395a6616278829ecd145f31aa888cf1b",
+  "htmlSha256": "6aae1de2325fd236efa62e6d9cb94272e18833c156b8d957351a2fe6fa76111d",
+  "attachments": [
+   {
+    "filename": "leping.vcf",
+    "contentType": "text/x-vcard",
+    "size": 170,
+    "sha256": "114e330d2fab05f49360185b2cf315b067784bfbbfbf75dfd13931a20eca50d7"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1373,
+    "sha256": "806780c50bb9e3ff509ccde60d9952a089c3150b68ade0ce9423409e1def2556",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "text/html",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 2770,
+    "sha256": "b0663d05cfa91f391098ddf0cc4f133a6322bf31dfc9d7c5ba73c11a413669aa",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/x-vcard",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "8bit",
+    "disposition": "attachment",
+    "filename": "leping.vcf",
+    "contentId": null,
+    "size": 170,
+    "sha256": "114e330d2fab05f49360185b2cf315b067784bfbbfbf75dfd13931a20eca50d7"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "python": [
+   "date"
+  ]
+ }
+}

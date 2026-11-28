@@ -1,0 +1,63 @@
+{
+ "corpusId": "sc-000840",
+ "expected": {
+  "subject": "Re: tubane ürdiaed",
+  "from": [
+   {
+    "name": "Ülle Metsmäe",
+    "address": "ullemetsmae@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "ullemetsmae@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "date": "2008-08-11T15:23:39.000Z",
+  "messageId": "<kc5709v9158293392y5439w372m46n69q2m42le75p1@sevvama.example>",
+  "inReplyTo": "<35BV12CW.0113723@teltator.sc.imapkit.com>",
+  "references": [
+   "<6u82296z7954696657h80v782ramj4604su41rp964i@sevvama.example>",
+   "<oy8770l2753722591h8sz90ct2b5256792j7012f320@sevvama.example>",
+   "<35BV12CW.0113723@teltator.sc.imapkit.com>"
+  ],
+  "textSha256": "e79a39f46010f4d53a1461afcb75b8ac767f4474078d3688c9433534a2ef30f1",
+  "htmlSha256": "6f66399101e814163a800c6e61c3f0b7e7a82a8dae45ed4c256d181bb0c1b66b",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 5022,
+    "sha256": "8b0840a656c37be62ee063b3a7460ad3daadc94d70a9f6acb783ff051a5d74c2",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 6262,
+    "sha256": "25629dbaba96def00ba307bb9c582ce86a536ce2e7ee0e730bd588e0d9c622f6",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

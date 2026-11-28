@@ -1,0 +1,76 @@
+{
+ "corpusId": "sc-000500",
+ "expected": {
+  "subject": "Keltalen: uued pilvemustriga kleepsud",
+  "from": [
+   {
+    "name": "Keltalen",
+    "address": "sophie_elmshaw@keltalen.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "umarkivi@branitor.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-07-21T07:38:47.000Z",
+  "messageId": "<203806r34g61$nt696808$6617o4f5@fenraon.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "htmlSha256": "7b67769a65d5f6ea98d62e4fee991660edfc4d8b8170276aa3a43698827fc907",
+  "attachments": [
+   {
+    "filename": "Overview-6540 summary.doc",
+    "contentType": "application/msword",
+    "size": 22016,
+    "sha256": "ca844ef5a1ed0292c5079bf8323f2d39283d739283dd5017a6799502ade6ddfc"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "windows-1257",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "text/html",
+    "charset": "windows-1257",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 321,
+    "sha256": "09aff5d761b209fddda617ea01b1e4e75bfbb2fca5ac904578e7261e99d7fccb",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/msword",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "Overview-6540 summary.doc",
+    "contentId": null,
+    "size": 22016,
+    "sha256": "ca844ef5a1ed0292c5079bf8323f2d39283d739283dd5017a6799502ade6ddfc"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "postalMime": [
+   "textSha256"
+  ]
+ }
+}

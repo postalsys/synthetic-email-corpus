@@ -1,0 +1,87 @@
+{
+ "corpusId": "sc-000722",
+ "expected": {
+  "subject": "Mail Returned: Recipient Inbox Full",
+  "from": [
+   {
+    "name": "",
+    "address": "mailer-daemon@braquiia.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2008-06-23T12:21:26.000Z",
+  "messageId": "<42866294302848.804I85038F4@braquiia.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "300b4ea1042075dbb2210e014bc60dc9fe87d2d90041e8609969e688b141d5ff",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": null,
+    "contentType": "message/delivery-status",
+    "size": 371,
+    "sha256": "851528bba1c96680929b27bd981089ac3e5c542323cc87856c869fb8b923ac98"
+   },
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 7,
+    "sha256": "3fec7283f6e5fbec462db7968c9247811bfed12f68c5c01d7320a0f6069e99c1"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 513,
+    "sha256": "4331f84f3a518ed97c9030e0cbe336688c3aea0a452db1dc9a3407c34411b358",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "message/delivery-status",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 371,
+    "sha256": "851528bba1c96680929b27bd981089ac3e5c542323cc87856c869fb8b923ac98"
+   },
+   {
+    "path": "2.m",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 7,
+    "sha256": "3fec7283f6e5fbec462db7968c9247811bfed12f68c5c01d7320a0f6069e99c1"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "mailparser": [
+   "attachmentCount"
+  ],
+  "postalMime": [
+   "textSha256"
+  ],
+  "python": [
+   "textSha256"
+  ]
+ }
+}

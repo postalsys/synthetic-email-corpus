@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000154",
+ "expected": {
+  "subject": "Keraamikatöötoa broneering",
+  "from": [
+   {
+    "name": "",
+    "address": "info@sevloia.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-07-14T09:05:07.000Z",
+  "messageId": "<541741482518.w8H0d8cU346217@brariix.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "823e2b55553476e49838e3daed9430f68361e2bc14237a3c4ba860b21649d9ca",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO8859-1",
+    "transferEncoding": "binary",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 170,
+    "sha256": "2140703b6bbfa158f3a6718907f23bf7f619d216916c96e83c8e1ce540d37db4",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

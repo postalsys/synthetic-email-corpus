@@ -1,0 +1,71 @@
+{
+ "corpusId": "sc-000123",
+ "expected": {
+  "subject": "***REVIEW*** [Sortaex] Listing: \"Paper Lanterns\"",
+  "from": [
+   {
+    "name": "Samuel Fairmore",
+    "address": "samuel_fairmore@sortaex.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-08-11T20:38:57.000Z",
+  "messageId": "<8551270261.021056.15825.lbjblahzne@sevtaia.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "5e4123a3495926694ab3245fb44867a7018e50e2b071fc74234b4ca39dba7a14",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 604,
+    "sha256": "32925fd7553210cb5a14cd7503b37891f5ff125917870982f8fc1282c9cc71c3"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "8bit",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 1203,
+    "sha256": "f9c700dc13f8a46fff5cccb07bb1bce1a8e991cc849b0da89a4b17ee5536bf2b",
+    "body": true
+   },
+   {
+    "path": "1.m",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 604,
+    "sha256": "32925fd7553210cb5a14cd7503b37891f5ff125917870982f8fc1282c9cc71c3"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "mailparser": [
+   "attachmentCount"
+  ],
+  "postalMime": [
+   "attachmentCount",
+   "textSha256"
+  ],
+  "python": [
+   "textSha256"
+  ]
+ }
+}

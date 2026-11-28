@@ -1,0 +1,150 @@
+{
+ "corpusId": "sc-000938",
+ "expected": {
+  "subject": "Kutse Ralmusti paberlinnade meisterdamispäevale",
+  "from": [
+   {
+    "name": "Jaan Põlsalu",
+    "address": "jaan.polsalu@ralmust.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Ralmust",
+    "address": "kalle@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2008-11-01T11:31:12.000Z",
+  "messageId": "<04cfb17be85f25707c758a0cc3b20b09b88A9b36A0@sorlist.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "d7b7e04cd35a159403fe7802c15671e8f27c948b69be8a9ddd2db1975a686970",
+  "htmlSha256": "192848ded9bc6957c14c928f2d36244580b64a235e5c328b8dc445b5f4e1e0c3",
+  "attachments": [
+   {
+    "filename": "pakkumine-4983.jpg",
+    "contentType": "image/jpeg",
+    "size": 11552,
+    "sha256": "49650f588d72052d190f65381c58ee306172e6c0561156e3d6118fe2f4c7990c"
+   },
+   {
+    "filename": "aruanne-5282.png",
+    "contentType": "image/png",
+    "size": 5402,
+    "sha256": "44039b306abe47f7390db54e16a2574c4aa843f4861d3e4ae7e138d0a07b5834"
+   },
+   {
+    "filename": "leping-2820.jpg",
+    "contentType": "image/jpeg",
+    "size": 7607,
+    "sha256": "647ee13366a54528ebca2a13cb98a09ed0d198a52973ae8f5a7f40a95443e9f5"
+   },
+   {
+    "filename": "leping-2650.jpg",
+    "contentType": "image/jpeg",
+    "size": 3305,
+    "sha256": "cc45e76246ef66f8a09a80ae19244d9800f0eae70a8db89638de805ba25ef71e"
+   },
+   {
+    "filename": "pakkumine-5003.jpg",
+    "contentType": "image/jpeg",
+    "size": 1484,
+    "sha256": "c8a4f8a5c12eb0c038e2f9e845e0167ba96244681a94c7017fd95e1cddd65f05"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1428,
+    "sha256": "fed94d5cfa282c1412c369762d80b57b1dda6610374bc44914d30545bdded297",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 13922,
+    "sha256": "ccb2c72d4a0fe2ad4a87129cad568cbdb194136361dfdeea74401e7c7c10fb34",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "inline",
+    "filename": "pakkumine-4983.jpg",
+    "contentId": "<zqpzx182.rpr@ixaloex.example>",
+    "size": 11552,
+    "sha256": "49650f588d72052d190f65381c58ee306172e6c0561156e3d6118fe2f4c7990c"
+   },
+   {
+    "path": "2",
+    "contentType": "image/png",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "inline",
+    "filename": "aruanne-5282.png",
+    "contentId": "<xsvpy447.ryn@ixaloex.example>",
+    "size": 5402,
+    "sha256": "44039b306abe47f7390db54e16a2574c4aa843f4861d3e4ae7e138d0a07b5834"
+   },
+   {
+    "path": "3",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "inline",
+    "filename": "leping-2820.jpg",
+    "contentId": "<jevva357.rka@ixaloex.example>",
+    "size": 7607,
+    "sha256": "647ee13366a54528ebca2a13cb98a09ed0d198a52973ae8f5a7f40a95443e9f5"
+   },
+   {
+    "path": "4",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "inline",
+    "filename": "leping-2650.jpg",
+    "contentId": "<zjamm389.stz@ixaloex.example>",
+    "size": 3305,
+    "sha256": "cc45e76246ef66f8a09a80ae19244d9800f0eae70a8db89638de805ba25ef71e"
+   },
+   {
+    "path": "5",
+    "contentType": "image/jpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "inline",
+    "filename": "pakkumine-5003.jpg",
+    "contentId": "<swxhv575.vsh@ixaloex.example>",
+    "size": 1484,
+    "sha256": "c8a4f8a5c12eb0c038e2f9e845e0167ba96244681a94c7017fd95e1cddd65f05"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "mailparser": [
+   "attachmentCount"
+  ],
+  "postalMime": [
+   "htmlSha256"
+  ],
+  "python": [
+   "htmlSha256"
+  ]
+ }
+}

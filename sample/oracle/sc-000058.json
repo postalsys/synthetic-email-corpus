@@ -1,0 +1,60 @@
+{
+ "corpusId": "sc-000058",
+ "expected": {
+  "subject": "Kleepsud!",
+  "from": [
+   {
+    "name": "Toomas Tõnsalu",
+    "address": "toomas.tonsalu@teltator.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-02-15T05:47:53.000Z",
+  "messageId": "<4uvt331u9322439404u5g65e63md@sevvama.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "4824180f166aa325eb5e217c5bee7e68dc12a2922ebf732b318e9813fbdecf7c",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "notes.doc",
+    "contentType": "application/msword",
+    "size": 26624,
+    "sha256": "5cc654bbe2623e2314d5a970ee96a4fdf687e47cc1ce98990832b59f8a4740dd"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 11,
+    "sha256": "703897cbb7e0b25cf054a1e740bb7a968c0af06a3cf4ca48b16961bc19005c6c",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/msword",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "notes.doc",
+    "contentId": null,
+    "size": 26624,
+    "sha256": "5cc654bbe2623e2314d5a970ee96a4fdf687e47cc1ce98990832b59f8a4740dd"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

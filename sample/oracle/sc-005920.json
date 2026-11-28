@@ -1,0 +1,112 @@
+{
+ "corpusId": "sc-005920",
+ "expected": {
+  "subject": "Ulraleni teade: kiri tagastati",
+  "from": [
+   {
+    "name": "George Fairshaw",
+    "address": "mailer-daemon@ulralen.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2017-02-12T11:51:27.000Z",
+  "messageId": "<568hy72i.463h7k8x.l1d20.7y56.HTCUH@ostrlinix.example>",
+  "inReplyTo": "<227a8221-25f2-ec9e-692a-87f36f532849@teltator.sc.imapkit.com>",
+  "references": [
+   "<227a8221-25f2-ec9e-692a-87f36f532849@teltator.sc.imapkit.com>"
+  ],
+  "textSha256": "08b3d6bfd4ee37d5f05c36c75051577370e293777f47fd48065fc3e3bbe7527f",
+  "htmlSha256": "60ae34e842db297978c2fd4aa2021939e9abab7c9c11e59f84751cc7dc937d66",
+  "attachments": [
+   {
+    "filename": "aruanne.png",
+    "contentType": "image/png",
+    "size": 2438,
+    "sha256": "d1b24ab100ec537401b75704353a050f607eb3ae599b6a7e13c208b83ef62dd8"
+   },
+   {
+    "filename": null,
+    "contentType": "message/delivery-status",
+    "size": 686,
+    "sha256": "e0dc25419554da5c0f730a743ccdfb3590f8b18fc6008320afff9043b7097bb6"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0.0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 286,
+    "sha256": "9c163fc7c00bda15cad921266b36f0d617a17b2b5a3cb5cb48a95a80183dff46",
+    "body": true
+   },
+   {
+    "path": "0.0.1",
+    "contentType": "text/html",
+    "charset": "UTF-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1553,
+    "sha256": "dc92d4ea9a8da73452cd713734e77175e70a0f2b28155308169695dabd0e2ce6",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "image/png",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "aruanne.png",
+    "contentId": "<bkqq.voh>",
+    "size": 2438,
+    "sha256": "d1b24ab100ec537401b75704353a050f607eb3ae599b6a7e13c208b83ef62dd8"
+   },
+   {
+    "path": "1",
+    "contentType": "message/delivery-status",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 686,
+    "sha256": "e0dc25419554da5c0f730a743ccdfb3590f8b18fc6008320afff9043b7097bb6"
+   },
+   {
+    "path": "2.m",
+    "contentType": "multipart/alternative",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 18,
+    "sha256": "f87e35ff96fd0b957adf2ed3d1206d14fe7581f618d482630a4ec44390085aec"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "postalMime": [
+   "attachmentCount",
+   "textSha256",
+   "htmlSha256"
+  ],
+  "python": [
+   "textSha256",
+   "htmlSha256"
+  ]
+ }
+}

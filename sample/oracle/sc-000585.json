@@ -1,0 +1,71 @@
+{
+ "corpusId": "sc-000585",
+ "expected": {
+  "subject": "Re: ярмарка облаков",
+  "from": [
+   {
+    "name": "Елена Соколов",
+    "address": "elena.sokolov@ixadonix.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "amirskii@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "amirskii@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "date": "2008-04-18T16:12:31.000Z",
+  "messageId": "<94688297.4059741@ixadonix.sc.imapkit.com>",
+  "inReplyTo": "<01l61q2b8820617881f14g87330u581863d6265k509d@sevvama.example>",
+  "references": [
+   "<v9774mv33084388736v2n5j5h43nk579ah5e94j046i4@sevvama.example>",
+   "<7447539o8559932956c6w5583e2pg97986167oz0m826@sevvama.example>",
+   "<l5594xl88137526486y9j1lk51u60147m521042500j@sevvama.example>",
+   "<s2683vi09631750934r76a8lgy7i90868954n14j6w8u@sevvama.example>",
+   "<l0343hq39418885144z589l368ht03a536m65s17kgv1@sevvama.example>",
+   "<f9w88r078084236607h3o99f3y2z28687w9425w1vl9y@sevvama.example>",
+   "<cyw447455809101671n72yrw6q7o0v676465460y46@sevvama.example>",
+   "<x7993ia02899579010e65xzp8owq2980w73y9pr0e004@sevvama.example>",
+   "<97d99u1p5404162128x69m77m6vz7q6ls25w8v193808@sevvama.example>",
+   "<cea26e6d-e61c-fb81-5893-c8c50b2af7a1@ralgaix.example>",
+   "<01l61q2b8820617881f14g87330u581863d6265k509d@sevvama.example>"
+  ],
+  "textSha256": "ac0d4907306ad54314a036c6d14709d6e154cd409cffd6e6db0cc11310cbc865",
+  "htmlSha256": "5137e697585de3b0e0fd1aebf4920e0e2440c1a25e17a4620813c0ebebdea831",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1034,
+    "sha256": "6e417bbee5e7f29c65dc09ad4f07ab5f93e40f81e31b88e96bfbade17b9c026d",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "UTF-8",
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1536,
+    "sha256": "59fd9ddebf3e081c57a2f481e8d1b78a16249f2a5103c99d5b92681f6340e384",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

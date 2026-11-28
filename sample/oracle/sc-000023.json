@@ -1,0 +1,200 @@
+{
+ "corpusId": "sc-000023",
+ "expected": {
+  "subject": "Nubes de papel",
+  "from": [
+   {
+    "name": "Ruth Gledwick",
+    "address": "ruth@zendodal.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "laura.lindridge85@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "tbradfield@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "skellshaw@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   },
+   {
+    "name": "",
+    "address": "samuelwickden@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "oliver@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "samuel.quenmore@norvadal.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "rachelwickden@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "ruth_fairshaw@ulkoora.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "grace.quenfield24@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "ruth.kellmore21@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "qtjne.kllqiye.450@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "lucy.elmford@lumlidal.example"
+   },
+   {
+    "name": "",
+    "address": "george.wickwick24@ralseon.example"
+   },
+   {
+    "name": "",
+    "address": "grace@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "pstanmore@lumquist.example"
+   },
+   {
+    "name": "",
+    "address": "rachel@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "rachel.hartford@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "samuelbradley@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "bcjjezjb491@jorseia.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "henry.stanwick87@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "chloestanford@telniro.example"
+   },
+   {
+    "name": "",
+    "address": "chloe@varseora.example"
+   },
+   {
+    "name": "",
+    "address": "grace_quenwell@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "lucy_ashwick@delliora.example"
+   },
+   {
+    "name": "",
+    "address": "laura_wickmore@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "rachelgledshaw@ulralen.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "adam_pellfield@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "lucy.fairden23@ixagaia.example"
+   },
+   {
+    "name": "",
+    "address": "laura_hartwick@zenraix.example"
+   },
+   {
+    "name": "",
+    "address": "emma.thornley37@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "chloemormore@kelravia.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "james.elmden94@jorlost.example"
+   },
+   {
+    "name": "",
+    "address": "ocorridge@fentaex.example"
+   },
+   {
+    "name": "",
+    "address": "olivia@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "afairwick@jorvavia.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-05-08T15:27:16.000Z",
+  "messageId": "<81464911227852.01452.nspie@lumgast.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "eaa27f59b4f81fde3eb261c92d515a7a605e1bc4ad08840a0869d73172c8deb1",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "aruanne-5649-õ.doc",
+    "contentType": "application/msword",
+    "size": 115200,
+    "sha256": "a836fc247965f64bc03bc735ad20e5927480c947f8c1871b4a2de144e17f06ce"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": "<>",
+    "size": 106,
+    "sha256": "07b891ecc925fd7842e4774fe1f2840d4aceab5810176bb9f85cea108a317b87",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/msword",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "aruanne-5649-õ.doc",
+    "contentId": null,
+    "size": 115200,
+    "sha256": "a836fc247965f64bc03bc735ad20e5927480c947f8c1871b4a2de144e17f06ce"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

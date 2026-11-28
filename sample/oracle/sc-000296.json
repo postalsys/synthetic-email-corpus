@@ -1,0 +1,59 @@
+{
+ "corpusId": "sc-000296",
+ "expected": {
+  "subject": "Ulnima kuukiri",
+  "from": [
+   {
+    "name": "Ulnima",
+    "address": "siim_varmets@ulnima.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "siim_varmets@ulnima.example"
+   }
+  ],
+  "date": "2007-05-21T01:03:22.000Z",
+  "messageId": "<hdoybc.gt6lgi@jorliora.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "448f61554175d3b21a51e9db42aca2cf9e935332daf4e0d371802090dfd55761",
+  "htmlSha256": "3cd747636761a0f1f40aa7f70ec2fc0c9d559295c29b2f710bf7d793301f682d",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 3465,
+    "sha256": "d0ec0ad553dba66fdba7e829b72123125ef15db856724c4144910b5baa06f0e3",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 15820,
+    "sha256": "1add000c8f042dd4b2295f618ea4d26d3645f95e19cbf6277f2072e946df9e65",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

@@ -1,0 +1,87 @@
+{
+ "corpusId": "sc-001214",
+ "expected": {
+  "subject": "Delivery Notice: Sample Message Returned",
+  "from": [
+   {
+    "name": "",
+    "address": "mailer-daemon@zenlomo.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "kalle@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2009-05-11T18:47:19.000Z",
+  "messageId": "<59174123971399.Q61407W4A4O3@zenlomo.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "887ff4befa23fd0bd4674cf0e114cb6c1bc5630d23744da11dc5a6480f9d7747",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": null,
+    "contentType": "message/delivery-status",
+    "size": 388,
+    "sha256": "41fa69dd778e4b10cb28f05e1e0f20e49be433855e285b6ee5968a80a0510e41"
+   },
+   {
+    "filename": null,
+    "contentType": "text/rfc822-headers",
+    "size": 1949,
+    "sha256": "9d03d65e79573b37b470be66ae6aea91741ed368bfc778cb6da51ce595cca247"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 545,
+    "sha256": "73ba70f4056624bd86cda8ec22e81998cbf50b46e904eaa136f46bcacdd25870",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "message/delivery-status",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 388,
+    "sha256": "41fa69dd778e4b10cb28f05e1e0f20e49be433855e285b6ee5968a80a0510e41"
+   },
+   {
+    "path": "2",
+    "contentType": "text/rfc822-headers",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1949,
+    "sha256": "9d03d65e79573b37b470be66ae6aea91741ed368bfc778cb6da51ce595cca247"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "mailparser": [
+   "attachmentCount"
+  ],
+  "postalMime": [
+   "textSha256"
+  ],
+  "python": [
+   "textSha256"
+  ]
+ }
+}

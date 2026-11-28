@@ -1,0 +1,54 @@
+{
+ "corpusId": "sc-000395",
+ "expected": {
+  "subject": "Teltatori töötoa laudade paigutus",
+  "from": [
+   {
+    "name": "Kalle Haloja",
+    "address": "khaloja@teltator.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "kati_vararu@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-07-30T12:30:12.000Z",
+  "messageId": "<59q189968928443557r156jp3w7v569956ew744q0w1h@sevvama.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "b01d67ca35aec86bc8c5697dc169de1c2b4626093e4b3ac36f70a6c1536fc8d5",
+  "htmlSha256": "7d91bfbd78988c2e219f1064f7dfd518334b635fef63f56268b0f4d10c04836f",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 482,
+    "sha256": "27ae22ba4d8689dc0197ae68b659791d31bda3f9609713dc74a4471099521d99",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 515,
+    "sha256": "f1ae7dd4beddbdf9769523734c91fc90f4130ef14ae0d4cb71501416a413a849",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

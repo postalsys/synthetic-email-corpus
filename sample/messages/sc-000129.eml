@@ -1,0 +1,89 @@
+X-GM-THRID: 3281658840428382767
+X-Gmail-Received: 8fc34f122fbec8a6189781d81b369ee1b2850b2d
+Delivered-To: samuel.standen@veldoon.example
+Received: by 70.67.595.4 with SMTP id z1ov65348atb;        Wed, 31 May 2006
+ 09:27:53 -0700 (PDT)
+Received: by 10.48.48.7 with SMTP id q6yz108986pff;        Wed, 31 May 2006
+ 09:27:51 -0700 (PDT)
+Return-Path: <mark_stanfield@sevtaia.example>
+Received: from sevtaia.example (sevtaia.example [192.0.2.130])        by
+ kavrator.example with SMTP id a34xe687216yps.6915.217.71.217.03.30;
+ Wed, 31 May 2006 09:27:51 -0700 (PDT)
+Received-SPF: pass (teltator.sc.imapkit.com: best guess record for domain
+ of mark_stanfield@sevtaia.example designates 192.0.2.130 as permitted
+ sender)
+Received: (qmail 99146 invoked from network); 31 May 2006 16:27:42 -0000
+Received: from localhost by sevtaia.example	with SpamAssassin (version
+ 3.0.3);	Wed, 31 May 2006 19:27:42 +0300
+From: samuel_fairmore@sortaex.example
+To: samuel.standen@veldoon.example
+Subject: ***SPAM*** [Sortaex] Pocket Kite Weekend Special
+Date: Wed, 31 May 2006 19:21:07 +0300
+Message-Id: <1365423024.939978.34812.cwyqruztzc@sevtaia.example>
+X-Spam-Flag: YES
+X-Spam-Checker-Version: UohwBnsxeajy 5.8.7 (8203-19-94) on sevtaia.example
+X-Spam-Level: ***
+X-Spam-Status: Yes, upnof=3.4 lunyhcan=3.0
+ twfab=PQH,LH_QRGA_ULQL,	CNCC_JTQWPRR_LAWHG dqpoqcxsz=eyrqxvai qrinnbq=5.8.7
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="----------=_464Y8I21.N2797K64"
+
+This is a multi-part message in MIME format.
+
+------------=_464Y8I21.N2797K64
+Content-Type: text/plain
+Content-Disposition: inline
+Content-Transfer-Encoding: 8bit
+
+The mail filter on "sevtaia.example" has
+flagged the note below as a possible unsolicited promotion. The full flyer
+is attached so you can look it over or use it to sort
+similar mail next time. For help with mail filtering, contact
+the local mail administrator.
+
+Content preview:  Sortaex pocket kite weekend special:
+  Featured color: Plum Stripe Flyer enquiries: samuel@bramuora.example [...] 
+
+Content analysis details:   (4.1 points, 3.0 required)
+
+ pts rule name              description
+---- ---------------------- --------------------------------------------------
+ 1.2 BULK_LAYOUT            Message resembles a promotional flyer
+ 2.1 OFFER_HEADING          Subject highlights a limited-time special
+ 0.8 REPLY_LABEL            Body lists a separate address for enquiries
+
+
+
+------------=_464Y8I21.N2797K64
+Content-Type: message/rfc822; x-spam-type=original
+Content-Description: Attached flyer before mail filtering
+Content-Disposition: inline
+Content-Transfer-Encoding: 8bit
+
+Received: from unknown (HELO sevtaia.example) (192.0.2.135)  by mail with
+ SMTP; 31 May 2006 16:27:39 -0000
+Received: (nullmailer pid 18265 invoked by uid 33);	Wed, 31 May 2006
+ 16:21:07 -0000
+To: samuel.standen@veldoon.example
+Subject: [Sortaex] Pocket Kite Weekend Special
+X-PHP-Script: sortaex.example/mf-qbycw/xreey.eqx qsv 635.6.6.167
+MIME-Version: 1.0
+From: samuel_fairmore@sortaex.example
+Content-Type: text/plain; charset="UTF-8"
+Date: Wed, 31 May 2006 19:21:07 +0300
+Message-Id: <1365423024.939978.34812.cwyqruztzc@sevtaia.example>
+
+
+Sortaex pocket kite weekend special:
+
+
+
+Featured color: Plum Stripe
+
+
+
+Flyer enquiries: samuel@bramuora.example
+
+
+
+------------=_464Y8I21.N2797K64--

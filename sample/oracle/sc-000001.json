@@ -1,0 +1,448 @@
+{
+ "corpusId": "sc-000001",
+ "expected": {
+  "subject": "Sorsedal's Pocket Parade: the Lantern Issue",
+  "from": [
+   {
+    "name": "Henry Lindden",
+    "address": "henry@sorsedal.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "oliviaashwick@sorsedal.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2003-09-30T06:10:34.000Z",
+  "messageId": "<1612483047.9201.0.hqtkw@jorseia.sc.imapkit.com>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "19f43b69a3b99cc778668d991afdcbb1cf03f72008e1f47138bce50749d9a39e",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 337,
+    "sha256": "b8b54625fc648d68efdd2617901785f28620de1c9331df745d784f394f4177b4"
+   },
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 186,
+    "sha256": "2d73b8ded15d2bfc99a44b73ec982c24c1bd899321a5abb18771baf9b5c4753d"
+   },
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 79,
+    "sha256": "6c049b94e98161655d97a62720895702684198d31fceba0cd7369591bf6cc21c"
+   },
+   {
+    "filename": "invoice.gz",
+    "contentType": "application/x-gzip",
+    "size": 860,
+    "sha256": "02c2e0aeb846e9dc2d177d0e65d3692ede68d521bf5435883440d3ccab778c2d"
+   },
+   {
+    "filename": "agenda.gz",
+    "contentType": "application/x-gzip",
+    "size": 869,
+    "sha256": "bbaf09430c22e4a503b125e1c63168e9e553445cd436db50d6a7cecbcb3ce429"
+   },
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 396,
+    "sha256": "3fb5f2fd945eca557b6a6d6abfe2462105a303647466683ac2c4ee2d90ec0305"
+   },
+   {
+    "filename": "budget-8901.gz",
+    "contentType": "application/x-gzip",
+    "size": 861,
+    "sha256": "4f9aba7fabcc873719afebb5424220248860e6a301054303a1a731ea70f30891"
+   },
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 526,
+    "sha256": "dbe8a95588f64c8b5c7cd6537d784a0e854d5e877c3a47c001b94976820162fd"
+   },
+   {
+    "filename": null,
+    "contentType": "application/x-gzip",
+    "size": 859,
+    "sha256": "099e2b50d65f28acfcb2b7e61213786e7dc60ff5ad3549e1a3fc00dc9b8edd80"
+   },
+   {
+    "filename": null,
+    "contentType": "text/html",
+    "size": 324,
+    "sha256": "f450e6dc2955469aba851b6e498595567f2a7e99d04767a64867760b2e4119cb"
+   },
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 59,
+    "sha256": "1a3509113a19aa3fbf8e8bff783f829dc9b50661856584eea246d383eec4ac99"
+   },
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 61,
+    "sha256": "5af9a8c13e42277dfadaa66a09f68825d3d86a5dd4428754fce02bc82ff029b8"
+   },
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 68,
+    "sha256": "dbecaf20aac3eeeef678c1068d84c1cdd1ab0072c995363fb8cbf9f9baf30bea"
+   },
+   {
+    "filename": null,
+    "contentType": "text/html",
+    "size": 808,
+    "sha256": "64e983ddd3be047a1aac49616d2468bc4314e248f2e200608437bded86b6f80b"
+   },
+   {
+    "filename": "scan.html",
+    "contentType": "text/html",
+    "size": 202,
+    "sha256": "6f417dee5bd72a5da0f9068a31163ddb8c6ad02bd92ca13b97f8a7ec8295eff4"
+   },
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 1429,
+    "sha256": "c5d3ff95ca8f2b301e8e58dda32e7539aac9d1260964196b4337098619c57976"
+   },
+   {
+    "filename": null,
+    "contentType": "text/html",
+    "size": 1894,
+    "sha256": "21cb067676868ba827a6328cd84de771858732ed5c46e7bd6b053a48872f88f4"
+   },
+   {
+    "filename": "contract-6267.png",
+    "contentType": "image/png",
+    "size": 315,
+    "sha256": "12be1e000661760154e3cca6a1d23037cd49327a9d49306eae5ff087e8faef40"
+   },
+   {
+    "filename": "agenda.gif",
+    "contentType": "image/gif",
+    "size": 158,
+    "sha256": "d05b9b0394e1755547743cb1292e4a6b03d691fcfaf84199962b24ed403936f4"
+   },
+   {
+    "filename": "scan.asc",
+    "contentType": "application/pgp-signature",
+    "size": 331,
+    "sha256": "2201c85e0784320ae0895b4cdfd981b68f3cc61e77b8771e3b2c361bef895fe7"
+   },
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 845,
+    "sha256": "00d27633b6bc7fe1519292d2edd7c2775e30c06371e742c21fe33041c777d99c"
+   },
+   {
+    "filename": null,
+    "contentType": "text/html",
+    "size": 1246,
+    "sha256": "f0516feaacdf712f311f41a1b7494a33b1fe46a712bfedd04933298be32794e9"
+   },
+   {
+    "filename": null,
+    "contentType": "image/gif",
+    "size": 198,
+    "sha256": "5b50e78908bf5a70c3d95550b56c50251aca45c97e0e90fd7da17fcb93d60fbb"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "US-ASCII",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 651,
+    "sha256": "8e3996559e999ef504766dbbbaa663281a45c5a9a259043e20f2e146571715f2",
+    "body": true
+   },
+   {
+    "path": "1.m",
+    "contentType": "text/plain",
+    "charset": "US-ASCII",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 337,
+    "sha256": "b8b54625fc648d68efdd2617901785f28620de1c9331df745d784f394f4177b4"
+   },
+   {
+    "path": "2.m.0",
+    "contentType": "text/plain",
+    "charset": "US-ASCII",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 186,
+    "sha256": "2d73b8ded15d2bfc99a44b73ec982c24c1bd899321a5abb18771baf9b5c4753d"
+   },
+   {
+    "path": "2.m.1.m.0",
+    "contentType": "text/plain",
+    "charset": "US-ASCII",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 79,
+    "sha256": "6c049b94e98161655d97a62720895702684198d31fceba0cd7369591bf6cc21c"
+   },
+   {
+    "path": "2.m.1.m.1",
+    "contentType": "application/x-gzip",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "invoice.gz",
+    "contentId": null,
+    "size": 860,
+    "sha256": "02c2e0aeb846e9dc2d177d0e65d3692ede68d521bf5435883440d3ccab778c2d"
+   },
+   {
+    "path": "3.m",
+    "contentType": "application/x-gzip",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "agenda.gz",
+    "contentId": null,
+    "size": 869,
+    "sha256": "bbaf09430c22e4a503b125e1c63168e9e553445cd436db50d6a7cecbcb3ce429"
+   },
+   {
+    "path": "4.m.0",
+    "contentType": "text/plain",
+    "charset": "US-ASCII",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 396,
+    "sha256": "3fb5f2fd945eca557b6a6d6abfe2462105a303647466683ac2c4ee2d90ec0305"
+   },
+   {
+    "path": "4.m.1",
+    "contentType": "application/x-gzip",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "budget-8901.gz",
+    "contentId": null,
+    "size": 861,
+    "sha256": "4f9aba7fabcc873719afebb5424220248860e6a301054303a1a731ea70f30891"
+   },
+   {
+    "path": "5.m.0",
+    "contentType": "text/plain",
+    "charset": "US-ASCII",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 526,
+    "sha256": "dbe8a95588f64c8b5c7cd6537d784a0e854d5e877c3a47c001b94976820162fd"
+   },
+   {
+    "path": "5.m.1",
+    "contentType": "application/x-gzip",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": null,
+    "contentId": null,
+    "size": 859,
+    "sha256": "099e2b50d65f28acfcb2b7e61213786e7dc60ff5ad3549e1a3fc00dc9b8edd80"
+   },
+   {
+    "path": "6.m.0",
+    "contentType": "text/html",
+    "charset": "utf-8",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 324,
+    "sha256": "f450e6dc2955469aba851b6e498595567f2a7e99d04767a64867760b2e4119cb"
+   },
+   {
+    "path": "6.m.1",
+    "contentType": "text/plain",
+    "charset": "US-ASCII",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 59,
+    "sha256": "1a3509113a19aa3fbf8e8bff783f829dc9b50661856584eea246d383eec4ac99"
+   },
+   {
+    "path": "7.m.0",
+    "contentType": "text/plain",
+    "charset": "US-ASCII",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 61,
+    "sha256": "5af9a8c13e42277dfadaa66a09f68825d3d86a5dd4428754fce02bc82ff029b8"
+   },
+   {
+    "path": "7.m.1",
+    "contentType": "text/plain",
+    "charset": "US-ASCII",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 68,
+    "sha256": "dbecaf20aac3eeeef678c1068d84c1cdd1ab0072c995363fb8cbf9f9baf30bea"
+   },
+   {
+    "path": "8.m.0",
+    "contentType": "text/html",
+    "charset": "utf-8",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 808,
+    "sha256": "64e983ddd3be047a1aac49616d2468bc4314e248f2e200608437bded86b6f80b"
+   },
+   {
+    "path": "8.m.1",
+    "contentType": "text/html",
+    "charset": "UTF-8",
+    "transferEncoding": "8bit",
+    "disposition": "attachment",
+    "filename": "scan.html",
+    "contentId": null,
+    "size": 202,
+    "sha256": "6f417dee5bd72a5da0f9068a31163ddb8c6ad02bd92ca13b97f8a7ec8295eff4"
+   },
+   {
+    "path": "9.m.0.0.0.0",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1429,
+    "sha256": "c5d3ff95ca8f2b301e8e58dda32e7539aac9d1260964196b4337098619c57976"
+   },
+   {
+    "path": "9.m.0.0.0.1",
+    "contentType": "text/html",
+    "charset": "utf-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1894,
+    "sha256": "21cb067676868ba827a6328cd84de771858732ed5c46e7bd6b053a48872f88f4"
+   },
+   {
+    "path": "9.m.0.0.1",
+    "contentType": "image/png",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "contract-6267.png",
+    "contentId": "<3905865820.0410.66.tljmm@jorseia.sc.imapkit.com>",
+    "size": 315,
+    "sha256": "12be1e000661760154e3cca6a1d23037cd49327a9d49306eae5ff087e8faef40"
+   },
+   {
+    "path": "9.m.0.1",
+    "contentType": "image/gif",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "agenda.gif",
+    "contentId": null,
+    "size": 158,
+    "sha256": "d05b9b0394e1755547743cb1292e4a6b03d691fcfaf84199962b24ed403936f4"
+   },
+   {
+    "path": "9.m.1",
+    "contentType": "application/pgp-signature",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": "scan.asc",
+    "contentId": null,
+    "size": 331,
+    "sha256": "2201c85e0784320ae0895b4cdfd981b68f3cc61e77b8771e3b2c361bef895fe7"
+   },
+   {
+    "path": "10.m.0",
+    "contentType": "text/plain",
+    "charset": "US-ASCII",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 845,
+    "sha256": "00d27633b6bc7fe1519292d2edd7c2775e30c06371e742c21fe33041c777d99c"
+   },
+   {
+    "path": "10.m.1.0",
+    "contentType": "text/html",
+    "charset": "utf-8",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1246,
+    "sha256": "f0516feaacdf712f311f41a1b7494a33b1fe46a712bfedd04933298be32794e9"
+   },
+   {
+    "path": "10.m.1.1",
+    "contentType": "image/gif",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": null,
+    "contentId": "<2420461836.9418.85.kpvbq@jorseia.sc.imapkit.com>",
+    "size": 198,
+    "sha256": "5b50e78908bf5a70c3d95550b56c50251aca45c97e0e90fd7da17fcb93d60fbb"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "mailparser": [
+   "attachmentCount"
+  ],
+  "postalMime": [
+   "attachmentCount",
+   "textSha256",
+   "htmlSha256"
+  ],
+  "python": [
+   "attachmentCount",
+   "textSha256",
+   "htmlSha256"
+  ]
+ }
+}

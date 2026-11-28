@@ -1,0 +1,60 @@
+{
+ "corpusId": "sc-000052",
+ "expected": {
+  "subject": "Fwd: pilvevimplite päev",
+  "from": [
+   {
+    "name": "Tiiu Põlsalu",
+    "address": "tpolsalu@jorseia.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-10-18T18:29:45.000Z",
+  "messageId": "<88310678773705.529H79W7H2@sevkoro.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "4c43fbcb42736b0b9e2117098174ebd5008bf015e7c3def8b45e2cc2abc72582",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "esitlus.xls",
+    "contentType": "application/vnd.ms-excel",
+    "size": 105984,
+    "sha256": "afc812ab4d7d6584a33c804edc7de6c2b4bd4b0c318c5519f9c8794dc47ebc57"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 3090,
+    "sha256": "2e6395c61c37b2dc51bbc29798fc7980984c6efb1c5fc79c0c0ada0406cbbab9",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/vnd.ms-excel",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "esitlus.xls",
+    "contentId": null,
+    "size": 105984,
+    "sha256": "afc812ab4d7d6584a33c804edc7de6c2b4bd4b0c318c5519f9c8794dc47ebc57"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

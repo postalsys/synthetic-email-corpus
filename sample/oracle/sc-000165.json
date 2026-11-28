@@ -1,0 +1,54 @@
+{
+ "corpusId": "sc-000165",
+ "expected": {
+  "subject": "Ralmusti paberilinnud on kohal",
+  "from": [
+   {
+    "name": "Ralmust",
+    "address": "kati_vararu@ralmust.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-06-18T16:51:03.000Z",
+  "messageId": "<5500543.8282370985942.FctcOhrt.hthf@ralmust.sc.imapkit.com>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "8f9affcb20174965bd5a1b8b72e6fe3d469afe10fa8bd8c3464d9b6ceddcda36",
+  "htmlSha256": "e0c5af3dceb0bc9bee10e28003fd59c442779db4a14f4db9932fddeadc1781d6",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 875,
+    "sha256": "cb017c04f1fed7f55966c09931ab017126612e716e0418675c8006c757029d3c",
+    "body": true
+   },
+   {
+    "path": "0.1.0",
+    "contentType": "text/html",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1016,
+    "sha256": "feccd476983cf9c0bee056abdff323d969a1418ad88482c84e448ecb74486db8",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000207",
+ "expected": {
+  "subject": "Töölehe valmimine",
+  "from": [
+   {
+    "name": "",
+    "address": "info@sevloia.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-12-17T13:39:43.000Z",
+  "messageId": "<921752520844.sMQGHqSt185479@brariix.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "0ffd777c5e03923b8105096061acb80c3f4434b4375d9212c9c6f5df30a562e6",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "binary",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 147,
+    "sha256": "a17d090f71a272b944a8ac96b52ac39c3e57a10bba745744490022778ef79f69",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

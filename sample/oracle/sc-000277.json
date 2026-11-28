@@ -1,0 +1,54 @@
+{
+ "corpusId": "sc-000277",
+ "expected": {
+  "subject": "Veldooni sügisnäituse postkaardid",
+  "from": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "info@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-12-14T09:13:27.000Z",
+  "messageId": "<!&!BRYOHEUWHWJMRSIMVGRGFT4cnhIGODEHovABZ1fJ9FlRpRVVMIOXCBAZvCEZk8dFnR4zplK/vU2SEPUKJJ==@teltator.sc.imapkit.com>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "b720bc61a716eb4174725c0f948577bec479165dc45fa29c738bb9a00d75363f",
+  "htmlSha256": "ffcc1ab24ed44f1012b053c0d45c32dc1bd660fa54d68e65b1bc90e259981dfa",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "windows-1257",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 177,
+    "sha256": "e22ddd57008abd67d0ad22f9307e1c05fd04067f94a25d9104c7b16713c24a3f",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "windows-1257",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1902,
+    "sha256": "ec81a437a89ec62db0afce5d9042bb7a4ea7f81d22d519f652488c9d52aaa662",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

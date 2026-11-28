@@ -1,0 +1,54 @@
+{
+ "corpusId": "sc-000911",
+ "expected": {
+  "subject": "HAND BOOKBINDING & DECORATIVE PAPER ARTS",
+  "from": [
+   {
+    "name": "",
+    "address": "omorford@tamraia.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Tamraia",
+    "address": "newsletter@tamraia.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "omorford@tamraia.sc.imapkit.com"
+   }
+  ],
+  "date": "2008-08-28T22:50:59.000Z",
+  "messageId": "<54036248157115.AD930506205@braseix.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": null,
+  "htmlSha256": "c3261b2dca0039ddd1050cd09fdf6b4761b334908412ac895d2ff0575cc8d841",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 20430,
+    "sha256": "f48ab784afffdecdbc2aebbcde4103ab8264b05ea2f57615621bf661badc5e8a",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "postalMime": [
+   "textSha256"
+  ],
+  "python": [
+   "textSha256"
+  ]
+ }
+}

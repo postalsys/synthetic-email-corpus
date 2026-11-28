@@ -1,0 +1,72 @@
+{
+ "corpusId": "sc-000143",
+ "expected": {
+  "subject": "[Fwd: Kite Fair]",
+  "from": [
+   {
+    "name": "Oliver Stanmore",
+    "address": "ostanmore@ralsero.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-06-29T19:15:11.000Z",
+  "messageId": "<516944IE.72874@ralsero.sc.imapkit.com>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "4561edc0c1bb54486c25c230b89a7324a39a13de64bf8338464685de24eb1e22",
+  "htmlSha256": "65a6b94036ccdbcf0097b906225b49ba48c94cf922cd6bb93202ac374721037e",
+  "attachments": [
+   {
+    "filename": "overview.jpg",
+    "contentType": "image/pjpeg",
+    "size": 47915,
+    "sha256": "572a10cd7ad11495fbb889c3d00f52a04d011694998f2570c272333302c11e66"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "windows-1257",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 197,
+    "sha256": "02dd773d527fbbbc51b9bdfddde97c2b91ad19eb00e1857427c459426c470645",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "text/html",
+    "charset": "windows-1257",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1026,
+    "sha256": "852582efb9367a227cfb66d7ce6d39462e39dc567a17f499b47ed11433c1ac5e",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "image/pjpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "inline",
+    "filename": "overview.jpg",
+    "contentId": null,
+    "size": 47915,
+    "sha256": "572a10cd7ad11495fbb889c3d00f52a04d011694998f2570c272333302c11e66"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

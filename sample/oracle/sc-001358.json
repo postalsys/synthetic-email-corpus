@@ -1,0 +1,63 @@
+{
+ "corpusId": "sc-001358",
+ "expected": {
+  "subject": null,
+  "from": [],
+  "to": [],
+  "cc": [],
+  "replyTo": [],
+  "date": null,
+  "messageId": null,
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "552315d5d7056fc906cf8f2ac83d34573b6693233d676e33569e27e143afab88",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": null,
+    "contentType": "application/vnd.apple.mail+todo",
+    "size": 1219,
+    "sha256": "e9f8b9de627746ea04df6bb60b24bc0b203d335d6d3f0c12b704a16185699dc4"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "WINDOWS-1257",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 334,
+    "sha256": "d986ba9ad66c49a820c1ae424933e26315d043a35c56853073184bea58384047",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/vnd.apple.mail+todo",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1219,
+    "sha256": "e9f8b9de627746ea04df6bb60b24bc0b203d335d6d3f0c12b704a16185699dc4"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "mailparser": [
+   "date",
+   "messageId"
+  ],
+  "postalMime": [
+   "messageId"
+  ],
+  "python": [
+   "subject",
+   "messageId",
+   "attachmentCount"
+  ]
+ }
+}

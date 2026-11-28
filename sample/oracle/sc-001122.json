@@ -1,0 +1,54 @@
+{
+ "corpusId": "sc-001122",
+ "expected": {
+  "subject": "Tamtaix preview: the Pocket Parade is here",
+  "from": [
+   {
+    "name": "Tamtaix",
+    "address": "chloe.gledford@tamtaix.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "kalle@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2009-01-20T02:47:04.000Z",
+  "messageId": "<07510237803281.8PHUNX32UT@calquist.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "70663064126562ce740d81686900d5b2c0016cfbd681a368bf75fef2b8ee4094",
+  "htmlSha256": "fa70247012795810a6afe872ae08e3f1062d638754a45e32b0db762c3d0c68fb",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "utf-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 2232,
+    "sha256": "10c3b2e81fb514c70e02487ad7c4095533f8e3ef95b5ef9b0b4a06e617cc508a",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "utf-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 7078,
+    "sha256": "2e590f891ada1dd202636e542e86b4b2968249adcd8e92439f686a7262cce1c3",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

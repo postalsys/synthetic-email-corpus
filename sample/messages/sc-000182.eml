@@ -1,0 +1,364 @@
+X-GM-THRID: 1277279323084542211
+X-Gmail-Labels: calgamo
+X-Gmail-Received: a49f979e85e3edb817a0307f0715749c24ca2eb3
+Delivered-To: samuel.standen@veldoon.example
+Received: by 08.60.872.1 with SMTP id f9uj93164iet;        Fri, 06 Oct 2006
+ 03:09:14 -0700 (PDT)
+Received: by 93.95.702.7 with SMTP id m0gd437607oqs;        Fri, 06 Oct
+ 2006 03:09:13 -0700 (PDT)
+Return-Path: <peterelmfield@ixanion.example>
+Received: from kavdonix.example (kavdonix.example [203.0.113.189])
+ by kavrator.example with ESMTP id 87hs9576702hcg.5894.467.8.904.906.65;
+ Fri, 06 Oct 2006 03:09:13 -0700 (PDT)
+Received-SPF: neutral (teltator.sc.imapkit.com: 203.0.113.189 is neither
+ permitted nor denied by best guess record for domain of
+ peterelmfield@ixanion.example)
+Received: from INDREKLAPTOP (calkoix.example [198.51.100.189])	by
+ kavdonix.example (Postfix) with ESMTP	id 69c8a32035; Fri, 06 Oct 2006
+ 13:09:06 +0300 (EEST)
+From: "Peter Elmfield" <peterelmfield@ixanion.example>
+To: "Thomas Bradton" <thomas_bradton@telniro.example>,	"Oliver Ashwick"
+ <oliver.ashwick@ixanion.example>, "Jorseia"
+ <mari@jorseia.sc.imapkit.com>,	"Samuel Standen"
+ <samuel.standen@veldoon.example>,	"Jorseia"
+ <peeterpoloja@jorseia.sc.imapkit.com>,	"Urmas Laalill"
+ <urmaslaalill@sordotor.example>,	"Samuel Stanford"
+ <samuel.stanford88@velkoora.example>,	"Kadri Randvere"
+ <krandvere@marseia.example>,	"Urmas Leparu"
+ <urmasleparu@ostrdonix.example>,	"Kadri Saaste"
+ <kadri.saaste@varrima.sc.imapkit.com>,	=?iso-8859-4?B?UmFjaGVsIEdsZWRyaWRnZQ==?=
+ <rachelgledridge@ixanion.example>,	"Margus Kuuaru"
+ <margus@varrima.sc.imapkit.com>, "Ralmust"
+ <dradton@ralmust.sc.imapkit.com>,	"Varrima"
+ <lkalkivi@varrima.sc.imapkit.com>,	"Siim Varsepp"
+ <siim_varsepp@vellion.sc.imapkit.com>, "Varrima"
+ <msilste@varrima.sc.imapkit.com>,	"Varrima"
+ <margus@varrima.sc.imapkit.com>,	"Varrima"
+ <kalle@varrima.sc.imapkit.com>,	=?iso-8859-4?Q?Mari_Lepste?=
+ <mlepste@jorseia.sc.imapkit.com>,	=?iso-8859-4?Q?Varrima?=
+ <spalaru@varrima.sc.imapkit.com>,	=?iso-8859-4?Q?Samuel_Pellridge?=
+ <spellridge@sorquivia.example>,	"Varrima"
+ <maarjapolste@varrima.sc.imapkit.com>,	"Maarja Varvere"
+ <yenusmlcierbz010@varrima.sc.imapkit.com>,	"Siim Siloja"
+ <ssiloja@varrima.sc.imapkit.com>,	"Piret Halsepp"
+ <piret@branimo.example>,	=?iso-8859-4?Q?Ostrloora?=
+ <siim_marlill@ostrloora.example>,	"Varrima"
+ <maripalsepp@varrima.sc.imapkit.com>,	"Adam Kellridge"
+ <adam_kellridge@braravia.example>,	"Ralniro" <info@ralniro.example>,
+ "Delsero" <priit_korkivi@delsero.example>,	"Triin Leparu"
+ <triin.leparu@velkoora.example>, "Velkoora"
+ <siim.kuupuu@velkoora.example>,	"Samuel Corley"
+ <samuel@ixanion.example>,	=?iso-8859-4?Q?Daniel_Kellwell?=
+ <dkellwell@halquion.example>,	"Andres Halkivi"
+ <andreshalkivi@varrima.sc.imapkit.com>,	"Mari Saasalu"
+ <mari.saasalu@ixanion.example>,	"Piret Vararu"
+ <piretvararu@jorseia.sc.imapkit.com>,	"Priit Kuumets"
+ <priit.kuumets16@velkoora.example>,	=?UTF-8?Q?Priit_T=C3=B5noja?=
+ <priit.tonoja@varrima.sc.imapkit.com>,	"Maarja Kuusalu"
+ <maarjakuusalu@velgavia.example>,	"Siim Palkivi"
+ <siim.palkivi32@mardolen.example>,	"Toomas Varoja"
+ <toomasvaroja@velkoora.example>,	"Kati Metspuu"
+ <kati@zenraix.example>,	"Adam Morby" <adammorby@ixanion.example>,	"Kadri
+ Kalaru" <kkalaru@rallion.example>,	=?iso-8859-4?Q?Tiiu_T=F5nmaa?=
+ <tiiutonmaa@varrima.sc.imapkit.com>,	"Varrima"
+ <priit_halpuu@varrima.sc.imapkit.com>,	=?iso-8859-4?B?TJPkzCDF8UqmjgV=?=
+ <mart.poloja79@ixanion.example>,	=?iso-8859-4?B?TJPkzCDF8UqmjgV=?=
+ <mart.poloja79@ixanion.example>,	=?iso-8859-4?Q?Mart_P=F5loja?=
+ <mart.poloja79@ixanion.example>,	<lucy.kellwell33@ralmust.sc.imapkit.com>,
+ <helen_pallill@varrima.sc.imapkit.com>,
+ <kmrx327@varrima.sc.imapkit.com>,	<priit_kaloja@ostrloora.example>,
+ <kmarlill@varrima.sc.imapkit.com>,	<triin.silkivi@varrima.sc.imapkit.com>,
+ <marivarkivi@varrima.sc.imapkit.com>,	<peeterlepmaa@varrima.sc.imapkit.com>,
+ <margus.korsalu87@varrima.sc.imapkit.com>,	<tonu@varrima.sc.imapkit.com>,
+ <ulle.laamets@varrima.sc.imapkit.com>,	<margus_polsalu@velmudal.sc.imapkit.com>,
+ <ywfzubgeo193@varrima.sc.imapkit.com>,	<mari.marmae@varrima.sc.imapkit.com>,
+ <helenkorsepp@varrima.sc.imapkit.com>,	<margus_varmets@varrima.sc.imapkit.com>,
+ <rein_marmets@varrima.sc.imapkit.com>,
+ <urmas@velmudal.sc.imapkit.com>,	<jaan.lepmets90@varrima.sc.imapkit.com>,
+ <helenlaamaa@varrima.sc.imapkit.com>,
+ <priit.saapuu22@zentaix.example>,	<kadrikuuste@ralmust.sc.imapkit.com>,
+ <toomas_kuuaru@varrima.sc.imapkit.com>
+Subject: =?iso-8859-4?Q?FW=3A_kutse_Pilvep=F6=F6rise_laadale?=
+Date: Fri, 06 Oct 2006 13:09:00 +0300
+MIME-Version: 1.0
+Content-Type:
+ multipart/alternative;	boundary="----=_IvufVzjy_197_007E_63D0I4T1.S1CPC586"
+X-Priority: 5 (Lowest)
+X-MSMail-Priority: Low
+X-Mailer: Microsoft Office Outlook, Build 75.7.8317
+Thread-Index: Uptxbdc20vaABfcfS1LH1rK/7D4U6bVFhIgf
+X-MimeOLE: Produced By Microsoft MimeOLE V6.00.2900.2962
+Importance: Low
+Message-Id: <98613693923024.2H4052791X@kavdonix.example>
+
+This is a multi-part message in MIME format.
+
+------=_IvufVzjy_197_007E_63D0I4T1.S1CPC586
+Content-Type: text/plain;	charset="iso-8859-4"
+Content-Transfer-Encoding: quoted-printable
+
+Ixanion kutsub k=F5iki paberist imede austajaid laup=E4eval Pilvep=F6=F6r=
+ise
+laadale. Sel korral tahame koos valmis voltida terve laet=E4ie kirjusid
+muinasjutulinde.
+
+Kava on selline.
+
+Suleoru seltsimaja saalis ootavad k=FClastajaid pikad t=F6=F6lauad, mille=
+l on
+virnade viisi v=E4rvilist paberit. Ukse juures saab iga tulija meie
+
+meistritelt v=E4ikese n=E4idiste lehe. Sealt leiab juhised nii unise
+vikerkaarekure kui ka kelmika t=E4pisaba voltimiseks. Lisaks ootab akna a=
+ll,
+
+kahe riiuli vahel, =FCllatuste korv.
+
+Korvist v=F5ib kinnisilmi v=F5tta =FChe sedeli, mille peale on joonistatu=
+d
+linnule m=F5eldud m=FCts. Meistrid n=E4itavad, kuidas ka k=F5ige uhkem to=
+rnk=FCbar
+paari voldiga valmis teha.
+
+Nii saab iga paberist lind endale isemoodi ilme. Kas v=F5i kolm sulge k=
+=FCbara
+k=FClge!
+
+Uhiuue linnu v=F5ib koju kaasa v=F5tta v=F5i riputada saali lae alla teis=
+te
+sekka. Riputamise eest hoolitseb meie meeskond, kes s=E4tib iga linnu ken=
+asti
+n=E4htavale.
+
+Esimene voltimisring algab kell =FCksteist ja j=E4rgmine t=E4pselt tund h=
+iljem.
+Mida enam tiivulisi meie lae alla koguneb, seda kirjumaks muutub parv.
+Milline lind seekord k=F5ige pikema saba saab, selgub alles p=E4rast viim=
+ase
+t=F6=F6laua kokkupanekut.
+
+Praegu ei oska me veel arvata sedagi, kas tagasihoidliku halli sulekuuega
+linnu k=F5rvale satub istuma m=F5ni siiruviiruline tegelane, kes kannab
+
+k=F5vera noka otsas pisikest paberist vihmavarju.
+
+Kutse on k=F5igile.
+
+K=F5ige vahvam on voltida suure seltskonnaga, kus saab naabrilt m=F5ne uu=
+e nipi
+=F5ppida. Oleme j=E4tnud m=F5lemasse ringi vabu kohti ka neile, kes alles=
+ teevad
+oma esimest
+paberlindu. Paberid ja paelad on kohapeal olemas ning enne igat ringi
+n=E4itab juhendaja k=F5igile p=F5hilised v=F5tted ette.
+
+L=E4hemat teavet ja n=E4idiste pilte leiad aadressilt
+
+https://l.sc.imapkit.com/sc-000182/1 [https://l.sc.imapkit.com/sc-000182/=
+1]
+. Kui tead veel m=F5nd voltimishuvilist, kutsu temagi kaasa.
+
+R=F5=F5msa tervitusega
+
+S=E4de
+
+--~----~-------~--~------~--------~-----~----~--~----
+
+Kellford teade j=F5udis sinuni, sest oled Ixanioni postiloendi ?Suleoru
+meisterdajad? tellijate hulgas.
+
+Listi kirjutamiseks saada kiri aadressile triin@zenmeix.sc.imapkit.com
+
+Listist lahkumiseks saada kiri aadressile
+kallerandmets@zenmeix.sc.imapkit.com
+
+Listi muud v=F5imalused leiad siit: https://l.sc.imapkit.com/sc-000182/2
+
+-~--------~------~--~------~----~------~----~----~---
+
+------=_IvufVzjy_197_007E_63D0I4T1.S1CPC586
+Content-Type: text/html;	charset="iso-8859-4"
+Content-Transfer-Encoding: quoted-printable
+
+<html xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-mi=
+crosoft-com:office:office" xmlns:w=3D"urn:schemas-microsoft-com:office:wo=
+rd" xmlns=3D"http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta http-equiv=3DContent-Type content=3D"text/html; ixfoswt=3Duff-3459-=
+1">
+<meta name=3DGenerator content=3D"Zqrgejjoo Egza 36 (qeycdtlk arbcov)">
+<style>
+<!--
+ /* Qheuc Wsozgfwzitw */
+ p.CfbMtocmf, li.CfbMtocmf, div.CfbMtocmf
+	{margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman";}
+a:link, span.LwcOtluqjyfr
+	{color:blue;
+	text-decoration:underline;}
+a:visited, span.YdrJboyvndcmBsazajfo
+	{color:blue;
+	text-decoration:underline;}
+p.MxsXvjbHht, li.MxsXvjbHht, div.MxsXvjbHht
+	{margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman";}
+span.NzlmwUhfgd44
+	{mso-style-type:personal;
+	font-family:"Courier New";
+	color:black;
+	font-weight:normal;
+	font-style:normal;
+	text-decoration:none none;}
+span.SnzzbVktsz26
+	{mso-style-type:personal;
+	font-family:Arial;
+	color:navy;}
+span.JopslHjczn39
+	{mso-style-type:personal;
+	font-family:Arial;
+	color:navy;}
+span.AliluGrnpd76
+	{mso-style-type:personal;
+	font-family:Arial;
+	color:navy;}
+span.HpazwKaagm19
+	{mso-style-type:personal;
+	font-family:Arial;
+	color:navy;}
+span.FfkbjAllpd75
+	{mso-style-type:personal-reply;
+	font-family:Arial;
+	color:navy;}
+@page Section1
+	{size:595.3pt 841.9pt;
+	margin:70.85pt 70.85pt 70.85pt 70.85pt;}
+div.Hxeesxk4
+	{page:Section1;}
+-->
+</style>
+<!--[if gte mso 9]><xml>
+ <o:shapedefaults v:ext=3D"edit" spidmax=3D"1649" />
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <o:shapelayout v:ext=3D"edit">
+  <o:idmap v:ext=3D"edit" data=3D"4" />
+ </o:shapelayout></xml><![endif]-->
+</head>
+
+<body bgcolor=3Dwhite lang=3DET link=3Dblue vlink=3Dblue>
+
+<div class=3DHxeesxk4>
+
+<div>
+
+<p class=3DCfbMtocmf><font size=3D3 face=3D"Times New Roman"><span lang=
+=3DEN-US
+style=3D'font-size:12.0pt'>&nbsp;<o:p></o:p></span></font></p>
+
+</div>
+
+<div>
+
+<p class=3DCfbMtocmf><font size=3D3 color=3Dblack face=3D"Times New Roman=
+"><span
+style=3D'font-size:12.0pt;color:black'>Ixanion kutsub k=F5iki paberist im=
+ede austajaid laup=E4eval Pilvep=F6=F6rise laadale. Sel korral tahame koo=
+s valmis voltida terve laet=E4ie kirjusid muinasjutulinde.<br>
+<br>
+Kava on selline.<br>
+<br>
+Suleoru seltsimaja saalis ootavad k=FClastajaid pikad t=F6=F6lauad, mille=
+l on virnade viisi v=E4rvilist paberit. Ukse juures saab iga tulija meie<=
+br>
+meistritelt v=E4ikese n=E4idiste lehe. Sealt leiab juhised nii unise vike=
+rkaarekure kui ka kelmika t=E4pisaba voltimiseks. Lisaks ootab akna all,<=
+br>
+kahe riiuli vahel, =FCllatuste korv.<br>
+<br>
+Korvist v=F5ib kinnisilmi v=F5tta =FChe sedeli, mille peale on joonistatu=
+d linnule m=F5eldud m=FCts. Meistrid n=E4itavad, kuidas ka k=F5ige uhkem =
+tornk=FCbar paari voldiga valmis teha.<br>
+Nii saab iga paberist lind endale isemoodi ilme. Kas v=F5i kolm sulge k=
+=FCbara k=FClge!<br>
+<br>
+Uhiuue linnu v=F5ib koju kaasa v=F5tta v=F5i riputada saali lae alla teis=
+te sekka. Riputamise eest hoolitseb meie meeskond, kes s=E4tib iga linnu =
+kenasti n=E4htavale.<br>
+Esimene voltimisring algab kell =FCksteist ja j=E4rgmine t=E4pselt tund h=
+iljem. Mida enam tiivulisi meie lae alla koguneb, seda kirjumaks muutub p=
+arv. Milline</span></font><font color=3Dnavy><span
+style=3D'color:navy'> </span></font><font color=3Dblack><span style=3D'co=
+lor:black'>lind seekord k=F5ige pikema saba saab, selgub alles p=E4rast v=
+iimase t=F6=F6laua kokkupanekut.</span></font><o:p></o:p></p>
+
+</div>
+
+<p class=3DCfbMtocmf><font size=3D3 color=3Dblack face=3D"Times New Roman=
+"><span
+style=3D'font-size:12.0pt;color:black'><br>
+Praegu ei oska me veel arvata sedagi, kas tagasihoidliku halli sulekuuega=
+ linnu k=F5rvale satub istuma m=F5ni siiruviiruline tegelane, kes kannab<=
+br>
+k=F5vera noka otsas pisikest paberist vihmavarju.<br>
+<br>
+<br>
+Kutse on k=F5igile.<br>
+<br>
+K=F5ige vahvam on voltida suure seltskonnaga, kus saab naabrilt m=F5ne uu=
+e nipi =F5ppida. Oleme j=E4tnud m=F5lemasse ringi vabu kohti ka neile, ke=
+s alles teevad oma esimest</span></font><font color=3Dnavy><span style=3D=
+'color:navy'>
+</span></font><font color=3Dblack><span style=3D'color:black'>paberlindu.=
+ Paberid ja paelad on kohapeal olemas ning enne igat ringi n=E4itab juhen=
+daja k=F5igile p=F5hilised v=F5tted ette.<br>
+<br>
+L=E4hemat teavet ja n=E4idiste pilte leiad aadressilt<br>
+<a href=3D"https://l.sc.imapkit.com/sc-000182/1">https://l.sc.imapkit.com=
+/sc-000182/1</a>
+. Kui tead veel m=F5nd voltimishuvilist, kutsu temagi kaasa.</span></font=
+><o:p></o:p></p>
+
+<p class=3DCfbMtocmf><font size=3D3 color=3Dblack face=3D"Times New Roman=
+"><span
+style=3D'font-size:12.0pt;color:black'>&nbsp;</span></font><o:p></o:p></p=
+>
+
+<p class=3DCfbMtocmf><font size=3D3 color=3Dblack face=3D"Times New Roman=
+"><span
+style=3D'font-size:12.0pt;color:black'>&nbsp;</span></font><o:p></o:p></p=
+>
+
+<p class=3DCfbMtocmf style=3D'margin-bottom:12.0pt'><font size=3D3 color=
+=3Dblack
+face=3D"Times New Roman"><span style=3D'font-size:12.0pt;color:black'>R=
+=F5=F5msa tervitusega<br>
+S=E4de</span></font><o:p></o:p></p>
+
+<p class=3DCfbMtocmf><font size=3D3 face=3D"Times New Roman"><span lang=
+=3DEN-US
+style=3D'font-size:12.0pt'><br>
+--~----~-------~--~------~--------~-----~----~--~----<br>
+Kellford teade j=F5udis sinuni, sest oled Ixanioni postiloendi ?Suleoru m=
+eisterdajad? tellijate hulgas. <br>
+Listi kirjutamiseks saada kiri aadressile triin@zenmeix.sc.imapkit.com <b=
+r>
+Listist lahkumiseks saada kiri aadressile kallerandmets@zenmeix.sc.imapki=
+t.com
+<br>
+Listi muud v=F5imalused leiad siit: https://l.sc.imapkit.com/sc-000182/2 =
+<br>
+-~--------~------~--~------~----~------~----~----~---<o:p></o:p></span></=
+font></p>
+
+</div>
+
+</body>
+
+</html>
+<br>
+------=_IvufVzjy_197_007E_63D0I4T1.S1CPC586--
+

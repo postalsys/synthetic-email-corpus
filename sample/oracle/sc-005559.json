@@ -1,0 +1,82 @@
+{
+ "corpusId": "sc-005559",
+ "expected": {
+  "subject": "Undelivered: Lantern Workshop Schedule",
+  "from": [
+   {
+    "name": "Hannah Bradden",
+    "address": "root@sevloia.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "info@jorloro.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2016-08-28T07:35:18.000Z",
+  "messageId": "<ymroyej-5253328015-738372-6@ulmeia.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "944c3f6e8cef73ea52a171b2a801b8cae2320bbef1752df57335e4211af521ba",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": null,
+    "contentType": "message/disposition-notification",
+    "size": 240,
+    "sha256": "ffe4c943243c29cd077c34f0386a9487da684525ff5f06c3373b6c4c933b9a2b"
+   },
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 2,
+    "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "utf-8",
+    "transferEncoding": "8bit",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 121,
+    "sha256": "0be2c76a9e4b1519db9ed7e4b70c155aade96a5adb8e0dd946b4afb8f28485d3",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "message/disposition-notification",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 240,
+    "sha256": "ffe4c943243c29cd077c34f0386a9487da684525ff5f06c3373b6c4c933b9a2b"
+   },
+   {
+    "path": "2.m",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 2,
+    "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "postalMime": [
+   "attachmentCount",
+   "textSha256"
+  ]
+ }
+}

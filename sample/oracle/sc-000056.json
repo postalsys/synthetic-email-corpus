@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000056",
+ "expected": {
+  "subject": "Ixadoon paper parade - Meet the Folded Floats",
+  "from": [
+   {
+    "name": "Hannah Morford",
+    "address": "gtkk-kq995e85bpo-w0w34e@ixadoon.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-11-26T13:06:58.000Z",
+  "messageId": "<19039d379a2c970776530cbf9269c907@velvaex.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "75ded898c0632ffd7de6d7238efab20f69afad51fd0ea0191256f31af75ace8e",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 310,
+    "sha256": "1a270aa839275055ba40063bd403c77598cac3f2d4913e3e3c6d76785e102c4a",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

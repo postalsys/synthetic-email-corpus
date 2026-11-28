@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000440",
+ "expected": {
+  "subject": "Ixamenix - paper birds and the next fold...",
+  "from": [
+   {
+    "name": "Ixamenix",
+    "address": "laura@ixamenix.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-10-07T12:53:22.000Z",
+  "messageId": "<708991d8b0ti$x70qzy34$040zc72p@velrivia.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "b35770646b973c3ed1bdd26e7dffdfaf2a630a98346d0089860c0c1aa44e93b8",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1102,
+    "sha256": "4e294455128dd5fc0afa123d9cff6b39379cd80577eca1ba07da724acb995478",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

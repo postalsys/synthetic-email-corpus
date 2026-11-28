@@ -1,0 +1,60 @@
+{
+ "corpusId": "sc-000903",
+ "expected": {
+  "subject": "ralmust.sc.imapkit.com Pilvekleebised",
+  "from": [
+   {
+    "name": "Kalle Tõnvere",
+    "address": "kalle@ralmust.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2009-02-03T14:44:56.000Z",
+  "messageId": "<49ES7K61.6288644@ralmust.sc.imapkit.com>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "038d2b0d22dc9da560ccf2ad276ecfdae264cbb91f0fa558d0dbc337c5ac44e6",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "kokkuvõte",
+    "contentType": "application/vnd.oasis.opendocument.text",
+    "size": 909,
+    "sha256": "4e8e8c488bed3123bbb703b774922e1d08b7340a733c63d05b0ade22f5adcfef"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 16,
+    "sha256": "332e40696c1fad97669f0ad8dedbfc82d56099d0b16168b872fae5eaec18fae6",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/vnd.oasis.opendocument.text",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "inline",
+    "filename": "kokkuvõte",
+    "contentId": null,
+    "size": 909,
+    "sha256": "4e8e8c488bed3123bbb703b774922e1d08b7340a733c63d05b0ade22f5adcfef"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

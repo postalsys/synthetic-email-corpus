@@ -1,0 +1,64 @@
+{
+ "corpusId": "sc-002324",
+ "expected": {
+  "subject": "Ostrkoora Mail: Send Deferred",
+  "from": [
+   {
+    "name": "Ostrkoora",
+    "address": "admin@ostrkoora.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2011-01-02T12:52:19.000Z",
+  "messageId": "<5v6v5ybi.589zej8r.7ue9.069mUBGJEA_SERPW@ostrlinix.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "5914f560f95461bc251c84ccd9ca379daa285980a4de2549dd023a011c568bf6",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 560,
+    "sha256": "4ef7bf4e40e23449ea5810e96f2683edb9007bfb4adc7fabdbea8ceb0a2c9cec",
+    "body": true
+   },
+   {
+    "path": "1.m",
+    "contentType": "multipart/mixed",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 2,
+    "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "mailparser": [
+   "attachmentCount"
+  ],
+  "postalMime": [
+   "attachmentCount"
+  ],
+  "python": [
+   "date",
+   "attachmentCount"
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "corpusId": "sc-000334",
+ "expected": {
+  "subject": "Mostra de Lanternas",
+  "from": [
+   {
+    "name": "Kelniora",
+    "address": "peter@kelniora.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Ralmust",
+    "address": "info@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": null,
+  "messageId": "<8400gsmk.7c15o400.468h.kfghzv4nTYGJIE_OYYOQ@ostrlinix.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": null,
+  "htmlSha256": "183eb0ea358de0332238f9d17262c21a68455f82b1948a31eb473e7c3de2fac3",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/html",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1134,
+    "sha256": "431cb8fb1e238ab01dad5b5860a34f32b0c1aca2fcbcb64f46a46eec9be91a8b",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "mailparser": [
+   "date"
+  ],
+  "python": [
+   "date"
+  ]
+ }
+}

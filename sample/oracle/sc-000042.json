@@ -1,0 +1,58 @@
+{
+ "corpusId": "sc-000042",
+ "expected": {
+  "subject": "19 okt lauamängud",
+  "from": [
+   {
+    "name": "Margus Põlste",
+    "address": "margus.polste67@varkotor.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   },
+   {
+    "name": "",
+    "address": "kati@zenraix.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-03-28T07:58:28.000Z",
+  "messageId": "<XS9VID622A.WY2HNS0V-ISO4285567.5194FFVE-X2640496.0184KN31@varkotor.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "a26324063625e23b4e8eb0f8b1b59d6db9f6428a736fa8a861b15cdefcb0636f",
+  "htmlSha256": "8f955763180ac5e81181f6c082aedb93c540d030c27fbef2b2dd7adec32ab4cb",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "windows-1257",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 314,
+    "sha256": "fb1fc243713c912b8b50bf5c7a0fb8186eabb6148827c25d8bb90e70ac1025d4",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "windows-1257",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 578,
+    "sha256": "3f4beb62a23bbdc22aaf9b249e2ae943ea1d6a52cb1163d1b312775946eecd28",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

@@ -1,0 +1,91 @@
+X-GM-THRID: 6684465733767926895
+X-Gmail-Received: 698eb275c0c1c5b339df3a0d4a0f85750e8a69b7
+Delivered-To: samuel.standen@veldoon.example
+Received: by 08.60.872.2 with SMTP id z7ps712692nmc;        Sun, 18 Jun
+ 2006 08:30:37 -0700 (PDT)
+Received: by 10.49.10.3 with SMTP id k0ec5669105xtb;        Sun, 18 Jun
+ 2006 08:30:36 -0700 (PDT)
+Return-Path: <ostanmore@ralsero.sc.imapkit.com>
+Received: from martaix.example (brariora.example [203.0.113.126])        by
+ kavrator.example with ESMTP id b07jh5361361ktp.9287.665.8.9.83.03;
+ Sun, 18 Jun 2006 08:30:36 -0700 (PDT)
+Received-SPF: neutral (teltator.sc.imapkit.com: 203.0.113.126 is neither
+ permitted nor denied by best guess record for domain of
+ ostanmore@ralsero.sc.imapkit.com)
+Received: from lapakas (fentaia.example [203.0.113.242])	by martaix.example
+ (Postfix) with ESMTP id 960187cc30d	for <samuel.standen@veldoon.example>;
+ Sun,  18 Jun 2006 18:30:31 +0300 (EEST)
+Message-ID: <15959994.9881240166463.JqhwZlon.xvkujz@ralsero.sc.imapkit.com>
+From: <ostanmore@ralsero.sc.imapkit.com>
+To: Samuel Standen <samuel.standen@veldoon.example>
+Subject: =?Cp1257?Q?Ralsero=3A_t=F6=F6toa_saal_on_muutunud!?=
+Mime-Version: 1.0
+Content-Type: multipart/mixed;
+ 	boundary="----=_Qfut_62_57009861.4065835523545"
+Date: Sun,  18 Jun 2006 18:30:31 +0300 (EEST)
+X-Virus-Scanned: qf Ndxjzoe-Cyr dj martaix.example
+
+------=_Qfut_62_57009861.4065835523545
+Content-Type: multipart/alternative;
+ 	boundary="----=_Hcau_42_76196533.7790533188895"
+
+------=_Hcau_42_76196533.7790533188895
+Content-Type: text/plain; charset=us-ascii
+Content-Transfer-Encoding: 7bit
+
+
+  
+
+  
+  
+    
+      Teade tootoa kohta!
+    
+    
+      Tanane tootuba 
+      toimub nuud Vahtrasaalis!
+    
+    
+      
+    
+    
+      Ralsero tootubade meeskond
+    
+  
+
+
+------=_Hcau_42_76196533.7790533188895
+Content-Type: multipart/related;
+ 	boundary="----=_Mbxf_21_64197875.3347568075095"
+
+------=_Mbxf_21_64197875.3347568075095
+Content-Type: text/html; charset=us-ascii
+Content-Transfer-Encoding: 7bit
+
+<html>
+  <head>
+
+  </head>
+  <body>
+    <p style="margin-bottom: 10.0; margin-top: 1.0; text-indent: 0.0" align="left">
+      <font size="3" face="Tahoma">Teade t&#246;&#246;toa kohta!
+</font>    </p>
+    <p style="margin-bottom: 10.0; margin-top: 1.0; text-indent: 0.0" align="left">
+      <b><font size="3" face="Tahoma">T&#246;&#246;tuba t&#228;na:</font></b><font size="3" face="Tahoma"> 
+      Vahtrasaalis!
+</font>    </p>
+    <p style="margin-bottom: 10.0; margin-top: 1.0; text-indent: 0.0" align="left">
+      <font size="3" face="Tahoma">
+</font>    </p>
+    <p style="margin-bottom: 10.0; margin-top: 1.0; text-indent: 0.0" align="left">
+      <font size="3" face="Tahoma">Ralsero t&#246;&#246;toameeskond</font>
+    </p>
+  </body>
+</html>
+
+------=_Mbxf_21_64197875.3347568075095--
+
+------=_Hcau_42_76196533.7790533188895--
+
+------=_Qfut_62_57009861.4065835523545--
+

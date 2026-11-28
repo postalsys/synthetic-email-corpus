@@ -1,0 +1,54 @@
+{
+ "corpusId": "sc-000750",
+ "expected": {
+  "subject": "Re: Мастерская бумажных фонариков Lumliro",
+  "from": [
+   {
+    "name": "Lumliro",
+    "address": "info@lumliro.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "kati_vararu@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2008-02-16T09:42:46.000Z",
+  "messageId": "<35q4gn9o$e0az7920$05u414eu@tamridal.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "02859a07ad819e52d88978a728ee46fd552072d708d45446a815c8e481502188",
+  "htmlSha256": "a4898d84e746d063250660e7fa8bcd774e8a481bac3faffba9de3e6154b15a28",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "koi8-r",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 4263,
+    "sha256": "5965a1b9009c1d07ce153f1489643eb90a91c7df6bdb6e4a3a50f94bbd3bf29a",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "koi8-r",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 6584,
+    "sha256": "e272dc91780083596340ec4823f67d5d3fd667b0e9dbc5ca32900d2bdd95db5b",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

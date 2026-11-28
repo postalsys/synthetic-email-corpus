@@ -1,0 +1,44 @@
+{
+ "corpusId": "sc-003629",
+ "expected": {
+  "subject": "纸品上新",
+  "from": [
+   {
+    "name": "",
+    "address": "postmaster@ulliora.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2013-05-15T08:57:49.000Z",
+  "messageId": "<294020698.735815.5712705055745.RlrvYvlk.njtmjew@ralrator.example>",
+  "inReplyTo": "<0011773187.352640.7225641416412.RlsjZacz.wbbebkl@ralrator.example>",
+  "references": [
+   "<0011773187.352640.7225641416412.RlsjZacz.wbbebkl@ralrator.example>"
+  ],
+  "textSha256": null,
+  "htmlSha256": "28e7eb8d78b9cbd0275e5620d3a619a8ef239deed80e1e0edca3bac2002067d9",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/html",
+    "charset": "GBK",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 871,
+    "sha256": "3e43727befd30ce8dd6db76850770a492641cbeec0ab7976ca3869fe408ddd88",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

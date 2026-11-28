@@ -1,0 +1,47 @@
+{
+ "corpusId": "sc-000037",
+ "expected": {
+  "subject": "Kite",
+  "from": [
+   {
+    "name": "",
+    "address": "samuel.morden@tamdoro.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "samuel.morden@tamdoro.example"
+   }
+  ],
+  "date": "2005-03-12T08:04:53.000Z",
+  "messageId": "<qUY6vAy9faW5.lE5l2EvK@kavdonix.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "a07314f537eecd99297e10fa6e7807b71121ef39e4038df9f4eec82c5790674a",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1596,
+    "sha256": "e5a7bc0837569cd19398e1af8ab438c8e92c5b3a88f2598222c4f5ae964b3919",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

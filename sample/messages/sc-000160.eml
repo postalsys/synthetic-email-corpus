@@ -1,0 +1,81 @@
+X-GM-THRID: 5089743937668469100
+X-Gmail-Received: 8cc7a6ecef45b9422da0fedfa2250e6fc5fb89c2
+Delivered-To: samuel.standen@veldoon.example
+Received: by 08.60.872.2 with SMTP id p5bk939911ejj;        Fri, 22 Dec
+ 2006 04:08:08 -0700 (PDT)
+Received: by 10.48.14.4 with SMTP id 0tm4949093lyv;        Fri, 22 Dec 2006
+ 04:08:07 -0700 (PDT)
+Return-Path: <support@ixalivia.example>
+Received: from calseon.example (quinlomo.example [198.51.100.128])
+ by kavrator.example with ESMTP id f6qt8203587jja.4608.598.5.305.564.90;
+ Fri, 22 Dec 2006 04:08:07 -0700 (PDT)
+Received-SPF: neutral (teltator.sc.imapkit.com: 198.51.100.128 is neither
+ permitted nor denied by best guess record for domain of
+ support@ixalivia.example)
+Received: from calseon.example (calkoro.example [127.0.0.1])	by
+ calseon.example (8.13.7/8.13.6) with ESMTP id s7IAa1WQ442091	for
+ <samuel.standen@veldoon.example>; Fri, 22 Dec 2006 14:08:05 +0300
+Received: (from apache@localhost)	by calseon.example (8.13.7/8.13.7/Submit)
+ id b2FOr0in039040;	Fri, 22 Dec 2006 14:08:04 +0300
+Date: Fri, 22 Dec 2006 14:08:04 +0300
+Message-Id: <811307052256.m0KKv6oa229188@calseon.example>
+To: "Samuel Standen" <samuel.standen@veldoon.example>
+Subject: Tule Ixalivia pilvelinde voltima!
+Content-Transfer-Encoding: binary
+content-type: multipart/alternative;
+ boundary="_0984,9676963415_Jmexx_Vdzwupajm_"
+Mime-Version: 1.0
+From: "Ixalivia" <support@ixalivia.example>
+X-Message-ID: 1861
+
+
+--_0984,9676963415_Jmexx_Vdzwupajm_
+content-type: text/plain; charset="UTF-8"
+content-disposition: inline
+content-transfer-encoding: binary
+
+Tere, Säde!
+
+Ixalivia avas paberilindude töötoas (ixalivia.example) [https://l.sc.imapkit.com/sc-000160/3] pilvelindude nädala. Kui Sa tahad teada, kuidas ühest kirjust paberilehest saab tutiga udupääsuke, vaata siia:
+
+https://l.sc.imapkit.com/sc-000160/1 [https://l.sc.imapkit.com/sc-000160/1]
+
+Kui Sa oled udupääsukese juba valmis voltinud ja otsid talle seltsi, leiad vihmavindi ja teiste pilvelindude voltimisjuhendid siit:
+
+https://l.sc.imapkit.com/sc-000160/2 [https://l.sc.imapkit.com/sc-000160/2]
+
+Kes on pilvelinnud? Need on Ixalivia väljamõeldud paberist tegelased, kes pesitsevad meelsasti nii raamaturiiulil kui ka pliiatsitopsis. Igal linnul on oma lugu ja värviline joonis, mille järgi saad talle voltida just nii pika saba ja nii laiad tiivad, nagu Sulle meeldib.
+
+Selle nädala esimene lind on triibuline udupääsuke. Tema voltimiseks sobib ruudukujuline paberileht, mille üks külg on kirju ja teine ühevärviline. Kui Sul on käepärast ainult valge paber, tõmba sellele enne voltimist värvipliiatsiga mõned triibud. Nii saab iga pääsuke isemoodi kuue.
+
+Juba laupäeval lisame valikusse unise kuupilvekauri, kelle tiiva alla mahub väike paberist kuu. Seni saad pääsukesele ja vindile lauasahtlist leitud paberiribadest ühise pesa punuda.
+
+Head lendu!
+
+Ixalivia
+
+ixalivia.example
+--_0984,9676963415_Jmexx_Vdzwupajm_
+content-type: text/html; charset="UTF-8"
+content-disposition: inline
+content-transfer-encoding: binary
+
+Tere, Säde!<br/>
+
+<p align="Justify">Ixalivia avas <a href="https://l.sc.imapkit.com/sc-000160/3">paberilindude töötoas (ixalivia.example)</a> pilvelindude nädala. Kui Sa tahad teada, kuidas ühest kirjust paberilehest saab tutiga udupääsuke, vaata siia: <br/>
+<a href="https://l.sc.imapkit.com/sc-000160/1">https://l.sc.imapkit.com/sc-000160/1</a><br/>
+ <br/>
+Kui Sa oled udupääsukese juba valmis voltinud ja otsid talle seltsi, leiad vihmavindi ja teiste pilvelindude voltimisjuhendid siit:<br/>
+<a href="https://l.sc.imapkit.com/sc-000160/2">https://l.sc.imapkit.com/sc-000160/2</a><br/>
+ <br/>
+Kes on pilvelinnud? Need on Ixalivia väljamõeldud paberist tegelased, kes pesitsevad meelsasti nii raamaturiiulil kui ka pliiatsitopsis. Igal linnul on oma lugu ja värviline joonis, mille järgi saad talle voltida just nii pika saba ja nii laiad tiivad, nagu Sulle meeldib.<br/>
+ <br/>
+Selle nädala esimene lind on triibuline udupääsuke. Tema voltimiseks sobib ruudukujuline paberileht, mille üks külg on kirju ja teine ühevärviline. Kui Sul on käepärast ainult valge paber, tõmba sellele enne voltimist värvipliiatsiga mõned triibud. Nii saab iga pääsuke isemoodi kuue.<br/>
+ <br/>
+Juba laupäeval lisame valikusse unise kuupilvekauri, kelle tiiva alla mahub väike paberist kuu. Seni saad pääsukesele ja vindile lauasahtlist leitud paberiribadest ühise pesa punuda. <br/>
+ <br/>
+Head lendu!<br/>
+ <br/>
+Ixalivia<br/>
+ixalivia.example</a></p>
+--_0984,9676963415_Jmexx_Vdzwupajm_--

@@ -1,0 +1,68 @@
+X-GM-THRID: 6554863002657124988
+Delivered-To: samuel.standen@veldoon.example
+Received: by 89.705.90.28 with SMTP id z71fg133384wjb;        Tue, 23 Jun
+ 2009 09:29:02 -0700 (PDT)
+Return-Path: <anu@sevvast.example>
+Received-SPF: pass (ixadonix.sc.imapkit.com: domain of anu@sevvast.example
+ designates 10.150.97.7 as permitted sender) client-ip=10.150.97.7;
+Authentication-Results: marritor.example; spf=pass
+ (ixadonix.sc.imapkit.com: domain of anu@sevvast.example designates
+ 10.150.97.7 as permitted sender)
+ jjsc.xfli=9ctnaxcglyxwxmpjklpblvdn-svndvgxrpjqlo.qcm@sevvast.example;
+ dkim=pass
+ zwarec.e=9gltrywuojarypmaxaotikrs-kdhxeajteswyz.tki@sevvast.example
+Received: from marritor.example ([20.185.73.7])        by 20.185.73.7 with
+ SMTP id g0xv8923116lwm.15.7239470874763 (num_hops = 1);        Tue, 23 Jun
+ 2009 09:28:58 -0700 (PDT)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=ixadonix.sc.imapkit.com; h=Content-Transfer-Encoding: Content-Type: To:
+ From: Subject: Date: Message-ID: List-Id: List-Unsubscribe: MIME-Version;
+ q=dns/txt; s=sc1; t=1245774538;
+ bh=0Bf5Cq5I/yDDU+C9HGsp4OQ2pStKvYCd9TBOrnd6vPc=;
+ b=idOO6oXvMAqpxwjZUXjT4CXyHq2CiWJYhZuSUCfBZgkbg7uRQWWe9IzVEjuDbbF8IYZ94t0gc
+ yBFAxEduZum+CC+ck5ucCXfQf57y2sG2ZJ6AnP6YG90+DQabqOKl9mTdVHU5vLx4aZYlvfcAwtO
+ KxfNNWLXgslIP23Pk+chQ1rj6fsuiwlkH/K9t2Ex8Lm08xGcIpttxbv10RvcZ0EdN9wF0OC18eO
+ a/CdnFhcH1YeZS5/eWGlL4VsKRHKAPWZbtAr5E9iK2LBS6u36JcnDfvbrIyvQ9NNLdGgUMwLkp+
+ AlDfe91j2s/PUDo+Hs0+entIl+fEuU2vX7sJ8kflIXdQ==
+DomainKey-Signature: a=rsa-sha1; c=nofws; d=ixadonix.sc.imapkit.com; s=sc1; b=CJCLLKOTEVJLFCWOFGRLYNOPWFQVBLKK;
+MIME-Version: 1.0
+List-Unsubscribe:
+ <mailto:ahalvere@quinkoon.example?zkrhouv=RINOSLBhdLUrNZvjHIA3VYH0ORI>
+List-Id: <HAUIECPrlXLbLKgtMQQ0XRH0UZK.ixadonix.sc.imapkit.com>
+Received: by 20.185.73.7 with SMTP id q9mv9524699hdv.84.7204274482705; Tue,
+ 23 	Jun 2009 09:28:58 -0700 (PDT)
+Message-ID: <92c7e508f1dc366ef96ece272166@ixadonix.sc.imapkit.com>
+Date: Tue, 23 Jun 2009 16:28:58 +0000
+Subject: Ixadonix: link:jormust.example
+From: Urmas Halsalu <urmas@ixadonix.sc.imapkit.com>
+To: samuel.standen@veldoon.example
+Content-Type: text/html; charset=windows-1252
+Content-Transfer-Encoding: quoted-printable
+
+<html><head></head><body><div style=3D"font-family: sans-serif">
+<p><font size=3D"+1">Ixadonixi blogileid otsingule: <b>link:jormust.example=
+</b></font></p>
+<table cellpadding=3D"0" cellspacing=3D"0" border=3D"0" width=3D"600"><tr><=
+td style=3D"padding-bottom:1em">
+<a style=3D"color: blue" href=3D"https://l.sc.imapkit.com/sc-001370/1">
+Kruusikoda =BB Arhiiv =BB T=E4piline kauss</a><br>
+<font size=3D"-1">
+<font color=3D"#666666">Autor: savivares
+</font><br>
+Proovisin t=E4na kausile hambaharjaga t=E4ppe pritsida. Laud sai rohkem pih=
+ta kui kauss, aga need paar suurt plekki serval on t=E4itsa =E4gedad. J=E4r=
+gmine kord katan laua kinni. Postitas savivares rubriigis Keraamika. <b>=85=
+</b><br>
+<font color=3D"green">
+<a style=3D"color: green" href=3D"https://l.sc.imapkit.com/sc-001370/2"
+title=3D"https://l.sc.imapkit.com/sc-001370/2">
+Koda =96 https://l.sc.imapkit.com/sc-001370/2</a></font>
+</font></td></tr></table><p><hr noshade size=3D1><font size=3D"-1">
+ Selle igap=E4evase blogiteavituse saadab Ixadonix.
+</font><p><font size=3D"-1"> <nobr>
+<a href=3D"https://l.sc.imapkit.com/sc-001370/3">Kustuta</a> see teavitus.
+</nobr> <br><a href=3D"https://l.sc.imapkit.com/sc-001370/4">Loo</a> uus te=
+avitus.
+<br><a href=3D"https://l.sc.imapkit.com/sc-001370/5">Halda</a> oma teavitus=
+i.
+</font></p></div></body></html>

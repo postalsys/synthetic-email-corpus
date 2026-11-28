@@ -1,0 +1,55 @@
+{
+ "corpusId": "sc-000616",
+ "expected": {
+  "subject": "Re[2]: «Лунопуговки» — ну что, устроим обмен? ;)",
+  "from": [
+   {
+    "name": "Veltama",
+    "address": "elena_lazanov@veltama.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Zenmeix",
+    "address": "amirskii@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "amirskii@zenmeix.sc.imapkit.com"
+   }
+  ],
+  "date": "2008-05-05T20:47:46.000Z",
+  "messageId": "<79015035.78017159458347@veltama.sc.imapkit.com>",
+  "inReplyTo": "<b4238d62-3535-5c12-66c4-2343d9ef5f9c@delmemo.example>",
+  "references": [
+   "<2220896952.30345410987250@veltama.sc.imapkit.com>",
+   "<3v06561w8402388505n62jp5aeov1im8666hh6467585@sevvama.example>",
+   "<b4238d62-3535-5c12-66c4-2343d9ef5f9c@delmemo.example>"
+  ],
+  "textSha256": "e7882458b85035ed6b9f599a490b21864a841c4bc0bef57f5380537ab2f68e1e",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "base64",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1094,
+    "sha256": "1ede1e5a4d67b6234d8775012c9caa37629ae1e180298be47293c8768db0a12a",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "python": [
+   "subject"
+  ]
+ }
+}

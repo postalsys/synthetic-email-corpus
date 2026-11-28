@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000489",
+ "expected": {
+  "subject": "Haltavia Hobi Bülteni - 14 Mayıs 2031",
+  "from": [
+   {
+    "name": "Lucy Wickwick",
+    "address": "lucy.wickwick@haltavia.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "info@jormuix.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-10-24T08:59:40.000Z",
+  "messageId": "<8936v745.87a9899r.7743.emfdbm56OPQAMB_MIZDK@ostrlinix.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": null,
+  "htmlSha256": "cb62c96810ba59af6d5b5fd69468712a985125ce3409982e6c30eb5d1bde1de0",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/html",
+    "charset": "Windows-1254",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 13345,
+    "sha256": "98efeb450d703aaa07b05d23c624557778e1fe0d2b68787e08dcd6129e044ace",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

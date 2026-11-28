@@ -1,0 +1,49 @@
+{
+ "corpusId": "sc-001370",
+ "expected": {
+  "subject": "Ixadonix: link:jormust.example",
+  "from": [
+   {
+    "name": "Urmas Halsalu",
+    "address": "urmas@ixadonix.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2009-06-23T16:28:58.000Z",
+  "messageId": "<92c7e508f1dc366ef96ece272166@ixadonix.sc.imapkit.com>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": null,
+  "htmlSha256": "4c38d92406890eecedb0755440938d7f5832934ca1e3d07b6c3e2bed5634a541",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/html",
+    "charset": "windows-1252",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1271,
+    "sha256": "eba65879e0279fda0935b1891196d68846a910d040e072d6c858a3df452f26f8",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "postalMime": [
+   "textSha256"
+  ],
+  "python": [
+   "textSha256"
+  ]
+ }
+}

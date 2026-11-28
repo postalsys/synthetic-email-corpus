@@ -1,0 +1,44 @@
+{
+ "corpusId": "sc-000785",
+ "expected": {
+  "subject": "Re: card layout",
+  "from": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "kalle@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2008-05-18T20:06:03.000Z",
+  "messageId": "<9e66689p2952398545n1022dr32oo7039931r604758m@sevvama.example>",
+  "inReplyTo": "<8v71837n5340635219r51m7g36uht0r6gcfw3762196j@sevvama.example>",
+  "references": [
+   "<8v71837n5340635219r51m7g36uht0r6gcfw3762196j@sevvama.example>"
+  ],
+  "textSha256": "cd8f46bddcfdb71ec9ad5e672bef53be94cf1691542bc5c34f59d7edbcb574d8",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "7bit",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 122,
+    "sha256": "cb2b0521288f7cd27795a944193ec191508689b301d73231007250fdb22a3c14",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

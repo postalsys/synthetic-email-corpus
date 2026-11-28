@@ -1,0 +1,44 @@
+{
+ "corpusId": "sc-000708",
+ "expected": {
+  "subject": "Re: kuivatusriiul",
+  "from": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Mari Haloja",
+    "address": "mari_haloja@velliora.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2008-08-17T16:17:09.000Z",
+  "messageId": "<1h97635g3420361151k4d7251q8q3n9oy82d4fs62v61@sevvama.example>",
+  "inReplyTo": "<864KJ7E4.5955169@velliora.example>",
+  "references": [
+   "<864KJ7E4.5955169@velliora.example>"
+  ],
+  "textSha256": "29172e2aa07fdb0d102dbd80225cc5169edc85779c717c8c1ecb6d642b634d51",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 1885,
+    "sha256": "27d462ebb5da2eb56af04dc37caa0e0d48a716ea7e1d0ff41f95879eb0c6cef7",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

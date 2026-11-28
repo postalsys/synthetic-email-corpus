@@ -1,0 +1,858 @@
+[
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.jorquiex.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzWofpSaqZZZtA4Nk5RHe3krwQOSNod1BkW43f9ODTvT4Ta6HZoIEFTB4AefSdGeokt1ruHWLPD/ofjoSr5uwcWAuPJcKjFmmkb+QfaUb5q2guzUVNwENRj25V+4ALUc37WlsFiNai+qT0KOIBUN1ANDp0u3UQCZgKWon9NhCjrn6UxGpq/1pn54QX8aQ0+4YNkDJZ5/zDhryactxugKsLo1gUgte6PHno/Y8wIyZG+6ISy9eTyNybxP9b3RomTUPTmB1zL6i9u/Ve/bC92nGyPzLyhJnRvHR5em+4OeUGexa+tlgKxVpyGt8ID0ig4KRGFFJj6pbHA+KZMByo2S9mwIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "jorquiex.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.jorquiex.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "jorquiex.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.vellion.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA1fIey3k2V57ZpNm/eNiFUNk/w3/9CmRVmihE7EZ2UnNp5Bwfl6wTn39NRuJevAnrpPcG/WHjO/OZ28aenwMsgttJvBt8cDSqq46Vp2VYreXBtWuwdp34mQsz6wMfLP2w6WQjtAo2VV+nljMcKr3JJHJ2qjijEyrDQlmiIdGL+by4sjcW1WJ2b0hHUZjCJJag/j1yLSGac9ZIuvo104Mv2h+BXpE2agiUX3Yufyjsg92FRMq9krtZa2PJFxrb/KUQnmgcTrccbMuF7roVT0vUSDBDOZEAiL6eGyBpwegt8ODS1vu8EvzHibEfttMlnQBy6UntosqsUYmLNVzDr3bkUQIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "vellion.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.vellion.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "vellion.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.velmuia.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAn0pEVW+PenHOA4EbIb3tiRrzdXSoUPiw3GQHjSCTmkXgo/aPaVwGaQwvhRG8TK2+UKhxRxIXkdmUT08YW1HzPVa6laRUaEuSGdAtJCdyYLcqmyYVZKlKXJBCgOSwIp4SEuMxkowZKjG0Q2+AEZhGZpfhmlPn0Q2DkJKhMqTn6HNzDWZwPB0resX72zzC92IMU2Qn+D89zoBYAS5N6W5F2XliIILjgEyYk6n4ztmKwbCtWpZhz1qHOsRtOmh1dQf+SxzHOtchf7xjzI5U26cZvDWqHqk1qcKEzXTxsN+0DaOKWeQWuCOJP1YUp0aP8Zf7NHy2BpEF8fN6JQ2YQTyDbwIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "velmuia.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.velmuia.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "velmuia.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.sevquiix.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyw4zRfv5pKUEquhn3owISipPrN8lXiniWyObTO5kewlHaVSpMRE5JQ5NynVUSBqvKdorjwV0cPlGBgpDx1bSbrQQlniir1UYOtAppvHPKxJjiiGmIWY47gl5zBUkZxL4IoV5TK3htaXCt3js2JfO6rxZjkVEUwsqJdOClRNyvN/+vLHpEQZg8I8raHghSfeu58ATgjPpDS7wPDywjG0pVbF/RSA0yddIwd8BT4Wvh5mvmEXA9DihRl9jrak1HHh7/ks3Bys/u3fUedE+2tnB16V1MD5LTgjZzIopEFPc9MpeFgzMlYHHC42OCfWZETYbWBZTxKLVQ9wwMelUFHsycQIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "sevquiix.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.sevquiix.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "sevquiix.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.calradal.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA1ttLFMpgy/4xd3Wvgw8dE3Nb/px6+7t1ykurGpA0MPyVy+KxCHko6zC0iIw8sL51cSsY3R/Bbib3hYCPgtZbWLTaPZvhw/gDXglp/cCoTavT5YWGyJLTj62RLHxnMVkUsvuKagYDmuo2pJa7q3i4uNTrnktPZpJwjFlyRi/52mCOuj4nHUE0ll9VdWQpX2/QIuh4rB3UbHX+/TQ2TrKIMNeSR47jCBUr3BQubd94tQjU3+FFD6giTFMJfNsdzkVcipYdAAcAV/ZV691oAb7pcauhupvjVQOUpTNf/+P4Ff+1r44z4glLG7pyzLvN4d+asAL+3ECdmXozi/sMnrcBFwIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "calradal.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.calradal.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "calradal.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.tamtaix.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAnI/HhYvFaRyWOwlzd9CKtikN948mXZr/nlFZ7Obw0Yz8n8fkshyd6wiYf0XtjPI0kOy9gdAD+V/XCWjIbrRMAKK/BXN27EbKtHJGNCCEfOMJIld6RJyR0RBJhABuqBeWGgoAAgCii6EO5R0ZYyu+XS8WN1bt8gpGlX9uVFIHqWwjG84YXYREuT5vEhgGwomRPNiibpZPoj/t9Z65Y6xQgrYnYUjDZu+oBO56as7kUOYpYboDvQZ987OMIcHjrn/JMzVz5H1WFMFn75zZw9WsK/ePFiIsbo2BXoIWfjkhW8BLzYwOxfjYcaPYRy1vrwvGoUBfjgv/2VPptWttKae1rwIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "tamtaix.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.tamtaix.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "tamtaix.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.norvadal.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqNz78JTkmSF5d5rmuXULhTxrQRR8glm1qETULiRlxUAgs55Te3EOEjKHMicW1ghLXjjI5VK8uh2gx2GkG+f4B4x+3qgLq1LJ0YsHFX53TAAIv/dZprcC+L7wmZDIbfaAmOa4M70c+2V+MWeHwKqK3/P8TSF2FnAfAz45P79vPsQo0nS11CxCS5gXJzTjeBkzzthbWrJaN49Td2PzzHOyPUJXLvfaiXIBZm5xgK5qZ7Id18hoHEb0DTVJEM9bNvp67tEzZ+UdTeH/Cx0/4lCKMvwzv/hi+Egsen6wdbwoRi1dClSQLPi1WEMsn6I1PKb2U75oVpCVNadLD+NVdIkaZQIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "norvadal.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.norvadal.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "norvadal.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.teltator.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAs7N5dMv+AS2yEO371/zqoJ32ECRxUWcmoPn2F0MqM6W1Q9jk6uOPJvUco83x0nguIu63EWRzNU+GOMLV/z20zX6unNb++Df5E4ydckEm+746DZbGaDOU5WHrO58fCI60Dm+zwBGHFkB7fXpccwOwmo/HuqzZ+nyWuPiz4yNPMbuu4r6zeEh3bY0gK1jyZQWCPr/zmERxHRvDQwGxESrJaZXl3bAL7Hctt7iIZri1bi2L2AzxPlK4U/NVd42hjZvW1LVVlWaRBTNooOskLXyTtDGuABsiXWBMT3+wbgsu9+efJv41JyM2WUI0rMIPWeCyXVHBIWeWhvYdiCAkoDu47wIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "teltator.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.teltator.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "teltator.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.veltaix.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxJmNLvHiweaU5kX9EDNY+Ot5ED2KtN/HPLejYOhxBbh4p53TUGia0BmDQriKhkWygcGvM/+X8OCIFPZrnWhilgN8PKr0BX8jPtNzX9IxlZ/xVAwpxi1+n5eTQg97UcIMTGkOtYp5IPedg+WNuXjGkl/geUO3kNzZ0wfMQ5j1iPeT8t7nkScxNjcOoPXEXVmOpeJMOJ05WcsOENFCvdq1GUgRpDkDl30FqLsaGsLzYDqwfZuy7zXlUItfJsRYXP/TAH1tW+R4jf352pO/zPM/HsjJlg2K1CCzR3XWiz8BQo7Vph5MWHlfQ7jyT/LQ9oDsfsWn4UqmRnP5iNJfXH84YQIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "veltaix.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.veltaix.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "veltaix.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.kavquiro.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArDJtNN1EG5tEmJvcpMhXFcSlBhPWKwJJMKk4WKSNfdqCeSKf31ZReIS/m39ciYcPKL11KO3GgkemhWoETqZlqOEhvx6wAhF/nSX2OG7HBemn/cxVuFzvjJKJzM5i15PPmdn3GY/Xr6fzbeP1cA994iv/tMq6UACIgx/JJmCEhkyWuiBBosIBCGvDCjYaoLYD+iCI+0SPIYY7sCjTntgzT4hV28k4kofaZg6vTDZU6J4ikSawymd7dxVIFtWVClF29JnrEC9mMgkwSllic8Tr/6+j8mgX4M81ycaGTBt/2PnpG7GhLmkH3gIUPv0k0Lae5wGVOlskVwYw4KU/j8jFeQIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "kavquiro.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.kavquiro.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "kavquiro.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.velmudal.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtWcMVfE4BG0iHpJUQaEE68RBcvNy4JcCC+zghETvLk+GU12h9fFkNhbo1elGIkY+N9P6M7VitpCVlWJzjggQtledt3JJubDaWUnG1YXk4fP2KTu7fuA+xyqcguj94IMmgxrF49A32DMLZTxRBgZB6Qza5d/sofWoZkTESh/mooAO511kRqBora03QGuS7aaoRsAmetX9XqAaJyKfTaNRNLsTpYONd5l/fe2lKyv00Xoco4mBcM2iXb/cYbVBiR3AHNKdZNWXR8fvRFtmPLaxqheNLLRoOVIY6O5OXD7DYGitu8jCuTJThedvIl5lrunAqxKdWyrFzRsdSoRypkzQXQIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "velmudal.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.velmudal.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "velmudal.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.tammunix.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAhHf9QcF3970uh7FXiNPd7J/DM1mo0SM+gTv69mRCbChJPlGPf2aTVGK5Iv0pzn/zRifmi/gEcmszX47ktRwSD7kHJXhFJvCoGAbBTJJPKK5zW33B0wIuBnUFeEsRmpHrVLhGal39c7U6Oby6S+z0vLuo2L3L9axFSUfifci7GB9aZmqObYp919ez9i3Wbb98kfk12nzaHT6K5LQ7KMZBnUbpEH0MIpnMEuqVrLQOeh+653X8Qayelm1pcb0adNhoRgKCiL4qCrolTV7rlb3O1YREgZ/NEIYsIEWURIen/3VCxR6V6En1RkcyN++8e4WPynjviAvsleDX/cupbubQLQIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "tammunix.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.tammunix.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "tammunix.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.ostrgast.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA4q8yVshHLqtxTkgSBGqCLIhTLKVPfXQRZFDRC9DYUGXTrP+Lups7WwB+huzlXnPIu/gvF05w1oWIVeuM92aKsEGW0AXEdm7y9zbVKAkG7JHFfuSkA9MCfLpGm01eVIFAcbA0+WEmrBtyfk80nDm8t15q0qVgDXeuWQOL8W9xnQvK3Y8QmocHsiZdgRSVOnyoI/gPqG6rrlC0TE/eWi53F9hsHFTD04eG2Cvk4/1zes8xstBsdGky61ggPlj4//6d2sEwleaEC9ikX9svHbfcCHruTAC2y61fHo/PE1IBdkk61vncJlyWbTujRhPLPgqoo8qHbBzel+V9X7jgYjkcYwIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "ostrgast.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.ostrgast.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "ostrgast.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.jorloro.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqpaafJu1m2AgPXP2gErYclePPp4EpR4mgDiD1AF9Nd940gmwvpeIuQU8qoczNq4lIdWhTw5m4PL/vARvLRG5LZSkkocB7PI/OUPIckZGN6lCAiacHVSujSD0Ur5gWC0j8HEsAE1+DFcs3HLEBFdFym/APw2ZJbTkvBgA8yL+9DeUXsf8h2hQhRZQnq8lW+xN5ZDDMsBDBu7X6e0A6rlm8jjotjBXKdVmNpwOSLkSKm+JzlD6X9qF0ePaTohRNvIU4awwYF4MFEGHXIClkVKJg8z0tyTSsQ6g8jy0dkcmqiug1CMBIFQh6Yso9L1JCDGwexLtPw5Bnchm1775isbTaQIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "jorloro.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.jorloro.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "jorloro.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.ulralen.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAlr2AQX4XYaMCDCeVMj4yKgLWNnk2Ky1uj8pNF5Gae5QnJ3iAzI68E9trfbqK+KpBF/zJ8ZJX7Fz3QCamQuD/ZwtL885Aofh1X1vlTmtj7r8m4t3BwkihU8wARl37p+VGLJzeKxQZq6yilAx/N/bLaTdQDy5oQ0qDqS0x6lj4JnCGKP5Acfik/LCJ7RTqbNzWn+wYzbp7K22LHQzsrs8/LsDC7hGQTdw7FkDdkWEo1S+oU+wxNKkRkjjHjDfwLCRx1rG9G0Gol8hyPFIXEKrV5nUMLuQDbYRQvgcBkyLO4dMtcfFRW26vVy3+OGWG8oPCR6aN+Nu6xoTAdDAds/KMzwIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "ulralen.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.ulralen.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "ulralen.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.quinquidal.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtpEXX+mawBZxAqzbUjKZaLhtle9irktXfFgoqepu/gvn/t24kx0cjH+hoUAMzRsU+ZR+NQGri4xqKvlhKzrLcrSKLeKnGFCOaNAktDwocPKdszXMjV79MTutLyT5un91JQNv7hLWs4zn9W29QWF+rBy6feS2DoEeI67lV+xI459CJXWYDCKthjGAP2xag0tdb+bjNUG/EUrVcWLmKtmxSZjt0U30OnK96tv/258rCBF1Tf5Yo1Y2dBr/nNVNiE80yVVNNoVbZh0gsky8lxj8rxDcYTVfCTsDEyMyjy0trvqIC7kC32jTiO70QaCThdAF3spOodBGcgcWkx9jM8AFSQIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "quinquidal.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.quinquidal.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "quinquidal.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.tamraia.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApHbM23Jc2TxeBQnYSoUF+kJMedphnjhbPqDmHJXGc+YR9pAHOHyQybP8jfo3DqyJXFbnpBQu/2NhGdsd/lVwrB0YGuAFOlrkZ7p+TGVTtBFGTe2taxL65iHGEMjsBLGy0nlhzThk1GGDubCRqVmBz1vZ5WAbnhaq9aY2UXT8D71pni3sXSoOLvkVcB51f40tOILT54UMPDpfvjc1qgA1pIr7gEDHpyMRfPF1zUfAScQqSSWiMg6UcuShB6C4Qof/Rn+sWOA6vtzyl1zqzAclugtReWcLgZWVDGf1K90y6Og1QynbrrBFhLvRHPUVnVODYBmZMIGJT3ek68pE4PpH6wIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "tamraia.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.tamraia.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "tamraia.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.ralmudal.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA7KNUspuM2wujy5lhAgSZw+LS71gW+QOdeZNxv8zyH9NtEouJolhrGODTMzjZYhzI9v0a0uXRXMtYLYQICAGEgkSOrZ9BI31rsA4728uImohjQhlLmYyB/ZRr/QbQYGrcdaA4ipqyjMN6JugU20XWipVsDVh8GZV4NMAFsTa3Iqe6mCLG+iWih8g0/YjpIUmcd2NsAUJuymKeb3XCCX0/etdtxrS8w1fjHvyGpAKYUqdU/feuQyMv7BIRgzh4MABG55JUO6KqDMc+CNNv+INNHk8K4otojCw+LIAqkAw1AysIIKNg06Pi+phVqYBJ1hxCjZVuUrGxstVoMVkcFEDV9wIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "ralmudal.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.ralmudal.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "ralmudal.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.ixameix.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5MJ6twK3m2pKDA7YulAM3MqQs4fkqtbUNHdQlQ+suumJ+8YCPI65AzZ8HOKWTu7MHoD+uo1fAiP4W+U/onRecLdNM5S4YaJcW5uJtmuKngMHg/8cxQMVJrgnfUcRkcKR5PdIG/6ZhN6W/5MFVA3KvlAvPUg1jQxHeKfWpA7q02aXHqHjRbAb5q1bSq0BG9so+f/SuhD7exStHkEjulICgYjbTw8eG+di0DuTRZu2qTRi0MH2ewtkZTW54XnjXJGgh2uiWqw+LSYvmZtL932EwI0f4AXm2bCL36kHc5h8lmVblr6r5gjBetLDOBy3xp0O9Z0GuXU8YPekwSgvGfyqFQIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "ixameix.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.ixameix.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "ixameix.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.ixadonix.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAkubvzKeQcctTPPTSXgFfPSdI4hhKt0gisiTF0mcOQ2wWPZy7+d7hvieitE3Dwa9O57waiS/2Wcgqzod/Mbpo/AN1F0ZYHkIG06L3csrxau4aAKThYXw+Z88RvNWWZpmDzjE/s/YyyFUNKfBaVixCuFsKdiZXvRebsMPMuPftEpwgaeGjIRDIrTs7G/ue0t/DrBH9g78KcxmsRsE5OryaxVsHv5f6oriETX1yfAFqCUPXq3jM+jVcUmEY1DkmUdN7z9tgDniaxsWVFr12zPX7QwypZ59DijPDyz3eX8YqFOAsgAKGOC46Rsb1eXfaynMWWj03JvMh9Hipoi8//QI1AwIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "ixadonix.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.ixadonix.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "ixadonix.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.ralvaex.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwwLSgsdIQq0nzkIe2wEwVsYBogF1L4o+PXytGHDYoIxhFnkEpLwoeCw/9FfTYKbod2biAI5XDkFoPRd3n3JteVLb8UAWBeXCpOiYubKPzfNArX4aA81BxtfOrO/32X8JDQGQX16Th/BKr6x2K0oXFZAQNBChzz4TDDKZyqUJ09wQmefnW1KAia66rpCS06zj8fLBxrsTSm1pAuu5H60jrQNZy/N115ef2v5SFeMx+tyua9rj9RPipYdHPGm9VXnrCAGgMxl04FwtVjVzF5D0u7+uEiwqQYNGmt9lJtxhqJJ+nxZbXPVoAmlEARy3kr89/L79J4qkMge8RWilvB4rOwIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "ralvaex.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.ralvaex.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "ralvaex.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.kavlinix.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp0TCxhxlmKJGYo5gc2/ZoVqaVEUgbE09/DVGpXru9HNeIuThENRSxho24rTlpWsg8LJYbZDoZhWJ6rGB4t75mjyWcyekI/s7vZ3liYvIdNzsfH2gmEfd6HuflQzhDjH8cGQrxppibZtwcMND/iu5rquv9iPrX/ZpjsO+rQhJRLpnhVJeLuN5jX0R8htv4XFHsl4fe66ZtB4aAvTWopLr1SSAvasFnfpoE6DgHI3EeGvjI0VN1APwMZC+O9Z/x7lT1QDDgGst5MWsorFZg0BsOG3WrD5dpOE7v0F+P6Cf6m8gecBgU4A7Vguruii3Y9dpe8haHaOE5b9KovbhNa5lqwIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "kavlinix.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.kavlinix.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "kavlinix.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.tamlist.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAkaZ4Qmk0cOfIt0UbfyNV5Ya5IS4hE+1CZh0NnmIO1OcptNg17vsuIyyUYLUOyGLl63WAIY3oXfvrMGsbHHWwN0/5pG4SKHc2mQ+V+Wp08Plj4eSq6cV+kn5MmVlZ5Mwh1w4JMmLEWIwFA5bX2EoKUPtCS/wu5A8bIySXV54XT9b6zVctFJAmAKaPB/+qe3E2K+uZKa87DCv3IlwWQpV3XzJvyEyYM1ENjicBMUcNI28Huejeo/1siZiJl9ZZ3qeUVavASQEIHhEAtDPaLgT1N+cEKwAndX70O+vehGP2qX6TOq40ppNfX7VSp0Y1F+xyCWtz36eu+mubEMUzZi5rxQIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "tamlist.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.tamlist.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "tamlist.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.telsedal.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvR/HZafdvTexdoTAInXEamjngmlXGmtWIZJsV0Ba2UXtAMiMgD8flpGEeVsSk/2PBUh/W7EXTH6RSLATn6Xc7O7DBK2rCiZHrfBQ07AXS5JwHt9kHO/2kC9Db0h44y5TJhx2w+O/QGwPJsRoTUJscNV8hGfsEjd7GTws3dTFQSAA4QoCAYm+v0MeRXtAh0ua89hACRg4m2SzaxcchI1cOHRUKUgcA3e/aeRQPNcBF3BXe3iAAGctu5SuJkD/AGAtU9NHRu+yT7ykPrcXnPXknMM4jtNrAgJG+O8ORFYDs4CG7msM/2mngVIe6mJYukJ1yzEMklo+05ldvRP+8sDmGQIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "telsedal.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.telsedal.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "telsedal.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.pelgalen.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxKbkrvHj8ApTid4sxm7mzHtDGVK9hY+hPipAXOJB21tLBquJ3//UqHbZw8z8QvuIB8Rcr1bKQWIiJaMidKIWt8mxUd9hXXdx8nrAPC+ZidLzmxHyzmapH1Ye9WVGAOqJkFtIjM3U4Ds9XPDZazRV4gSbL8GxaAT1WjIDRQGe1qj7CWlYhJKx8UhRWKYqAKxQgZ+Tev+WmCrIG6n60MdBvy3BSgtQ8cltBrc3druHCMSfDIxJXaNiaXP0JGjx1G7U8dA0bQEhZD2Ch5G7Smt7ylNVSYPMp7kAUJo23ZmZf532URnHwsa1/m5FUkjX9Hnx5CMVDLN+yZJeKbbvVC1wHwIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "pelgalen.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.pelgalen.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "pelgalen.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.uldolen.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxvaD6WycVPrKWjNQHvUhJhyJJoZ1hpfVCqTEqKn3vDULXL/dKoksVC8U5qitMQAPsdntG+fSR7GfwibbCsXgB6Ogf6H4s4z2vqcCunbGk+/xsYMukgIVUGysaBda+vFFfeRTNDbpHoLXE/pS1XbqeuODGVzS3nExSpl5Fur3gHmicaBx6QcFbuaR/KWgowThJyUJD1ydX4dUBWZtNnU0+TlPqanrN4V4WbXaSAHNaVwSu/GhIzxW93IgqqWkqh0AQgEEyDASHg2mv24qqizQheGZoYYd+5UgN1lI3AM6rcIcipXNWJtbP5+L7LLR+LQDpkFzQ/65YeFGy+m6qFPRfwIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "uldolen.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.uldolen.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "uldolen.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.ulkoora.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5kqpgJlp1NP7s41Uua6jE7rJeOEd2GG7xeYCLe6to9m4fxJiiN7vMGQNckNzDyiAES/Cv98HRYbbWW+l05TWejY6hfAPC6Eb3QVdQuXsmL+Oq64Dy+9+ENbNKFXpV7oueiqFsw2xApVM1OvkeNocc/GFbJoPN0SnClC20usb/iR0gaPP4gN9RC8u1Gi+2PIRToDtx8NmiSKinRX6R1RNeXDEUUak8CgudLOvIIiSTOIQv04m0pMgCjfnpf0sJ62j3ADYtv6uYSYn/UHLN1p4rGAXrjq3JsgwxEEOspwQ3deMCJzirEghqrmssISU1p1wNGdYXYzZEnQyGVP2yGco3QIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "ulkoora.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.ulkoora.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "ulkoora.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.pelquiia.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA1EFy2Gc/8bisqafQ2yfTR4pgdpq6nj3ax31Ctv0FGT6B6f2sgdBrT8m/GKkPxv86s8lgCPaizXqcTjRPab9QSM4K0svB4CTX5VKZ2N92uRADgFzAFR/4RDFpWKQuRq4nVyjmeyuUJ6tnsjEqmdjMht1gQcCR6B2HzE+eDwXJ1UuXrKa0lhfhr8y0+cmBhtNxNUpmTxJsQbl6Ftq4Wn5n91/qcixl+ZMgses42Jtfu2sTo5NCdC/inJHCad3HDV004Ga7aC6F95CabWyAIUMxPCz9DjOjVI6jNG7hLPm8Ten1cNZPsb8ale0VPENVm9m6nisGp7xUW4u5LSlW2VShtQIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "pelquiia.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.pelquiia.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "pelquiia.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.calgaex.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAnnYS6j8cQKr4Hj1GWJaFnLyZFuKM9eQXHeQE5x8LiJjyxpgID/zqpusZvSjPlEVwTZmxO6xNpDJf4i2OrhBbRQ1gm5ureGA/4Zoj0Lhkq7fvWyi44y5iH0o9tp+t8CsjRbGxpZLegGvBtdjDmGfWaUvnnUsZ2Lk6on3vOhYEliEZh8N9d0aQut0QqZCH/bGVaOHyAFYB+XJZ0qKYZ8iXtlD17i1rvkQfFb/zCRRzxVVs4N43zPkB5BkfWdpoCSGG8GN+N42crNdQZ1F47fZagL8psdGh1vjNg5CsO4ZFSh/jLBiSGkiBVGjdv4sdsuUSOkynFBqTHucfoqFhofoMYwIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "calgaex.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.calgaex.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "calgaex.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.ralmust.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA1tY/ON9tbul0mBSiaJJzLfqYvMioE3Y72537m8pL0pEJ5eg8zavQ00YO2R17lb5yCUTvGQvalroFmjSJp5F20WhkQNDo1BvyVGcDc6hT7x9qk1NVunWKcHUu2Qs68DMuG5xCT9JmP1/5YUovUH689Dk6EGptNzqjJzrjirqxV/2k14SKwyp7GuxW6caVzb1lW+bOnh0MAOv43UT+ez1SewTGlIIt5a/nj7zmBXP01Ppr2X/UMxgesQygCV8tfQxT4Tmp8pOJ7C0RykC50DEeDNiJgv4ey5dFEJqp5CTqXFYAyh7L74jj8atamExHeNtRqnsXyL4eCnSu3+mo6XuT6wIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "ralmust.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.ralmust.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "ralmust.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.tamsemo.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA29qHBNmUXqjM1p3kA2SJ6/XEwMQ2rZW08fOyApwzI63+BsOP+HNQPrrHoc9+ww9m+zV7WR42HsMk79iZlF+Gu7oSSl/859r3BNqvLtjH8Z0TUTXYZlhl24L49kZUXqCOJKLaV0ObwzeD+Uv2cw/lEhg79609eKhBXP4eIjDTxOZOl26rEJ/qohrjEcO9nC52AWQtWdoqJvte/WTKbdIU5aMPuI1FJBsvudymlUIEl+AgBpertsEK5E2oqi4a+WQH0UPJPRD0YblbEVyFZ8To/L+vKoK3A7aAcat3iKTl9TAMjYk+6qix3CnPKckEzc/4HLTUGfXfnITTWmoM4uHTZQIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "tamsemo.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.tamsemo.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "tamsemo.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.ralsero.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA3p9Xw4FYwGb38gEnMBY9e68i4ONLBzRqkhqysS/EYfZpAHx/f2WklagzqsRAwpYfauHkBmh0sQipfb+v3VlQNwHeX89Cq5/f7Ucbc16dQGX6MDQWmI9I/X5eqtxq38XANrHgB712kDpG0dWWxvVFlwL5h/AKEMcBBToGarZOGGXnuzristqUo8Cmod/BYPVU3CRrJx4kctzLi+U6KPVnoMbW409utH0Vkgzas/w7jZZ6PFGS+TzSOlvN7afV6Ad5Gv/2kv7GIsp8E1Il0mf441NcS0mdpU+K2QmkvI5mfWfyB42W48OClyzPca5fazmIy9reyLwo6GaiXnuIh5+v0QIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "ralsero.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.ralsero.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "ralsero.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.sevloia.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvUY4Eogbe8T5BDXEoiOQ5x01jRWIytYyHVXQqdZvYJKkYuaXm6y+CU1klaeQpS0arELNyjo/0TvcDtaXB+w2RExlnyENGuPCbn1o2ExPwdG1vdmvJw9XvQmT6WJCyzCvuLJqMNAHc6BVAYPNEDfHL2AC8iFE3v1fet7T87M+o1m6gPofTiKkJYkTAjd8NO7wGHLPo3Vtx6H+JXmZmRSMbqPwWhsJ9PTbsVHwOQIL8KjPgX6JHiSsB477PVD3G1eXrUgfKY56nvtBG57ttbSDZZGUbq0FbkJfLvc9WtEFahEwQ2LXYH2aW5awmETXUzeZA013j07NhShbz08kDHTOZwIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "sevloia.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.sevloia.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "sevloia.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.zendodal.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0D5gmH5mkIio2iscQ1Rl5SVFQPbMuPix3OUsETrHWY0kY9Fvrk/9yyLkQN+X3F3sVUfAkL8URTbjfA/72FzrwRWkEGltMOtTMemmD8pJ+8TGBs67wVa2GRf+Q6PQSXOHanxwdhG2p4q/2LCtXLhIRzcA1OgCwB1lsN+E7U8LVjIVYjAXVJT8zLyuwcwS8couw7UGkLvocw1X966afo5T/DD9VmCqZpefMjHlCWQTgGo/TfuZn9z3VEcZiT+CSd1xJvlrnbycx0IvBE7W6/TTAYKxjUHvIJ7JuyTIdAHYmDhNjJ7961+pjxHqr5puAf1LHZPOCF5MTbg+3jiKpJ4iJwIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "zendodal.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.zendodal.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "zendodal.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.zenmeix.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA9/lPeGZL5NeX+HGNtkQXb9Q4O9M7wTikxe+yLeI+m/QgJb7gCTz75khxIvz734xLoZTLF1eyQesJ3F16U6Y38F8rfRZAvXzBoLNEIvt6KKH7HHNI5d8SpDd/tKnd2Lo0osJujlEDY84aeZnxVeAq263NZfyDwv0RfDVLBcD2LuIbd9zujSmLhJ2R6x2D/bsKpBmyPlcSS4pn08AcuHwevJ/HpSmak7tfREjPPXd34LHyBxGFBRzRY3HZwwj2u8OFmnmkBA+FUDVcpwNMVB0jqFodGNXnnB3DkyrTYgk4zdm79UvZrgnIQ+lCDsxlPi5iAtWybfKEtcsEInZ9xOAhSwIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "zenmeix.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.zenmeix.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "zenmeix.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.varrima.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAo1a8xvm72xxc327MYZ5gzUflwodWo9jJ8RP4Urx02xAliud50jsvZwRTs1H1CN3Jl2p2126KPleMqF0d++cSN60kPOOHYIuwc87iGtxKUnBVZuSJx4N2BUuNSjOVrg7/c4XdUw2ZrWKmsfZlzeLCRLqZDzazKPEqz87RfWdUb8cXGG12ZEnLx4FZKXWGSFINy2HyTn4KqDT99KeYhRJAtVCseyWxkmbNhstKUgkQktxWjvNzGOBT9Ckgary1RFT0x9vqDcDao5ggao0iHCDX52iYOXlgHekeK+B+nFp87LvlMhFojfWY44BFsCSpXnXU0NWNpvWXhFNhD+PtQAgwbQIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "varrima.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.varrima.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "varrima.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.kelravia.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwoXRKdcVi+ZZrIrSn1ZCa8vIGpnBvaCDsS14sFJfsqIbG6gZHLGBr9rxntwDvGeCLwGJTGmfPKxeZJTiPu0DSk8VmfYUF+gPPJhkdwhQfCNfj1L8uMlP4kEv6JZxr+ovtstHnLzj6n8O80Wsdkfs+TtClg66vPr/TW56qRnBPH0tGko/mQxxE0U3TZpm1+GCmyKuQrmQHt6oVy8sO/ie+2iftS5+lasy5h/2Km3ZwAcdHUJNe6BCQLgqYXcg9DJ2PUarV5Sc0UDM0kOGsuZAqUIrEn+R3b6c1JvaeIhQhp8lPPvJ5+8Q5jCZ/d3aYZZIGPgY2l0wjUjtsbCW/KtjdQIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "kelravia.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.kelravia.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "kelravia.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.jorseia.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvuv2J5l7mTyQ17akFHHUABgpLEnCDncqxpi1+4foyr8jL9WX6UTr3Xkig9qclcwLbW4z7DHmfNr0pHjoHJtI5gbAlXVF/YtrAk47e11GeTvJTkLH/TOc65hCiymvZ6x7ANVjff95mxgiTN934Y81rDX7mFsVFpCWdJ4lzsKLx5CUD50SB/M+WwI/IQQRNVzcsmcKA+Tn5uv5HRdpY6ZY6G8BGiKvx/KUbCZwbptoltaPwLdtSwKktgqPXRY0QGHMSJegbeQ84vB0eAgoRvMaFiZrnyqyboyMUtHLVayWQUEzaBQMREemKE278611uSms51Vp1XViIL1tOj8j5f2e6QIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "jorseia.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.jorseia.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "jorseia.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.veltama.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA38NwAhnzFGkMWAF8Ek1oFHxPRb/8TCAkMBhH6yZ3csdFbU743lQytLThzIfosFNVW6ZeZCAo4N/qDpIdI/SwLUdaVTQbWWtdFxx+SoaWltxZv8sQ4Gca+lxdq79Yy0qXYfBOCG015upZtNzJnd5W2TelMBVpPWiJiC52UbGXjb1RSRtF+tejvR0/259+Ni/QkFvqOUdLmrFDxlpb2SNMmThe8Cd2bAnL4AVCK1XaBO1TEQnrBuXtBnvixDrE/cc10xyuq8dWZ2Rqu7eo5f3OiPXy2/fjgdIS0qXsJZkWk2l85xGiVYmkM/X/bzfHxOC2jaDR0j+t2kiKHlIsSpVukQIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "veltama.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.veltama.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "veltama.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.vartaro.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxhZeAK+sJlOYTOSb0yPz6qJyQODyeC7ZMUJov3TKHYwHPqC4oQToOMfqSXEjK9FDDWWgJHeI6CATy0IXN3jWL0VPeyrFjSPpZJO4PYDdo1WJW7RANkG9vj4WbtZGYdZZ21uCdfMNzC1yJ1af8ai8Ji1fe14cH1C+qQXvfvkTdrc2+MhOGKEjdjG2vObBinARxG7GvZJOXXnZEnWtVPt8E2qa5TpXigEvIdeVK+ZNz5TEuArG1TX37/u+dV+tiQSn35OJF6tqbE0XQevnJhqUPUy+Jo9e0dOswqYY2/b9gaPURMl5ZV3+SDXrjudvabKPzr0QG9ibsRkGQKQrWIwDPwIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "vartaro.sc.imapkit.com",
+  "content": "v=spf1 ip4:192.0.2.0/24 ip4:198.51.100.0/24 ip4:203.0.113.0/24 ip6:2001:db8::/32 -all"
+ },
+ {
+  "type": "TXT",
+  "name": "_dmarc.vartaro.sc.imapkit.com",
+  "content": "v=DMARC1; p=reject; adkim=r; aspf=r"
+ },
+ {
+  "type": "MX",
+  "name": "vartaro.sc.imapkit.com",
+  "content": ".",
+  "priority": 0
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.arc.sc.imapkit.com",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAjoWkTUZUpMM83HcBVqztuLSXNfu82VK3y8azDP7u4QI/R1jze6IcrRo29F7PhVnQk+AEGCnHxSwAALyW+hkvN3DK9hd06HPZQ99TC46cRxqz6wOHry8kJVKAcd5X2Y6FfuXtxt7QPZd3iXdQfk5RifwglmLvTSt9fyXIdVAmwiKbzP8ItBwUAuSJ1Xofvn/RRSUPB0Wbiy39ZWjKm0WXFJcRCIeztkvX94Wrz7ljkO76cFN9YiJQuExhcPtt3QLz4UTWtoWefuK9MoOal8qea+jjlcA2mAZMPR53pxq70426dcYRVEmKdFyyT+fJAb5ZpbLRqmXp7OE3WeP5S8ZbXwIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "sc1._domainkey.fixture.example",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAnJODcDH2pw2/aFQyaKEWPIcebnI07tKJkSJWeCM8NB/ldy+FYFpNxx1q4wUU7xMdSMT4mou7jE8FicVwSMBjs4sNY8AaoYtQCe1YYgVveqAKzoCIr14ImXYL7TsVxYvW2BdM21bpKoHRkNqx4oAh+4ffZm34zpNLf7rVsaP6uu1rsIy92nEcr0QAvv5mCBnIA/1YbwVd7rp9TBw83d5jSTvVsfJLa3XXYTrRjII/R/zPldXYC265ujUVI86czZOOQjUQdxfI315hoMkFTyJOQMsWq17IfzsbroRa6LVdCgB8BaGf6HJddJ4Lg3qJM208TdAXhHnGmPWlzBMOWPqnxQIDAQAB"
+ },
+ {
+  "type": "TXT",
+  "name": "*._domainkey.example",
+  "content": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAnJODcDH2pw2/aFQyaKEWPIcebnI07tKJkSJWeCM8NB/ldy+FYFpNxx1q4wUU7xMdSMT4mou7jE8FicVwSMBjs4sNY8AaoYtQCe1YYgVveqAKzoCIr14ImXYL7TsVxYvW2BdM21bpKoHRkNqx4oAh+4ffZm34zpNLf7rVsaP6uu1rsIy92nEcr0QAvv5mCBnIA/1YbwVd7rp9TBw83d5jSTvVsfJLa3XXYTrRjII/R/zPldXYC265ujUVI86czZOOQjUQdxfI315hoMkFTyJOQMsWq17IfzsbroRa6LVdCgB8BaGf6HJddJ4Lg3qJM208TdAXhHnGmPWlzBMOWPqnxQIDAQAB",
+  "note": "every .example signing domain uses the fixture key"
+ }
+]

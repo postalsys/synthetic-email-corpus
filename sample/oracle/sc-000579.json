@@ -1,0 +1,67 @@
+{
+ "corpusId": "sc-000579",
+ "expected": {
+  "subject": "Teltatori pilvekujulised järjehoidjad",
+  "from": [
+   {
+    "name": "Margus Kõrpuu",
+    "address": "margus@teltator.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "kati_vararu@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2008-04-05T12:24:40.000Z",
+  "messageId": "<a9c4bce9-30bc-27d0-7c6e-9404C67a093f@teltator.sc.imapkit.com>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "d7f357f5b406bca48def64e1403e19f40f06745253535de3cfe1db82c299669b",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "arve-4038.png",
+    "contentType": "image/png",
+    "size": 30657,
+    "sha256": "e3f7ab1204cbf4d6fa7823a17b3e9165834266ed08ea1de59ef1934dbbfa1e0c"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "image/png",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "inline",
+    "filename": "arve-4038.png",
+    "contentId": null,
+    "size": 30657,
+    "sha256": "e3f7ab1204cbf4d6fa7823a17b3e9165834266ed08ea1de59ef1934dbbfa1e0c"
+   },
+   {
+    "path": "1",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 236,
+    "sha256": "a2c5df15b5d668e369c2e155d9653c65a419e367a01936b12c4f893666ac16e5",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "postalMime": [
+   "textSha256"
+  ],
+  "python": [
+   "textSha256"
+  ]
+ }
+}

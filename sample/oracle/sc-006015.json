@@ -1,0 +1,116 @@
+{
+ "corpusId": "sc-006015",
+ "expected": {
+  "subject": "Ulralen: kirja manus on liiga suur",
+  "from": [
+   {
+    "name": "George Fairshaw",
+    "address": "mailer-daemon@ulralen.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2017-03-02T17:29:49.000Z",
+  "messageId": "<15x88j52.59704j0s.15luy.3ixo.ICIKL@ostrlinix.example>",
+  "inReplyTo": "<TUUpkyqnKH2UddgAw-WxnXr_msS_-YzFA1+sx_tTmVCdzrcQy4h@sevvama.example>",
+  "references": [
+   "<TUUpkyqnKH2UddgAw-WxnXr_msS_-YzFA1+sx_tTmVCdzrcQy4h@sevvama.example>"
+  ],
+  "textSha256": "08c20a8126c61b94cb9c8ef8969d16401228705c6ed7d696a508ddf2494006bf",
+  "htmlSha256": "b336cdbaf4ed12b3e4f135a05930b8e87badade75871cde24a9472f0a7427043",
+  "attachments": [
+   {
+    "filename": "aruanne.png",
+    "contentType": "image/png",
+    "size": 10161,
+    "sha256": "dc53fcb508dc8bc6a5f0af5883d5e26c1f2223a7052c6e0df722a19830b7aea7"
+   },
+   {
+    "filename": null,
+    "contentType": "message/global-delivery-status",
+    "size": 674,
+    "sha256": "590b8a00cf82f9538ca6e1a43e217d5006c51e37948157701c92a245790c1c20"
+   },
+   {
+    "filename": null,
+    "contentType": "message/global",
+    "size": 2986,
+    "sha256": "6f725f2a45d5ac52687cb90539d9c81969d88e6055d330be3340c3c899883f3e"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0.0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 257,
+    "sha256": "da98319215e5800f47e8224ccfd23cdf50c7197293d2afb42aa9c24d2bd2d6ef",
+    "body": true
+   },
+   {
+    "path": "0.0.1",
+    "contentType": "text/html",
+    "charset": "UTF-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1376,
+    "sha256": "28def7af13b23d33a394d6d0a6ef85e23f9934c1c320a1aa2421f38c6ef3a464",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "image/png",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "aruanne.png",
+    "contentId": "<bkqq.voh>",
+    "size": 10161,
+    "sha256": "dc53fcb508dc8bc6a5f0af5883d5e26c1f2223a7052c6e0df722a19830b7aea7"
+   },
+   {
+    "path": "1",
+    "contentType": "message/global-delivery-status",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 674,
+    "sha256": "590b8a00cf82f9538ca6e1a43e217d5006c51e37948157701c92a245790c1c20"
+   },
+   {
+    "path": "2",
+    "contentType": "message/global",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 2986,
+    "sha256": "6f725f2a45d5ac52687cb90539d9c81969d88e6055d330be3340c3c899883f3e"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "postalMime": [
+   "htmlSha256"
+  ],
+  "python": [
+   "attachmentCount",
+   "htmlSha256"
+  ]
+ }
+}

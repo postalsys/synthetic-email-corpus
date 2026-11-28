@@ -1,0 +1,166 @@
+{
+ "corpusId": "sc-002206",
+ "expected": {
+  "subject": "Quingama Craft Sampler, Edition 7",
+  "from": [
+   {
+    "name": "",
+    "address": "peter@quingama.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "ruth.gledridge48@quingama.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "ruth.gledridge48@quingama.example"
+   }
+  ],
+  "date": "2011-02-05T09:26:04.000Z",
+  "messageId": "<mccksbr.7.5022485100.18137.ltjvfqfif_gtwsmjvuf.lih@quingama.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "d084b22f59e5209cd4c58963906a5ebb95498a39fa7781855e40b3b7034e4367",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 42,
+    "sha256": "9590edb1dbc76f9b148144ab02103553fe17b1fafc11a74d13996b4268dc4672"
+   },
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 26,
+    "sha256": "251091ce62d5d0573cdbc0f0ee8c60424244e645203cf204a21c4435459be31b"
+   },
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 28,
+    "sha256": "d9e520a3ff048fb44df08be99ae17cadce72b18c9abc8bce3d0a817834d04c1b"
+   },
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 28,
+    "sha256": "4c96a81f29de8fc49c089f07cc364fd38ca434c08b62abcfa91d0223fed35fc4"
+   },
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 13,
+    "sha256": "f13ae459b71a8f02e6dba8ff38d6fc212b1ae0ca8b9f5979b71037deda0da740"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 445,
+    "sha256": "c1be7ffff4eff3db968ca958d5aca1132b96777575fe1809cc20b1be650320fc",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 126,
+    "sha256": "8eecaf719dc22dd3201dfacca85050ea71b9714571e6ac0be4783d8d40be55ff",
+    "body": true
+   },
+   {
+    "path": "2.0.m",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 42,
+    "sha256": "9590edb1dbc76f9b148144ab02103553fe17b1fafc11a74d13996b4268dc4672"
+   },
+   {
+    "path": "2.1.m",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 26,
+    "sha256": "251091ce62d5d0573cdbc0f0ee8c60424244e645203cf204a21c4435459be31b"
+   },
+   {
+    "path": "2.2.m",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 28,
+    "sha256": "d9e520a3ff048fb44df08be99ae17cadce72b18c9abc8bce3d0a817834d04c1b"
+   },
+   {
+    "path": "2.3.m",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 28,
+    "sha256": "4c96a81f29de8fc49c089f07cc364fd38ca434c08b62abcfa91d0223fed35fc4"
+   },
+   {
+    "path": "2.4.m",
+    "contentType": "text/plain",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 13,
+    "sha256": "f13ae459b71a8f02e6dba8ff38d6fc212b1ae0ca8b9f5979b71037deda0da740"
+   },
+   {
+    "path": "3",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 146,
+    "sha256": "da8091839349348080f16bd21f9836f63b01597862789c96c8bda4cf80555a31",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "postalMime": [
+   "attachmentCount",
+   "textSha256"
+  ],
+  "python": [
+   "attachmentCount",
+   "textSha256"
+  ]
+ }
+}

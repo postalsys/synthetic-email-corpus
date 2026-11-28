@@ -1,0 +1,60 @@
+{
+ "corpusId": "sc-001125",
+ "expected": {
+  "subject": "Teltatori kleepsunädal algab",
+  "from": [
+   {
+    "name": "Toomas Tõnsalu",
+    "address": "toomas.tonsalu@teltator.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2009-02-08T13:24:48.000Z",
+  "messageId": "<6rkx550w6061596748t3242pia9r8aovlo17op66q366@sevvama.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "736c93b4191f7db02646e2860b0ac7d5d52bfe3f683c185c3559d75be49a8250",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "invoice.pdf",
+    "contentType": "application/pdf",
+    "size": 2295,
+    "sha256": "0a7533f42b51debeebfc6affa764914ebd9e7d2631c15b86a10a6b3954b62123"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 11,
+    "sha256": "30173fa2d05ca326286b0c701f613b0db4e8fa2b97577f10d8aab649c538f712",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/pdf",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "invoice.pdf",
+    "contentId": null,
+    "size": 2295,
+    "sha256": "0a7533f42b51debeebfc6affa764914ebd9e7d2631c15b86a10a6b3954b62123"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

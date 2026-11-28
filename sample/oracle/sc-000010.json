@@ -1,0 +1,47 @@
+{
+ "corpusId": "sc-000010",
+ "expected": {
+  "subject": "Tea",
+  "from": [
+   {
+    "name": "",
+    "address": "samuel.morden@tamdoro.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "samuel.morden@tamdoro.example"
+   }
+  ],
+  "date": "2005-05-02T20:27:47.000Z",
+  "messageId": "<7VJscEnFXUcw.INUD9E4V@kavdonix.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "e227fdfa5daf8a279db1e378933f2c784c8ddd21993dd5220c0106a0247a5f09",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 6,
+    "sha256": "35631a5b19e4a33dd3f7de49da4b88e80efbdce82f2eb5ba47c06526ed0efe81",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

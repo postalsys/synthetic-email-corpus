@@ -1,0 +1,38 @@
+X-GM-THRID: 2261454306055015861
+X-Gmail-Received: 78c4682dace28193d0f528412ed44fb5451a6e4c
+Delivered-To: samuel.standen@veldoon.example
+Received: by 30.71.977.12 with SMTP id e35uo27223kyq;        Sat, 1 Apr
+ 2006 01:07:28 -0800 (PST)
+Received: by 72.62.117.1 with SMTP id p7by845866eco;        Sat, 01 Apr
+ 2006 01:07:28 -0800 (PST)
+Return-Path: <info@sevloia.sc.imapkit.com>
+Received: from kelnimo.example (kelnimo.example [203.0.113.120])        by
+ kavrator.example with ESMTP id o3nf9924680ern.4842.525.5.500.021.02;
+ Sat, 01 Apr 2006 01:07:28 -0800 (PST)
+Received-SPF: neutral (teltator.sc.imapkit.com: 203.0.113.120 is neither
+ permitted nor denied by domain of info@sevloia.sc.imapkit.com)
+Received: from internal by kelnimo.example;	for
+ <samuel.standen@veldoon.example>; Sat, 1 Apr 2006 11:07:27 +0200
+Date: Sat, 1 Apr 2006 11:07:26 +0200
+Message-Id: <636162917092.aH78aT3L336427@brariix.example>
+From: info@sevloia.sc.imapkit.com
+To: samuel.standen@veldoon.example
+Subject: Pakk on saabunud
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="--dyfb195377793932329809665"
+X-Scanned-By: TNVXOqdxgs 2.52 on 775.5.2.679
+
+This is a multi-part message in MIME format.
+----dyfb195377793932329809665
+Content-Type: text/plain; charset="ISO8859-1"
+Content-Transfer-Encoding: binary
+
+Teie pakk on jõudnud väljastuspunkti
+
+Saatja   : Sevloia
+Kogus : 2 karpi
+Väljastuspunkt : Pilvehoov
+Sisu : märkmikud
+ 
+
+----dyfb195377793932329809665--

@@ -1,0 +1,59 @@
+{
+ "corpusId": "sc-000236",
+ "expected": {
+  "subject": "[#NVT-284613]: kavaleht",
+  "from": [
+   {
+    "name": "",
+    "address": "rein.kalmets64@sevquiix.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "rein.kalmets64@sevquiix.example"
+   }
+  ],
+  "date": "2006-11-03T09:13:51.000Z",
+  "messageId": "<mknpv3.zkfmam@ralloora.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "2c2594a4da9e3297a439fd06cef8a4d9a8f1d11e409db55ef7f7fb25b85b1ff6",
+  "htmlSha256": "8c2ff561db6a2e2bf5ac3436988c52aec5fa777e281c25ae7065196849552096",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-15",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 538,
+    "sha256": "1e371b58dffa23e0e53dcc1b3bb79045943036ec0711b737e214bf72dcf973e1",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "ISO-8859-15",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 824,
+    "sha256": "f94b2ba17b78b08d5a6b663275eb8117895328902d7ccb1e6be1e32874dc2b0b",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

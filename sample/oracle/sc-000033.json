@@ -1,0 +1,46 @@
+{
+ "corpusId": "sc-000033",
+ "expected": {
+  "subject": "Kutse Branimo ?Paberist valgus? töötuppa ? UUS KUUPÄEV!",
+  "from": [
+   {
+    "name": "Jaan Halmaa",
+    "address": "jaan@branimo.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Jaan Halmaa",
+    "address": "jaan@branimo.example"
+   },
+   {
+    "name": "Kadri Palmets",
+    "address": "kadri.palmets32@branimo.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-01-17T09:06:47.000Z",
+  "messageId": "<8a9c8208be6c70637c89f5a5c9494950ab195b@varlima.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "23b991a60e4da22621550415cbcc7dd71c9dd0eb444be4476da9481d13046c30",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-4",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 2054,
+    "sha256": "da56e47ac72c3602dc2713f6ecbf06a195134c601a5bacd53921d5439814fd65",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

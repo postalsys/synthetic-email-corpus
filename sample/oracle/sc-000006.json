@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000006",
+ "expected": {
+  "subject": "RE: Mystery tiles from the Zendodal cupboard - any ideas?",
+  "from": [
+   {
+    "name": "Ruth Gledwick",
+    "address": "ruth@zendodal.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-02-12T17:51:41.000Z",
+  "messageId": "<594154z571n9$oi6b9412$d58j4935@bramust.example>",
+  "inReplyTo": "<4b401714cfe2fa3ae3e39a00c@sevvama.example>",
+  "references": [],
+  "textSha256": "0bc33c519a3ff4ced3f476e291e4dcd75177ca591fde8e26f6f89232a87b41f2",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 2357,
+    "sha256": "f6aa0f68338add8b88cfb92c4dacea39aead5311084e42947d04828855b0db17",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

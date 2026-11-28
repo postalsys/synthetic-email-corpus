@@ -1,0 +1,148 @@
+{
+ "corpusId": "sc-000061",
+ "expected": {
+  "subject": "Kutse",
+  "from": [
+   {
+    "name": "Kristel Põllill",
+    "address": "kristel.pollill@tamsemo.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Kristel Põllill",
+    "address": "kristel.pollill@tamsemo.sc.imapkit.com"
+   },
+   {
+    "name": "Marseia",
+    "address": "siim.saakivi@marseia.example"
+   },
+   {
+    "name": "Kati Põlaru",
+    "address": "kpolaru@ulrator.example"
+   },
+   {
+    "name": "Tiiu Halaru",
+    "address": "tiiu@sortaro.example"
+   },
+   {
+    "name": "Jaan Saaaru",
+    "address": "jsaaaru@ulrator.example"
+   },
+   {
+    "name": "Margus Saasepp",
+    "address": "margus.saasepp@quinvama.example"
+   },
+   {
+    "name": "Ostrriex",
+    "address": "peeter@ostrriex.example"
+   },
+   {
+    "name": "Liis Märkivi",
+    "address": "liis.markivi@tamsemo.sc.imapkit.com"
+   },
+   {
+    "name": "Siim Laaaru",
+    "address": "siimlaaaru@tamsemo.sc.imapkit.com"
+   },
+   {
+    "name": "Kristel Tõnmäe",
+    "address": "kristeltonmae@tamsemo.sc.imapkit.com"
+   },
+   {
+    "name": "Tõnu Siloja",
+    "address": "tsiloja@tamsemo.sc.imapkit.com"
+   },
+   {
+    "name": "Varrima",
+    "address": "piret.saamae43@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Ralmust",
+    "address": "ybtx.vnuub.173@ralmust.sc.imapkit.com"
+   },
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   },
+   {
+    "name": "Piret Varoja",
+    "address": "piret@varkotor.example"
+   },
+   {
+    "name": "Velmudal",
+    "address": "anu_randlill@velmudal.sc.imapkit.com"
+   },
+   {
+    "name": "Varrima",
+    "address": "tonu.koroja@varrima.sc.imapkit.com"
+   },
+   {
+    "name": "Ralvaex",
+    "address": "maarja@ralvaex.sc.imapkit.com"
+   },
+   {
+    "name": "Jaan Silvere",
+    "address": "jaan@tamsemo.sc.imapkit.com"
+   },
+   {
+    "name": "Anu Põlmäe",
+    "address": "anu.polmae25@telvalen.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-08-18T14:11:24.000Z",
+  "messageId": "<c4bfd6b35616416a35f2b25029a395ece04686@kavquitor.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "e99fa9d437a24a8deee886d2ec2ea623bf6dc561d1443b835463eacd54bd23a9",
+  "htmlSha256": "f0fda50ae3f7c520c5647be04f1391290e837712efce6efe3785584592424077",
+  "attachments": [
+   {
+    "filename": "arve.pdf",
+    "contentType": "application/octet-stream",
+    "size": 3104,
+    "sha256": "7118388491c67c5b90bf6604236505a77008dfc08051154b214ef34bcaae4e5d"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 146,
+    "sha256": "caffaf3f1a5ada844feaf69973aea1651b87c16bc00d00066454e3c9051320c4",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1833,
+    "sha256": "d60d621f5e118a11b16856e90c2afb04b7596dd2435ce72f3922f4a57fb3b978",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/octet-stream",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "arve.pdf",
+    "contentId": null,
+    "size": 3104,
+    "sha256": "7118388491c67c5b90bf6604236505a77008dfc08051154b214ef34bcaae4e5d"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

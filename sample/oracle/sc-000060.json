@@ -1,0 +1,51 @@
+{
+ "corpusId": "sc-000060",
+ "expected": {
+  "subject": "Ixadonix: The Pocket Parade Collection",
+  "from": [
+   {
+    "name": "Hannah Lindton",
+    "address": "hannah.lindton15@ixadonix.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "hannah.lindton15@ixadonix.sc.imapkit.com"
+   }
+  ],
+  "date": "2005-11-08T13:16:43.000Z",
+  "messageId": "<89779171218930.6790.wbbhg@kavquima.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "9c46c32d07b86494a100b18fa2cc4bab9b80ffe89a66f7122499424f89168984",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1201,
+    "sha256": "8f38c5d7428bedb96e40fc2ee0761f8c167adba6774bb08b58167d3c4593da67",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "python": [
+   "date"
+  ]
+ }
+}

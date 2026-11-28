@@ -1,0 +1,65 @@
+{
+ "corpusId": "sc-000034",
+ "expected": {
+  "subject": "Tamdoro taskupilvede laat on kohal!",
+  "from": [
+   {
+    "name": "",
+    "address": "samuel.morden@tamdoro.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "samuel.morden@tamdoro.example"
+   }
+  ],
+  "date": "2005-08-07T14:38:01.000Z",
+  "messageId": "<b2FzqYlT2BSE.7sr1jidw@kavdonix.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "56c9a7f4caddf5685c2747996e7636f30d51a6f5882ce90ca7581ea02c765131",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "Päevakord leping.txt",
+    "contentType": "application/octet-stream",
+    "size": 6000,
+    "sha256": "b08778885f674c84ca543a0b97d86a04ad0ca7797fc4dfb2af2ac8d0b49649bc"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "quoted-printable",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 33,
+    "sha256": "56c9a7f4caddf5685c2747996e7636f30d51a6f5882ce90ca7581ea02c765131",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/octet-stream",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "Päevakord leping.txt",
+    "contentId": null,
+    "size": 6000,
+    "sha256": "b08778885f674c84ca543a0b97d86a04ad0ca7797fc4dfb2af2ac8d0b49649bc"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

@@ -1,0 +1,202 @@
+{
+ "corpusId": "sc-000436",
+ "expected": {
+  "subject": "Ralmusti näitusesari toob paberilinnad lugemissaalidesse",
+  "from": [
+   {
+    "name": "Mari Silaru",
+    "address": "mari_silaru@ralmust.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "peeter.laamaa34@lumvator.example"
+   },
+   {
+    "name": "",
+    "address": "kadri@lumvator.example"
+   },
+   {
+    "name": "",
+    "address": "priit_tonmae@lumvator.example"
+   },
+   {
+    "name": "",
+    "address": "mlepsalu@veltama.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "anu.polsalu@velsenix.example"
+   },
+   {
+    "name": "",
+    "address": "ulle_randkivi@veltama.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "maarja_randpuu@calradal.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "asaaste@sevquiix.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "priit@sevquiix.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "helen.lepvere@teltalen.example"
+   },
+   {
+    "name": "",
+    "address": "kalle@varseon.example"
+   },
+   {
+    "name": "",
+    "address": "jaan.maroja@varseon.example"
+   },
+   {
+    "name": "",
+    "address": "kallepalaru@ulquiora.example"
+   },
+   {
+    "name": "",
+    "address": "htonaru@velseix.example"
+   },
+   {
+    "name": "",
+    "address": "tkormets@velseix.example"
+   },
+   {
+    "name": "",
+    "address": "siim@velseix.example"
+   },
+   {
+    "name": "",
+    "address": "peeter.korste89@halnion.example"
+   },
+   {
+    "name": "",
+    "address": "priit.varsepp@zenmeix.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "margus.palaru@zenmeix.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "kkuumaa@teltalen.example"
+   },
+   {
+    "name": "",
+    "address": "maarja@jorvavia.example"
+   },
+   {
+    "name": "",
+    "address": "mart_kuuste@braravia.example"
+   },
+   {
+    "name": "",
+    "address": "mihkeltonsepp@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "kristel@zendodal.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "shalsalu@kelnist.example"
+   },
+   {
+    "name": "",
+    "address": "triin.metslill97@kelnist.example"
+   },
+   {
+    "name": "",
+    "address": "hkorste@marmeex.example"
+   },
+   {
+    "name": "",
+    "address": "mari@marmeex.example"
+   },
+   {
+    "name": "",
+    "address": "anu@marmeex.example"
+   },
+   {
+    "name": "",
+    "address": "ulle@jorkotor.example"
+   },
+   {
+    "name": "",
+    "address": "urmas_maroja@jorkotor.example"
+   },
+   {
+    "name": "",
+    "address": "ssaamae@jorkotor.example"
+   },
+   {
+    "name": "",
+    "address": "kristel_polpuu@tamtaix.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "tpalaru@tamtaix.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "lkormets@tamtaix.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "priit.laaoja23@tamtaix.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "amarmaa@vellion.sc.imapkit.com"
+   },
+   {
+    "name": "",
+    "address": "mari.marsalu@vellion.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-11-10T08:45:23.000Z",
+  "messageId": "<527429m7f939$o8d71373$5ux1u710$@ostrnion.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "84aba50a008f6449ff7d2ff1807be3548258d5d6dd31efd68d02df66c3fb5ffd",
+  "htmlSha256": "d69d6f97c25843f0766af8affda10f4554eb42f91390ed4c69457b94b0ca052b",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "windows-1257",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 2117,
+    "sha256": "954ee8bb61575fe392f155a3b5575d95c0f26fd284857e1ba62379c4f31aebd6",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "windows-1257",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 4971,
+    "sha256": "1ec12fc8346416f300dac56cb74a9fbeaf81bc9285de53ebf2d9cff3cdf03025",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

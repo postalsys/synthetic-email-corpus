@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000449",
+ "expected": {
+  "subject": "[Marraora] Palun vaata üle: \"Paberist laternad\"",
+  "from": [
+   {
+    "name": "Marraora",
+    "address": "urmas_kuuoja@marraora.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "lkalmets@kelmedal.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-08-22T06:45:07.000Z",
+  "messageId": "<8de17338177a3c078a6dbf04a28475c6@marraora.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "544487b556cd9cc45da2c229178805d7e12fc154a6b70fb981eb87ba12daf401",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "UTF-8",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1342,
+    "sha256": "125ce022acb03c7100e8ca191834f508202afe471836bca9d3a3a440ba5d8c78",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

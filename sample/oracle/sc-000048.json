@@ -1,0 +1,65 @@
+{
+ "corpusId": "sc-000048",
+ "expected": {
+  "subject": "Pilvepliiats",
+  "from": [
+   {
+    "name": "Toomas Tõnsalu",
+    "address": "toomas.tonsalu@teltator.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "Toomas Tõnsalu",
+    "address": "toomas.tonsalu@teltator.sc.imapkit.com"
+   }
+  ],
+  "date": "2005-12-01T13:44:07.000Z",
+  "messageId": "<a12a7e40d470ee0de48aec3a7e@sevvama.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "9cef9a5a946847e62a8463bdbe7cd562c2a0a46027a3c530f2ed0c229c8bf5d2",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "slides_3374.doc",
+    "contentType": "application/msword",
+    "size": 41472,
+    "sha256": "7d51cd08f3563631d6cf2377a657444d0806acbdddb56aab58adfffeb3004aa9"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 44,
+    "sha256": "a2ffb7f23524c9c451077f3c474e88eee0e578a42856d1a574dc380e07cb0145",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/msword",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "slides_3374.doc",
+    "contentId": null,
+    "size": 41472,
+    "sha256": "7d51cd08f3563631d6cf2377a657444d0806acbdddb56aab58adfffeb3004aa9"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

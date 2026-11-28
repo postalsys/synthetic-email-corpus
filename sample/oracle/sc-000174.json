@@ -1,0 +1,60 @@
+{
+ "corpusId": "sc-000174",
+ "expected": {
+  "subject": "Paper Selection for Your Lumquiro Lantern Workshop.",
+  "from": [
+   {
+    "name": "",
+    "address": "sophie_stanford@lumquiro.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-01-07T19:30:22.000Z",
+  "messageId": "<93646220.5140902788304.RadnEpug.laswbj@ostrmuon.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "994e60602b4c136b7431888364ec4db7bce99b390430dcd9f2525c8320b8b9fe",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "invoice.txt",
+    "contentType": "text/plain",
+    "size": 322,
+    "sha256": "0c2054126e7f66d52a6d8a951b5d61c72f12785a197bca619ac832fd3c5b3d69"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 683,
+    "sha256": "2414b9d1728353ccca8741a3a1372c69db3add5473d70d43eaf6647f1be3b05b",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": "attachment",
+    "filename": "invoice.txt",
+    "contentId": null,
+    "size": 322,
+    "sha256": "0c2054126e7f66d52a6d8a951b5d61c72f12785a197bca619ac832fd3c5b3d69"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

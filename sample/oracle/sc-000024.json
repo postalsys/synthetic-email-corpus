@@ -1,0 +1,82 @@
+{
+ "corpusId": "sc-000024",
+ "expected": {
+  "subject": "Paberist pilvelinn (Veldooni meisterdusõhtu)",
+  "from": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "kadri.palmets32@branimo.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "date": "2005-05-04T16:30:14.000Z",
+  "messageId": "<1ccb134506e5916af1298716aa@sevvama.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "db056c992e692798e21a845bbc3468af3003a5073934859f3340dbc2ff940f34",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "aruanne.doc",
+    "contentType": "application/msword",
+    "size": 10108,
+    "sha256": "a421761f4bfb6aa2002c1f9bd37f96b5d2bd08d74c1ce4efbe94fd2e3d954207"
+   },
+   {
+    "filename": "aruanne.doc",
+    "contentType": "application/msword",
+    "size": 9266,
+    "sha256": "e3c2b26bc01bf0fd508a16875c1edf703c720089119609d359998eb436158c78"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 183,
+    "sha256": "6ab86dcc9df09830cbf8100065276785e62b6803d05d563ba317df0f634abc7c",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "application/msword",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": "attachment",
+    "filename": "aruanne.doc",
+    "contentId": null,
+    "size": 10108,
+    "sha256": "a421761f4bfb6aa2002c1f9bd37f96b5d2bd08d74c1ce4efbe94fd2e3d954207"
+   },
+   {
+    "path": "2",
+    "contentType": "application/msword",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": "attachment",
+    "filename": "aruanne.doc",
+    "contentId": null,
+    "size": 9266,
+    "sha256": "e3c2b26bc01bf0fd508a16875c1edf703c720089119609d359998eb436158c78"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

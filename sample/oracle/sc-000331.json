@@ -1,0 +1,67 @@
+{
+ "corpusId": "sc-000331",
+ "expected": {
+  "subject": "Read: Where should the display signs go?",
+  "from": [
+   {
+    "name": "Tõnu Lepmaa",
+    "address": "tonu.lepmaa39@kelmemo.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2007-06-26T09:59:23.000Z",
+  "messageId": "<042126a8056v$7j46kly5$9j44o4r6@mardoex.example>",
+  "inReplyTo": null,
+  "references": [
+   "<485200r81557$ev731704$7z09v2u2@mardoex.example>",
+   "<!&!NGJVOLSBSBQMKYYVMBMYJREpDmIKKNuIziKHFat8D2iWtCDIZTWOAGTcmxBZaCOByDUNalWyE/rMRUEFYB==@teltator.sc.imapkit.com>",
+   "<055169l4018r$gfc0jl83$4x16f9l5@mardoex.example>",
+   "<!&!IWWYLUXZLXBKGATMBRHCDEVaCyGROMgNivIHAru2M5mSkNKESETURRSO8zHS8KGCeePevHRRsF3IRFUQRA==@teltator.sc.imapkit.com>",
+   "<2c684b1a983d$53643z51$7n64w0a1@mardoex.example>",
+   "<!&!XOLOSQSCWTLSUTHJCOPCTIAgQcFTBMnWhmIBYrt4J0nThYZQYECHDQWW4JhiEEmRfqDOzocNs9aAMPOUAE==@teltator.sc.imapkit.com>"
+  ],
+  "textSha256": "339bcfda26a7c070c143023b8724f570a459b6a9d550f2c13775120cb78eb1b0",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": null,
+    "contentType": "message/disposition-notification",
+    "size": 249,
+    "sha256": "1ac37b0219104d4abdde207ff363db01357c28349462a692d7e5fbf02ef48c23"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "windows-1257",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 216,
+    "sha256": "5607608df02501c99b230d2f2aab3d646c5855174bc8934881be3fc377ae36ac",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "message/disposition-notification",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 249,
+    "sha256": "1ac37b0219104d4abdde207ff363db01357c28349462a692d7e5fbf02ef48c23"
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

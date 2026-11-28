@@ -1,0 +1,59 @@
+{
+ "corpusId": "sc-000149",
+ "expected": {
+  "subject": "Make room for crafts with Zenninix",
+  "from": [
+   {
+    "name": "Zenninix",
+    "address": "samuel.dunwell@zenninix.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "george@zenninix.example"
+   }
+  ],
+  "date": "2006-08-16T17:36:41.000Z",
+  "messageId": "<591G1BD9.3621C265@jormeon.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "0c435fb649bf9d8f273f7ec7bb9c1ed6fb1cb8c35edafdefce026223b05b4f0e",
+  "htmlSha256": "54408b5ce0f895c9faffaf3e7c2897eb34162c6a4be63085bf380af812754eac",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "us-ascii",
+    "transferEncoding": "7bit",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 1323,
+    "sha256": "7f3356eaf8877e0b1cba19ef93789a7ce785a2e8cd1acaec89fa33c03693a18c",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "7bit",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 4703,
+    "sha256": "6d4d3d4766385b02c707500af1a0e8342c9b3ec7fdef0518f91c386a79e87429",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

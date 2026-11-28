@@ -1,0 +1,46 @@
+{
+ "corpusId": "sc-000136",
+ "expected": {
+  "subject": "Zenninix Paper Village: Your Lantern Lane Preview",
+  "from": [
+   {
+    "name": "Zenninix",
+    "address": "support@zenninix.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2006-06-30T05:46:24.000Z",
+  "messageId": "<5250874.3515150820787.DjgtZtfr.napmi@ulmeia.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": null,
+  "htmlSha256": "6e502693e725bfdf971a9ce06dedc1ce603723683dd84e5695fb58cda84f5164",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/html",
+    "charset": null,
+    "transferEncoding": "7bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 7763,
+    "sha256": "e6662d722c73f692c7f1ca725d8e241ea41269eba6e440dd8f875c753920d31e",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "python": [
+   "htmlSha256"
+  ]
+ }
+}

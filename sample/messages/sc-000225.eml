@@ -1,0 +1,53 @@
+X-GM-THRID: 8690584867873536989
+X-Gmail-Labels: Avatud
+Delivered-To: samuel.standen@veldoon.example
+Received: by 48.71.721.95 with SMTP id u93az46822wfb;        Sun, 24 Dec
+ 2006 11:16:33 -0800 (PST)
+Received: by 35.030.26.4 with SMTP id s1lq650966jox.3684765241393;
+ Sun, 24 Dec 2006 11:16:33 -0800 (PST)
+Return-Path: <thomasdunwell@zenninix.example>
+Received: from ulrimo.example ([192.0.2.105])        by ostrlinix.example
+ with ESMTP id e6fz350281bka.8908.243.45.170.25.93;        Sun, 24 Dec 2006
+ 11:16:33 -0800 (PST)
+Received-SPF: pass (ixadonix.sc.imapkit.com: domain of
+ thomasdunwell@zenninix.example designates 192.0.2.105 as permitted sender)
+Received: from ulrimo.example (ulrimo.example [127.0.0.1])	by
+ ulrimo.example (Postfix) with ESMTP id d12bd382982	for
+ <samuel.standen@veldoon.example>; Sun, 24 Dec 2006 14:15:19 -0500 (EST)
+Message-ID: <1653094.9124906035186.RkgkVcvg.plzek@ulmeia.example>
+Date: Sun, 24 Dec 2006 14:14:58 -0500 (EST)
+From: Zenninix <thomasdunwell@zenninix.example>
+To: Samuel Standen <samuel.standen@veldoon.example>
+Subject: Your Zenninix Desk Lamp Is on Its Way
+Mime-Version: 1.0
+Content-Type: multipart/mixed;
+ boundary=2551317.1992970782997.YvfmRyki.zawju.zva98.uslbodyunv.dqn
+
+--2551317.1992970782997.YvfmRyki.zawju.zva98.uslbodyunv.dqn
+Content-Type: text/html
+Content-Transfer-Encoding: 7bit
+
+<p>Hello $data.FIRST_NAME,</p>
+
+<p>We’re writing to let you know that your <b><i>Mica L2</i></b> desk lamp has left our warehouse and is headed to the address below:</p>
+
+<table>
+<tr><td><b>Street 1</b>:</td><td>48 Thimble Fairridge</td></tr>
+<tr><td><b>Street 2</b>:</td><td></td></tr>
+<tr><td><b>Town</b>:</td><td>Larkwick</td></tr>
+<tr><td><b>Region</b>:</td><td>Mere</td></tr>
+<tr><td><b>Postcode</b>:</td><td>LM4 8TX</td></tr>
+<tr><td><b>Country</b>:</td><td>Avenland</td></tr>
+</table>
+
+<p>Your lamp and shade are packed in the same box, with the fitting tucked into a small cardboard sleeve. Please check both ends of the box before recycling it, as the sleeve can slip beneath the packing insert during transit.</p>
+ 
+<p>Standard delivery takes 4 to 7 business days. If the parcel hasn’t arrived by the end of that window, reply to this message and we’ll check its status with the carrier.</p>
+
+<p>
+Best, <br />
+Mara Bell, Zenninix Shipping 
+</p>
+
+
+--2551317.1992970782997.YvfmRyki.zawju.zva98.uslbodyunv.dqn--

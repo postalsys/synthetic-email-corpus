@@ -1,0 +1,118 @@
+{
+ "corpusId": "sc-001516",
+ "expected": {
+  "subject": "Kalle, did your kite flyer make it to the craft desk? FW: Message returned undelivered",
+  "from": [
+   {
+    "name": "Kati Palkivi",
+    "address": "kati_palkivi@velmudal.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "Kalle Tõnvere",
+    "address": "kalle@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2009-09-06T10:55:45.000Z",
+  "messageId": "<KEA163-L24AEHUP72G86V0604JZJ360PF11@ixaraia.example>",
+  "inReplyTo": "<KeC3r3btU7239786k@haltast.example>",
+  "references": [
+   "<KeC3r3btU7239786k@haltast.example>"
+  ],
+  "textSha256": "725a81df290414d46727e1b3ced874a9b689f5b6f4e13720ffcf3b89ce97014f",
+  "htmlSha256": "bbc277b704062856db26df94676034c5a8935a7b85d3cb4a6a6a95aa72b10443",
+  "attachments": [
+   {
+    "filename": "scan-3692",
+    "contentType": "message/delivery-status",
+    "size": 280,
+    "sha256": "1aa765e94b3187bd74023443a41ba6f80315f596aa3e9395eb5060c5a53645b5"
+   },
+   {
+    "filename": null,
+    "contentType": "text/plain",
+    "size": 858,
+    "sha256": "5befc8145c38db0117915a6649d25fe7a6e131a05202023937a08410ad86d71d"
+   },
+   {
+    "filename": null,
+    "contentType": "text/html",
+    "size": 3473,
+    "sha256": "f511b896e85ef916c4621c57cdad2d2baa7e1c3f68cef6780e1e3c8824277be8"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0.0",
+    "contentType": "text/plain",
+    "charset": "Windows-1252",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 1498,
+    "sha256": "725a81df290414d46727e1b3ced874a9b689f5b6f4e13720ffcf3b89ce97014f",
+    "body": true
+   },
+   {
+    "path": "0.1",
+    "contentType": "text/html",
+    "charset": "Windows-1252",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 4555,
+    "sha256": "24d251bc194120617a85d1f84a29e8aa32d79fc28aba93f9bb276f98b2d9b1b4",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "message/delivery-status",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "scan-3692",
+    "contentId": null,
+    "size": 280,
+    "sha256": "1aa765e94b3187bd74023443a41ba6f80315f596aa3e9395eb5060c5a53645b5"
+   },
+   {
+    "path": "2.m.0",
+    "contentType": "text/plain",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 858,
+    "sha256": "5befc8145c38db0117915a6649d25fe7a6e131a05202023937a08410ad86d71d"
+   },
+   {
+    "path": "2.m.1",
+    "contentType": "text/html",
+    "charset": "iso-8859-1",
+    "transferEncoding": "quoted-printable",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 3473,
+    "sha256": "f511b896e85ef916c4621c57cdad2d2baa7e1c3f68cef6780e1e3c8824277be8"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "mailparser": [
+   "attachmentCount"
+  ],
+  "postalMime": [
+   "attachmentCount"
+  ],
+  "python": [
+   "attachmentCount"
+  ]
+ }
+}

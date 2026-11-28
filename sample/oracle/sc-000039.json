@@ -1,0 +1,81 @@
+{
+ "corpusId": "sc-000039",
+ "expected": {
+  "subject": null,
+  "from": [
+   {
+    "name": "Ruth Fairby",
+    "address": "ruth.fairby96@jorseia.sc.imapkit.com"
+   }
+  ],
+  "to": [
+   {
+    "name": "",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2005-06-16T18:17:01.000Z",
+  "messageId": "<60306194909036.Z3L0771F13@sevkoro.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "f1aa6ce6ccac3fc23755dfbd79e23172df8fdc3da683f6aa2efb25602fdd47ac",
+  "htmlSha256": null,
+  "attachments": [
+   {
+    "filename": "agenda-6361.jpg",
+    "contentType": "image/pjpeg",
+    "size": 26881,
+    "sha256": "04d7294597899f1a6195644c063124552d94b51b7f24c7c18ebf020a27a1a7c8"
+   },
+   {
+    "filename": "agenda-6361.jpg",
+    "contentType": "image/pjpeg",
+    "size": 23810,
+    "sha256": "bb80550ec332d2f406d40cc975ba7f36cf27691bf3e4bed673026639ddb872fb"
+   }
+  ],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 123,
+    "sha256": "6b85d5914b4b3c45e5e612ab788ab61b2915fba0a0bfaefe962d93b4d96bfb24",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "image/pjpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "agenda-6361.jpg",
+    "contentId": null,
+    "size": 26881,
+    "sha256": "04d7294597899f1a6195644c063124552d94b51b7f24c7c18ebf020a27a1a7c8"
+   },
+   {
+    "path": "2",
+    "contentType": "image/pjpeg",
+    "charset": null,
+    "transferEncoding": "base64",
+    "disposition": "attachment",
+    "filename": "agenda-6361.jpg",
+    "contentId": null,
+    "size": 23810,
+    "sha256": "bb80550ec332d2f406d40cc975ba7f36cf27691bf3e4bed673026639ddb872fb"
+   }
+  ]
+ },
+ "parserDisagreements": {
+  "python": [
+   "subject"
+  ]
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "corpusId": "sc-000438",
+ "expected": {
+  "subject": "Re: Ralmusti näitusesari toob paberilinnad lugemissaalidesse",
+  "from": [
+   {
+    "name": "Priit Varmets",
+    "address": "priit_varmets@jorkotor.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Mari Silaru",
+    "address": "mari_silaru@ralmust.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [
+   {
+    "name": "",
+    "address": "priit_varmets@jorkotor.example"
+   }
+  ],
+  "date": "2007-11-10T09:14:58.000Z",
+  "messageId": "<11L58RRD.9079565@jorkotor.example>",
+  "inReplyTo": "<527429m7f939$o8d71373$5ux1u710$@ostrnion.example>",
+  "references": [
+   "<527429m7f939$o8d71373$5ux1u710$@ostrnion.example>"
+  ],
+  "textSha256": "4dd98edc04f75e42992b656620e0dcd8e1e999e9f666acea69db4a722b8a8f7f",
+  "htmlSha256": "167c9254ab30743b681262e559437e5b5d295f763a9e8e2641f1a7eded3a06ae",
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "windows-1257",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 2526,
+    "sha256": "41983756c44dd0aa352279823de8c209dde208ef43fd392ec58e5a4f30e46430",
+    "body": true
+   },
+   {
+    "path": "1",
+    "contentType": "text/html",
+    "charset": "windows-1257",
+    "transferEncoding": "8bit",
+    "disposition": null,
+    "filename": null,
+    "contentId": null,
+    "size": 5524,
+    "sha256": "f16d21d22df89bb55b3bec953580fcdf4a11bbd5a627374845abbfa4df55a5e5",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}

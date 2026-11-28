@@ -1,0 +1,42 @@
+{
+ "corpusId": "sc-000805",
+ "expected": {
+  "subject": "lauaplaan",
+  "from": [
+   {
+    "name": "Samuel Standen",
+    "address": "samuel.standen@veldoon.example"
+   }
+  ],
+  "to": [
+   {
+    "name": "Kati Palkivi",
+    "address": "kati_palkivi@velmudal.sc.imapkit.com"
+   }
+  ],
+  "cc": [],
+  "replyTo": [],
+  "date": "2008-04-08T21:11:39.000Z",
+  "messageId": "<9d03422z7256750836i5tg6388dw1gg83e7237351753@sevvama.example>",
+  "inReplyTo": null,
+  "references": [],
+  "textSha256": "39f5ac24a2f93ee30d4a9383d45b4df623618d70a84fd6476c0f1aaed1cffd5a",
+  "htmlSha256": null,
+  "attachments": [],
+  "parts": [
+   {
+    "path": "0",
+    "contentType": "text/plain",
+    "charset": "ISO-8859-1",
+    "transferEncoding": "7bit",
+    "disposition": "inline",
+    "filename": null,
+    "contentId": null,
+    "size": 61,
+    "sha256": "39f5ac24a2f93ee30d4a9383d45b4df623618d70a84fd6476c0f1aaed1cffd5a",
+    "body": true
+   }
+  ]
+ },
+ "parserDisagreements": {}
+}
