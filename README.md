@@ -148,6 +148,15 @@ Nothing in this corpus refers to real people or organizations. If you believe a
 message contains real personal data, open an issue and it will be removed in the next
 version.
 
+## Contribute a message
+
+Found an email that breaks a parser or an IMAP client, or one with a structure this
+corpus lacks? Submit it at https://submit.sc.imapkit.com. An automatic check compares it
+with the corpus and runs mailparser, postal-mime and ImapKit on it; a person reviews every
+submission. Accepted messages are anonymized the same way as the rest of the corpus and
+ship in the next version. Only the rewritten copy is ever published, and your file is
+deleted afterwards.
+
 ## Versions
 
 Messages keep their IDs across versions. New versions add messages; a fixed message
