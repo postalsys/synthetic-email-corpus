@@ -28,12 +28,20 @@ with invented ones.
 | `manifest/coverage.json` | How many messages carry each structural feature |
 | `manifest/dns-fixture.json` | Every DNS record the signed messages need, for offline verification |
 | `keys/` | Public DKIM keys, the fixture signing key, the test S/MIME CA and certificates, PGP public keys |
-| `tools/` | Offline mock server, large-message generator, offline authentication check |
+| `tools/` | Offline mock server, large-message generator, offline authentication check, messages pack reader |
 | `sample/` | A small sample of messages and oracles (the full set is in each release archive) |
 
 The repository holds the manifests, keys, tools and a sample. Each version's full set
 of messages, oracles, assets and mutations is attached to its GitHub release as an
 archive.
+
+Each release also has a messages pack, `synthetic-email-corpus-<version>.messages.zst`:
+only `messages/`, `mutations/`, `manifest/corpus.jsonl` and `manifest/mutations.jsonl`,
+in one zstd stream that is quicker to download and to load than the full archive. After
+decompressing, it holds the 8 bytes `SCPACK01`, a 4 byte little endian index length, the
+JSON index `{ "version", "files": [{ "name", "offset", "size", "mtime" }] }`, and then the
+files back to back (offsets count from the start of the data). `node tools/read-pack.mjs`
+lists, prints or extracts the files (Node.js 22.15 or newer, which has zstd built in).
 
 ## Finding messages by feature
 
